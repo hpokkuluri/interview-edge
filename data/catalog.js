@@ -173,7 +173,8 @@ window.CATALOG = [
       { id: 'fa-ap', title: 'Accounts Payable', level: 'Specialist → Manager', blurb: 'Invoice processing, 3-way match, vendor management, payments, 1099.' },
       { id: 'fa-ar', title: 'Accounts Receivable, Credit & Collections', level: 'Specialist → Manager', blurb: 'Billing, cash application, collections, credit, DSO, disputes.' },
       { id: 'fa-ctrl', title: 'Accounting Manager / Controller', level: 'Manager → Controller', blurb: 'Close leadership, reporting, controls, audit, policies, team.' },
-      { id: 'fa-secrep', title: 'SEC Reporting / Technical Accounting Manager', level: 'Manager → Senior', blurb: '10-K/10-Q filings, EDGAR, technical accounting memos (ASC), ASC 606/842/805, EPS, non-GAAP, SOX/ICFR, auditor coordination.' }
+      { id: 'fa-secrep', title: 'SEC Reporting / Technical Accounting Manager', level: 'Manager → Senior', blurb: '10-K/10-Q filings, EDGAR, technical accounting memos (ASC), ASC 606/842/805, EPS, non-GAAP, SOX/ICFR, auditor coordination.' },
+      { id: 'fa-grant', title: 'Grant / Fund Accountant (Nonprofit & Government)', level: 'Entry → Senior', blurb: 'Fund accounting, donor-restricted net assets (ASC 958), Uniform Guidance (2 CFR 200), allowable and indirect costs, time and effort, drawdowns and SF-425 reporting, match, Single Audit, grant closeout.' }
     ]
   },
   {
@@ -544,7 +545,8 @@ window.CATALOG = [
       { id: 'cs-cos', title: 'Chief of Staff', level: 'Senior', blurb: 'Priorities, operating cadence, influence without authority, advising leaders, execution, discretion.' },
       { id: 'biz-coo', title: 'Chief Operating Officer (COO)', level: 'Executive', blurb: 'Strategy into execution, CEO partnership, scaling, operating cadence, metrics, turnarounds, risk.' },
       { id: 'biz-esg', title: 'ESG / Sustainability Manager', level: 'Mid → Senior', blurb: 'Materiality, GRI/SASB/TCFD/CSRD, Scope 1/2/3 carbon, SBTi targets, assurance, ratings, greenwashing.' },
-      { id: 'biz-tprisk', title: 'Third-Party / Vendor Risk Manager', level: 'Mid → Senior', blurb: 'Vendor due diligence, risk tiering, assessments and SOC 2, contracts and SLAs, continuous monitoring, concentration and fourth-party risk, incident response.' }
+      { id: 'biz-tprisk', title: 'Third-Party / Vendor Risk Manager', level: 'Mid → Senior', blurb: 'Vendor due diligence, risk tiering, assessments and SOC 2, contracts and SLAs, continuous monitoring, concentration and fourth-party risk, incident response.' },
+      { id: 'biz-bizops', title: 'Business Operations (BizOps) Manager', level: 'Mid → Senior', blurb: 'Cross-functional problem solving, data-driven diagnosis, SQL and modeling, prioritization and leverage, OKRs and planning, process improvement, influence without authority, executive recommendations.' }
     ]
   },
   {
@@ -582,7 +584,9 @@ window.CATALOG = [
       { id: 'sm-fieldmktg', title: 'Field & Events Marketing Manager', level: 'Mid → Senior', blurb: 'Trade shows, conferences, webinars, regional pipeline, sales alignment, lead follow-up, budget, event ROI and attribution.' },
       { id: 'sm-community', title: 'Community Manager', level: 'Entry → Senior', blurb: 'Community building and engagement, moderation and guidelines, platforms, advocacy and ambassadors, events, sentiment, metrics, product feedback loop.' },
       { id: 'sm-cx', title: 'Customer Experience (CX) Manager', level: 'Mid → Senior', blurb: 'Journey mapping, voice-of-the-customer, NPS/CSAT/CES, closing the loop, cross-functional influence, omnichannel, onboarding, CX ROI and customer-centric culture.' },
-      { id: 'sm-csops', title: 'Customer Success Operations Manager', level: 'Mid → Senior', blurb: 'Health scores, playbooks, CS platform administration, renewal and churn analytics, NRR/GRR, segmentation and coverage, data integration, CSM enablement.' }
+      { id: 'sm-csops', title: 'Customer Success Operations Manager', level: 'Mid → Senior', blurb: 'Health scores, playbooks, CS platform administration, renewal and churn analytics, NRR/GRR, segmentation and coverage, data integration, CSM enablement.' },
+      { id: 'sm-cro', title: 'Conversion Rate Optimization (CRO) Specialist', level: 'Mid → Senior', blurb: 'A/B and multivariate testing, statistical significance and sample size, funnel and drop-off analysis, qualitative research (heatmaps, recordings, surveys), hypothesis prioritization (ICE/PIE), landing-page and checkout optimization, guardrail metrics.' },
+      { id: 'sm-affiliate', title: 'Affiliate / Partner Marketing Manager', level: 'Mid → Senior', blurb: 'Performance partner channel, commission models (CPA/CPS/CPL), networks vs in-house, cookie and postback tracking, incrementality, partner recruitment and management, fraud and brand-bidding, FTC disclosure, program economics.' }
     ]
   },
   {
@@ -625,7 +629,9 @@ window.CATALOG = [
       { id: 'ed-counselor', title: 'School Counselor', level: 'Entry → Senior', blurb: 'Guidance, social-emotional support, college/career, caseload, confidentiality.' },
       { id: 'ed-instrdesign', title: 'Instructional Designer', level: 'Entry → Senior', blurb: 'ADDIE, e-learning, LMS, learning objectives, assessment, SME partnership.' },
       { id: 'ed-sped', title: 'Special Education Teacher', level: 'Entry → Senior', blurb: 'IEPs, accommodations, inclusion, IDEA compliance, data, co-teaching.' },
-      { id: 'ed-psych', title: 'School Psychologist', level: 'Entry → Senior', blurb: 'Assessment, MTSS/RTI, IEP eligibility, FBA/BIP, counseling, crisis, ethics.' }
+      { id: 'ed-psych', title: 'School Psychologist', level: 'Entry → Senior', blurb: 'Assessment, MTSS/RTI, IEP eligibility, FBA/BIP, counseling, crisis, ethics.' },
+      { id: 'ed-advisor', title: 'Academic Advisor / Student Success Advisor', level: 'Entry → Senior', blurb: 'Developmental advising, degree planning and audits, registration and policies, retention and persistence, probation recovery, early alerts, caseload management, FERPA, referrals.' },
+      { id: 'ed-dean', title: 'Academic Dean / Department Chair', level: 'Senior → Executive', blurb: 'Academic leadership and shared governance, program and curriculum oversight, accreditation and outcomes assessment, budget stewardship, faculty hiring, tenure and promotion, enrollment and student success, strategy, conflict resolution.' }
     ]
   },
   {

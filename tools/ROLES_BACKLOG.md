@@ -188,6 +188,44 @@ role banks automatically and are handled separately — not listed here.)
 > `tc-tpm`≈ Technical Program/Project Manager). **Skip all of it** — build the Fresh batch (2026-11-07)
 > below instead, which is verified NOT in the catalog.
 
+### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
+
+Technology & Product (field `tech`) — cubes `prod` / `swe`:
+- [ ] pd-prodops — Product Operations Manager (ProductOps: tooling, process, roadmap/planning ops, insights, launch coordination) — verify vs `pd-pmo`/`cs-ops`
+- [ ] sm-tam — Technical Account Manager (post-sales technical ownership, adoption, escalations, renewals) — verify vs `sm-csm`/`sm-am`
+- [ ] tc-localization — Localization / Globalization Manager (i18n/l10n, translation management, locale QA, vendors) — verify vs `md-copywriter`
+
+Healthcare & Allied Health (field `health`) — cubes `hcare` / `health-clin`:
+- [ ] hc-him — Health Information Manager / HIM Director (records, release of info, data governance, coding oversight, HIPAA) — verify vs `hc-coder`/`hc-cdi`
+- [ ] hc-admin — Healthcare Administrator / Hospital Administrator (operations, finance, staffing, regulatory, service lines) — verify vs `hc-practice-mgr`
+
+Sales & Marketing (field `sales`) — cube `sm-spec`:
+- [ ] sm-ppc — Paid Media / PPC Manager (Google/Meta ads, bid management, budgets, ROAS, creative testing) — verify vs `sm-demandgen`/`sm-growth`
+- [ ] sm-influencer — Influencer Marketing Manager (creator sourcing, briefs, contracts, FTC, campaign ROI) — verify vs `sm-affiliate`/`sm-community`
+- [ ] sm-mktanalyst — Marketing Analyst (attribution, campaign analytics, dashboards, mix modeling) — verify vs `da-analyst`/`sm-mktops`
+
+HR & People (field `hr`) — cube `hr-ops`:
+- [ ] hr-talentmgmt — Talent Management / Succession Planning Manager (talent reviews, 9-box, high-potentials, succession) — verify vs `hr-ta`/`hr-od`
+- [ ] hr-dei — Diversity, Equity & Inclusion (DEI) Manager (strategy, ERGs, metrics, inclusive hiring, training)
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-bim — BIM Manager / Coordinator (Revit, clash detection, LOD, BIM execution plans, coordination)
+- [ ] en-surveyor — Land Surveyor / Survey Manager (boundary, topographic, GPS/GNSS, legal descriptions, licensure)
+- [ ] en-commissioning — Commissioning Engineer (Cx) (building systems commissioning, functional testing, LEED Cx) — verify vs `en-mep`
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-sprinklerfitter — Fire Sprinkler Fitter (sprinkler system install, NFPA 13, hydraulics, hangers, testing) — verify vs `tr-plumber`/`en-fire`
+- [ ] tr-mason — Mason / Bricklayer (brick, block, stone, mortar, layout, scaffolding safety)
+- [ ] tr-roofer — Roofer (commercial/residential roofing systems, flashing, waterproofing, fall protection)
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-inspector — Building Inspector / Code Enforcement Officer (code compliance, permits, inspections, ICC)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-crebroker — Commercial Real Estate Broker (leasing/sales, tenant/landlord rep, valuation, deal structuring) — verify vs `hs-realestate`/`bk-cre`
+- [ ] hs-appraiser — Real Estate Appraiser (valuation approaches, USPAP, comps, reports, licensure)
+- [ ] hs-lp — Loss Prevention / Asset Protection Manager (shrink, investigations, ORC, CCTV, audits, safety)
+
 ### Fresh batch (added 2026-11-07) — verified NOT in catalog; build these first
 
 Healthcare & Allied Health (field `health`) — cube `health-clin` "Clinical & Allied Health":
@@ -220,7 +258,7 @@ Engineering & Construction (field `eng`) — cube `engcore` "Engineering & Const
 (All four 2026-11-11 engineering roles built — see Done.)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core` "Skilled Trades":
-- [ ] tr-millwright — Millwright (machinery install/alignment, precision leveling, bearings, vibration, safety) — NOTE: likely semantic duplicate of existing `tr-maintenance` "Industrial Maintenance Tech / Millwright"; verify before building
+- [x] tr-millwright — Millwright — skipped: semantic duplicate of existing `tr-maintenance` "Industrial Maintenance Tech / Millwright", confirmed 2026-11-29
 
 Finance & Business (field `fin` / `biz`) — cubes `finspec` / `consult`:
 - [x] biz-ma — Corporate Development / M&A Analyst — skipped: semantic duplicate of existing `fs-ib` "Corporate Development / Investment Analyst" (DCF/comps/LBO/accretion-dilution/diligence), confirmed 2026-11-19
@@ -277,7 +315,7 @@ Engineering & Construction (field `eng`) — cube `en-spec`:
 - [x] en-transport — Transportation / Traffic Engineer — 2026-11-21 (built — see Done)
 
 Business & Operations (field `biz`) — cube `consult`:
-- [ ] biz-bizops — Business Operations (BizOps) Manager (cross-functional ops, metrics, process, planning) — verify vs `cs-ops`
+- [x] biz-bizops — Business Operations (BizOps) Manager — 2026-11-29 (built — distinct from `cs-ops` general Operations/GM: cross-functional analytical problem solving, SQL/modeling, leverage/prioritization, OKRs, process, influence without authority — see Done)
 
 ### Fresh batch (added 2026-11-25) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
@@ -289,18 +327,18 @@ Healthcare & Allied Health (field `health`) — cubes `hcare` / `health-clin`:
 - [x] hc-nucmed — Nuclear Medicine Technologist — 2026-11-26 (built — see Done)
 
 Technology & Product (field `tech`) — cubes `prod` / `swe` / `cloud` / `data`:
-- [ ] tc-solarch — Solutions Architect (pre-sales/delivery cloud architecture, requirements, design, trade-offs) — verify vs `cl-arch`/`inf-ea`/`sm-se`
+- [x] tc-solarch — Solutions Architect — skipped: semantic duplicate of existing `inf-sa` "Solutions Architect", confirmed 2026-11-29
 - [x] tc-observ — Observability / Monitoring Engineer — 2026-11-28 (built — distinct from `cl-sre`: three pillars (metrics/logs/traces), monitoring vs observability, SLOs/error budgets, RED/USE/golden signals, OpenTelemetry, distributed tracing, cardinality/cost, alert fatigue — see Done)
 - [x] da-mlops — MLOps Engineer — 2026-11-26 (built — distinct from `da-ml`: deployment/serving, feature stores, CI/CD for ML, registry, drift monitoring, reproducibility, cost — see Done)
 
 Finance & Business (field `fin` / `biz`) — cubes `accops` / `consult`:
-- [ ] fa-grant — Grant / Fund Accountant (restricted funds, nonprofit/government, compliance, reporting) — verify vs `fs-fund`
+- [x] fa-grant — Grant / Fund Accountant (Nonprofit & Government) — 2026-11-29 (built — distinct from `fs-fund` investment Fund Accountant and `gv-grants` Grants Manager: fund accounting, ASC 958 net assets, Uniform Guidance 2 CFR 200, allowable/indirect costs, time & effort, SF-425, Single Audit — see Done)
 - [x] biz-tprisk — Third-Party / Vendor Risk Manager — 2026-11-26 (built — see Done)
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
-- [ ] sm-cro — Conversion Rate Optimization Specialist (A/B testing, landing pages, funnel analytics, UX) — verify vs `sm-growth`/`sm-ecommerce`
+- [x] sm-cro — Conversion Rate Optimization Specialist — 2026-11-29 (built — distinct from `sm-growth`/`sm-ecommerce`: experimentation rigor, statistical significance/sample size, funnel diagnosis, qualitative research, hypothesis prioritization, guardrail metrics — see Done)
 - [x] sm-community — Community Manager — 2026-11-26 (built — see Done)
-- [ ] sm-affiliate — Affiliate / Partner Marketing Manager (programs, networks, payouts, fraud) — verify vs `sm-partner`
+- [x] sm-affiliate — Affiliate / Partner Marketing Manager — 2026-11-29 (built — distinct from `sm-partner` channel/partnerships: performance channel, commission models, tracking/attribution, incrementality, fraud and brand-bidding, FTC disclosure, program economics — see Done)
 - [x] sm-cx — Customer Experience (CX) Manager — 2026-11-27 (built — journey mapping, VoC, NPS/CSAT/CES, cross-functional influence, omnichannel, CX ROI — see Done)
 
 Legal (field `biz`) — cube `legal`:
@@ -309,7 +347,7 @@ Legal (field `biz`) — cube `legal`:
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 - [x] en-packaging — Packaging Engineer — 2026-11-26 (built — see Done)
-- [ ] en-reliability — Reliability / Maintenance Engineer (RCM, FMEA, uptime, predictive maintenance) — verify vs `en-ind`
+- [x] en-reliability — Reliability / Maintenance Engineer — skipped: semantic duplicate of existing `ss-rel` "Maintenance / Reliability Engineer", confirmed 2026-11-29
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
 - [x] tr-heavyequip — Heavy Equipment Operator — 2026-11-27 (built — distinct from `tr-crane`: excavators/loaders/dozers/graders, grade and GPS control, trenching/cave-in safety, utility strikes — see Done)
@@ -527,3 +565,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] en-water — Water / Wastewater Engineer — 2026-11-28 (placed in `en-spec` cube)
 - [x] sm-csops — Customer Success Operations Manager — 2026-11-28 (placed in `sm-spec` cube)
 - [x] tc-observ — Observability / Monitoring Engineer — 2026-11-28 (placed in `cloud` cube)
+- [x] biz-bizops — Business Operations (BizOps) Manager — 2026-11-29 (placed in `consult` cube)
+- [x] fa-grant — Grant / Fund Accountant (Nonprofit & Government) — 2026-11-29 (placed in `accops` cube)
+- [x] sm-cro — Conversion Rate Optimization (CRO) Specialist — 2026-11-29 (placed in `sm-spec` cube)
+- [x] sm-affiliate — Affiliate / Partner Marketing Manager — 2026-11-29 (placed in `sm-spec` cube)
+- [x] ed-advisor — Academic Advisor / Student Success Advisor — 2026-11-29 (placed in `edu-core` cube; grows under-12 `edu` field)
+- [x] ed-dean — Academic Dean / Department Chair — 2026-11-29 (placed in `edu-core` cube; grows under-12 `edu` field)
