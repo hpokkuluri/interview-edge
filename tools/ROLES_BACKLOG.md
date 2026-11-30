@@ -191,16 +191,16 @@ role banks automatically and are handled separately — not listed here.)
 ### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
 Technology & Product (field `tech`) — cubes `prod` / `swe`:
-- [ ] pd-prodops — Product Operations Manager (ProductOps: tooling, process, roadmap/planning ops, insights, launch coordination) — verify vs `pd-pmo`/`cs-ops`
-- [ ] sm-tam — Technical Account Manager (post-sales technical ownership, adoption, escalations, renewals) — verify vs `sm-csm`/`sm-am`
-- [ ] tc-localization — Localization / Globalization Manager (i18n/l10n, translation management, locale QA, vendors) — verify vs `md-copywriter`
+- [x] pd-prodops — Product Operations Manager — 2026-11-30 (built — distinct from `pd-pmo` delivery/PMO and `cs-ops` general ops: three ProductOps pillars (process, tooling, insights), planning cadence, VoC synthesis, launch tiering, influence without authority — see Done)
+- [x] sm-tam — Technical Account Manager — 2026-11-30 (built — distinct from `sm-csm` commercial CS and `sm-am` account mgmt: post-sales technical ownership, escalation management, adoption, health, renewals/expansion, multi-threading — see Done)
+- [x] tc-localization — Localization / Globalization Manager — 2026-11-30 (built — distinct from `md-copywriter`: i18n vs l10n, TMS, translation memory/glossaries, in-context QA, MT/MTPE, vendor management, cultural adaptation — see Done)
 
 Healthcare & Allied Health (field `health`) — cubes `hcare` / `health-clin`:
-- [ ] hc-him — Health Information Manager / HIM Director (records, release of info, data governance, coding oversight, HIPAA) — verify vs `hc-coder`/`hc-cdi`
-- [ ] hc-admin — Healthcare Administrator / Hospital Administrator (operations, finance, staffing, regulatory, service lines) — verify vs `hc-practice-mgr`
+- [x] hc-him — Health Information Manager / HIM Director — 2026-11-30 (built — distinct from `hc-coder`/`hc-cdi` coding roles: record integrity/governance, HIPAA Privacy/Security, release of info, breach response, retention/destruction, EHR/interoperability — see Done)
+- [x] hc-admin — Healthcare Administrator / Hospital Administrator — 2026-11-30 (built — distinct from `hc-practice-mgr` small-practice ops: hospital/service-line operations, budgets and reimbursement, value-based care, Joint Commission/CMS/EMTALA, patient flow, mission vs margin — see Done)
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
-- [ ] sm-ppc — Paid Media / PPC Manager (Google/Meta ads, bid management, budgets, ROAS, creative testing) — verify vs `sm-demandgen`/`sm-growth`
+- [x] sm-ppc — Paid Media / PPC Manager — 2026-11-30 (built — distinct from `sm-demandgen`/`sm-growth`: Google/Meta auction and Quality Score, match types/negatives, smart bidding, CPC/CPA/ROAS, creative testing, attribution/incrementality, budget allocation — see Done)
 - [ ] sm-influencer — Influencer Marketing Manager (creator sourcing, briefs, contracts, FTC, campaign ROI) — verify vs `sm-affiliate`/`sm-community`
 - [ ] sm-mktanalyst — Marketing Analyst (attribution, campaign analytics, dashboards, mix modeling) — verify vs `da-analyst`/`sm-mktops`
 
@@ -571,3 +571,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] sm-affiliate — Affiliate / Partner Marketing Manager — 2026-11-29 (placed in `sm-spec` cube)
 - [x] ed-advisor — Academic Advisor / Student Success Advisor — 2026-11-29 (placed in `edu-core` cube; grows under-12 `edu` field)
 - [x] ed-dean — Academic Dean / Department Chair — 2026-11-29 (placed in `edu-core` cube; grows under-12 `edu` field)
+- [x] pd-prodops — Product Operations Manager — 2026-11-30 (placed in `prod` cube)
+- [x] tc-localization — Localization / Globalization Manager — 2026-11-30 (placed in `prod` cube)
+- [x] hc-him — Health Information Manager / HIM Director — 2026-11-30 (placed in `hcare` cube)
+- [x] hc-admin — Healthcare Administrator / Hospital Administrator — 2026-11-30 (placed in `hcare` cube)
+- [x] sm-tam — Technical Account Manager — 2026-11-30 (placed in `sm-spec` cube)
+- [x] sm-ppc — Paid Media / PPC Manager — 2026-11-30 (placed in `sm-spec` cube)

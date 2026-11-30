@@ -362,7 +362,9 @@ window.CATALOG = [
       { id: 'pd-pmo', title: 'PMO Director / Head of Delivery', level: 'Director', blurb: 'Portfolio prioritization, intake, capacity, governance, benefits.' },
       { id: 'ai-pm', title: 'AI Product Manager', level: 'Mid → Senior', blurb: 'AI/ML product strategy, model selection, RAG vs fine-tune, evals, hallucinations, responsible AI, cost and latency.' },
       { id: 'pd-growthpm', title: 'Growth Product Manager', level: 'Mid → Senior', blurb: 'AARRR funnel, activation and retention, experimentation, A/B test rigor, growth loops, PLG, north star metric, cohorts.' },
-      { id: 'pd-datapm', title: 'Data Product Manager', level: 'Mid → Senior', blurb: 'Data platforms and pipelines (ETL/ELT), data quality and SLAs, metrics governance, lineage, privacy, ML products, cost.' }
+      { id: 'pd-datapm', title: 'Data Product Manager', level: 'Mid → Senior', blurb: 'Data platforms and pipelines (ETL/ELT), data quality and SLAs, metrics governance, lineage, privacy, ML products, cost.' },
+      { id: 'pd-prodops', title: 'Product Operations Manager', level: 'Mid → Senior', blurb: 'Product ops pillars (process, tooling, insights), planning cadence, voice-of-customer synthesis, launch coordination, roadmap governance, influence without authority.' },
+      { id: 'tc-localization', title: 'Localization / Globalization Manager', level: 'Mid → Senior', blurb: 'i18n vs l10n, translation management (TMS), translation memory and glossaries, in-context QA, machine translation and MTPE, vendor management, cultural adaptation.' }
     ]
   },
   {
@@ -426,7 +428,9 @@ window.CATALOG = [
       { id: 'hc-claims', title: 'Medical Claims Examiner / Health Claims Analyst', level: 'Entry → Senior', blurb: 'Eligibility, benefits/coverage, CPT/ICD, EOBs, adjudication, denials & appeals, payer rules, compliance.' },
       { id: 'hc-casemgr', title: 'RN Case Manager / Utilization Review Nurse', level: 'Mid → Senior', blurb: 'Utilization review, InterQual/MCG, level of care, discharge planning, care coordination, payers, denials, documentation.' },
       { id: 'hc-cno', title: 'Chief Nursing Officer (CNO)', level: 'Executive', blurb: 'Nursing strategy, safe staffing, quality and patient safety, workforce and retention, budget, nurse leadership, just culture.' },
-      { id: 'hc-infprev', title: 'Infection Preventionist', level: 'Mid → Senior', blurb: 'HAI surveillance (CLABSI/CAUTI/SSI), bundles, hand hygiene, isolation precautions, outbreak response, NHSN/SIR, stewardship.' }
+      { id: 'hc-infprev', title: 'Infection Preventionist', level: 'Mid → Senior', blurb: 'HAI surveillance (CLABSI/CAUTI/SSI), bundles, hand hygiene, isolation precautions, outbreak response, NHSN/SIR, stewardship.' },
+      { id: 'hc-him', title: 'Health Information Manager / HIM Director', level: 'Manager → Director', blurb: 'Record integrity and governance, HIPAA Privacy/Security, release of information, breach response, coding oversight, retention and destruction, EHR/interoperability.' },
+      { id: 'hc-admin', title: 'Healthcare Administrator / Hospital Administrator', level: 'Manager → Executive', blurb: 'Operations, budgets and reimbursement, value-based care, quality and patient safety, Joint Commission/CMS/EMTALA, staffing, patient flow, strategy, mission vs margin.' }
     ]
   },
   {
@@ -586,7 +590,9 @@ window.CATALOG = [
       { id: 'sm-cx', title: 'Customer Experience (CX) Manager', level: 'Mid → Senior', blurb: 'Journey mapping, voice-of-the-customer, NPS/CSAT/CES, closing the loop, cross-functional influence, omnichannel, onboarding, CX ROI and customer-centric culture.' },
       { id: 'sm-csops', title: 'Customer Success Operations Manager', level: 'Mid → Senior', blurb: 'Health scores, playbooks, CS platform administration, renewal and churn analytics, NRR/GRR, segmentation and coverage, data integration, CSM enablement.' },
       { id: 'sm-cro', title: 'Conversion Rate Optimization (CRO) Specialist', level: 'Mid → Senior', blurb: 'A/B and multivariate testing, statistical significance and sample size, funnel and drop-off analysis, qualitative research (heatmaps, recordings, surveys), hypothesis prioritization (ICE/PIE), landing-page and checkout optimization, guardrail metrics.' },
-      { id: 'sm-affiliate', title: 'Affiliate / Partner Marketing Manager', level: 'Mid → Senior', blurb: 'Performance partner channel, commission models (CPA/CPS/CPL), networks vs in-house, cookie and postback tracking, incrementality, partner recruitment and management, fraud and brand-bidding, FTC disclosure, program economics.' }
+      { id: 'sm-affiliate', title: 'Affiliate / Partner Marketing Manager', level: 'Mid → Senior', blurb: 'Performance partner channel, commission models (CPA/CPS/CPL), networks vs in-house, cookie and postback tracking, incrementality, partner recruitment and management, fraud and brand-bidding, FTC disclosure, program economics.' },
+      { id: 'sm-tam', title: 'Technical Account Manager (TAM)', level: 'Mid → Senior', blurb: 'Post-sales technical ownership, onboarding and success plans, escalation management, adoption, health scores, renewals and expansion, multi-threading, internal bridge to engineering.' },
+      { id: 'sm-ppc', title: 'Paid Media / PPC Manager', level: 'Mid → Senior', blurb: 'Google/Meta ads, CPC/CPA/ROAS, Quality Score and the auction, match types and negatives, smart bidding, creative testing, attribution and incrementality, budget allocation, landing-page optimization.' }
     ]
   },
   {
