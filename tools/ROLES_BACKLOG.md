@@ -92,12 +92,6 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] ls-cpm — Clinical Project Manager / Clinical Ops Lead (at 24, add ~26)
-- [ ] ls-ctc — Clinical Trial Coordinator / Assistant (at 24, add ~26)
-- [ ] ls-cdm — Clinical Data Manager (at 25, add ~25)
-- [ ] it-ehr — Healthcare EHR Tester (at 40, add ~10)
-- [ ] it-embed — Automotive / Embedded Test Engineer (at 40, add ~10)
-- [ ] it-ins — Insurance Systems Tester (Guidewire) (at 40, add ~10)
 - [ ] it-meddev — Medical Device Software V&V Engineer (at 40, add ~10)
 - [ ] it-pay — Banking & Payments Tester (at 40, add ~10)
 - [ ] it-telecom — Telecom / Network Test Engineer (at 40, add ~10)
@@ -115,6 +109,12 @@ role banks automatically and are handled separately — not listed here.)
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
+- [x] ls-cpm — Clinical Project Manager / Clinical Ops Lead — 2026-12-01
+- [x] ls-ctc — Clinical Trial Coordinator / Assistant — 2026-12-01
+- [x] ls-cdm — Clinical Data Manager — 2026-12-01
+- [x] it-ehr — Healthcare EHR Tester — 2026-12-01
+- [x] it-embed — Automotive / Embedded Test Engineer — 2026-12-01
+- [x] it-ins — Insurance Systems Tester (Guidewire) — 2026-12-01
 - [x] ls-msl — Medical Science Liaison — 2026-11-24
 - [x] ls-qc — QC Lab Analyst — 2026-11-24
 - [x] ls-sales — Pharma Sales Rep / Key Account Manager — 2026-11-24
