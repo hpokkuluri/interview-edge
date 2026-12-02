@@ -201,16 +201,16 @@ Healthcare & Allied Health (field `health`) — cubes `hcare` / `health-clin`:
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
 - [x] sm-ppc — Paid Media / PPC Manager — 2026-11-30 (built — distinct from `sm-demandgen`/`sm-growth`: Google/Meta auction and Quality Score, match types/negatives, smart bidding, CPC/CPA/ROAS, creative testing, attribution/incrementality, budget allocation — see Done)
-- [ ] sm-influencer — Influencer Marketing Manager (creator sourcing, briefs, contracts, FTC, campaign ROI) — verify vs `sm-affiliate`/`sm-community`
-- [ ] sm-mktanalyst — Marketing Analyst (attribution, campaign analytics, dashboards, mix modeling) — verify vs `da-analyst`/`sm-mktops`
+- [x] sm-influencer — Influencer Marketing Manager — 2026-12-02 (built — distinct from `sm-affiliate` performance/commission and `sm-community` owned community: creator sourcing/vetting, briefs vs scripts, FTC disclosure, whitelisting/usage rights, micro vs macro, EMV honesty, measurement — see Done)
+- [x] sm-mktanalyst — Marketing Analyst — 2026-12-02 (built — distinct from `da-analyst` general analytics and `sm-mktops` ops: CAC/LTV, attribution models and incrementality, MMM, A/B test readout, dashboards, SQL for marketing — see Done)
 
 HR & People (field `hr`) — cube `hr-ops`:
-- [ ] hr-talentmgmt — Talent Management / Succession Planning Manager (talent reviews, 9-box, high-potentials, succession) — verify vs `hr-ta`/`hr-od`
-- [ ] hr-dei — Diversity, Equity & Inclusion (DEI) Manager (strategy, ERGs, metrics, inclusive hiring, training)
+- [x] hr-talentmgmt — Talent Management / Succession Planning Manager — 2026-12-02 (built — distinct from `hr-ta` recruiting and `hr-od` org development: 9-box, succession coverage/readiness tiers, HiPo identification and bias, calibration, 70-20-10 development, metrics — see Done)
+- [x] hr-dei — Diversity, Equity & Inclusion (DEI) Manager — 2026-12-02 (built — strategy/90-day diagnosis, representation vs inclusion metrics, bias-reduced hiring, EEO legal guardrails, ERGs, pay equity, honest view of bias training; evenhanded and legally grounded — see Done)
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
-- [ ] en-bim — BIM Manager / Coordinator (Revit, clash detection, LOD, BIM execution plans, coordination)
-- [ ] en-surveyor — Land Surveyor / Survey Manager (boundary, topographic, GPS/GNSS, legal descriptions, licensure)
+- [x] en-bim — BIM Manager / Coordinator — 2026-12-02 (built — BIM as process, LOD scale, clash detection/types, BEP, Revit model quality, shared coordinates, 4D/5D, CDE, IFC federation, coordination people-skills — see Done)
+- [x] en-surveyor — Land Surveyor / Survey Manager — 2026-12-02 (built — survey types/ALTA, GNSS/RTK vs total station, datums/coordinate systems, boundary evidence hierarchy, legal descriptions, traverse closure, monuments, licensure, field safety — see Done)
 - [ ] en-commissioning — Commissioning Engineer (Cx) (building systems commissioning, functional testing, LEED Cx) — verify vs `en-mep`
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
@@ -225,6 +225,48 @@ Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 - [ ] hs-crebroker — Commercial Real Estate Broker (leasing/sales, tenant/landlord rep, valuation, deal structuring) — verify vs `hs-realestate`/`bk-cre`
 - [ ] hs-appraiser — Real Estate Appraiser (valuation approaches, USPAP, comps, reports, licensure)
 - [ ] hs-lp — Loss Prevention / Asset Protection Manager (shrink, investigations, ORC, CCTV, audits, safety)
+
+### Fresh batch (added 2026-12-02) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
+
+Technology & Product (field `tech`) — cubes `swe` / `data` / `sec` / `prod`:
+- [ ] tc-prompteng — AI / Prompt Engineer (LLM app building, prompting, RAG, evals, guardrails, cost/latency) — verify vs `ai-pm`/`da-ml`/`da-mlops`
+- [ ] da-analyticseng — Analytics Engineer (dbt, data modeling, warehouse, testing, semantic layer) — verify vs `da-eng`/`da-analyst`
+- [ ] sec-grc — Security GRC / Compliance Analyst (risk assessments, SOC 2/ISO 27001, controls, audits, policy) — verify vs existing `sec-*`
+- [ ] tc-salesforce-dev — Salesforce Developer / Administrator (Apex, flows, config, integrations) — verify vs `qa-sfdc`/`entapps`
+
+Finance & Accounting (field `fin`) — cubes `accops` / `audit`:
+- [ ] fa-cost — Cost Accountant (standard costing, variance analysis, inventory, manufacturing) — verify vs `fa-staff`
+- [ ] fa-revacct — Revenue Accountant (ASC 606, revenue recognition, contracts, SSP) — verify vs `fa-secrep`
+
+Healthcare & Allied Health (field `health`) — cube `health-clin`:
+- [ ] hc-mri — MRI Technologist (safety zones, sequences, contrast, screening, positioning) — verify vs `hc-radtech`
+- [ ] hc-cathlab — Cardiovascular / Cath Lab Technologist (hemodynamics, angiography, sterile field, emergencies)
+- [ ] hc-histo — Histotechnologist (grossing support, embedding, microtomy, staining, QC)
+
+Sales & Marketing (field `sales`) — cube `sm-spec`:
+- [ ] sm-seo — SEO Specialist / Technical SEO Manager (technical SEO, on-page, link building, Core Web Vitals) — verify vs `sm-content`
+- [ ] sm-email — Email Marketing Manager (deliverability, segmentation, automation, CAN-SPAM) — verify vs `sm-lifecycle`
+
+HR & People (field `hr`) — cube `hr-ops`:
+- [ ] hr-comp — Compensation & Benefits Analyst / Total Rewards (pay structures, benchmarking, equity, benefits) — verify vs `hr-payroll`
+- [ ] hr-ta — Talent Acquisition Manager / Recruiting Lead (sourcing strategy, pipeline, employer brand, metrics) — verify vs `hr-rec`
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-controls-proj — Project Controls Engineer / Cost Engineer (cost control, scheduling, EVM, forecasting) — verify vs `en-est`
+- [ ] en-hvac — HVAC / Mechanical Design Engineer (load calcs, equipment selection, ductwork, energy codes) — verify vs `en-mep`
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-hvactech — HVAC Technician (install, troubleshooting, refrigerant/EPA 608, controls) — verify vs `tr-*`
+- [ ] tr-glazier — Glazier (glass/curtain wall install, cutting, sealing, safety)
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-planner — Urban / City Planner (zoning, land use, comprehensive plans, permitting, public engagement)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-revmgr — Hotel Revenue Manager (RevPAR, ADR, forecasting, pricing, distribution/OTAs) — verify vs `hs-hotel`
+
+Legal (field `biz`) — cube `legal`:
+- [ ] lg-compliance — Corporate Compliance Officer (compliance programs, codes of conduct, investigations, training) — verify vs `lg-privacy`/`biz-tprisk`
 
 ### Fresh batch (added 2026-11-07) — verified NOT in catalog; build these first
 
@@ -577,3 +619,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] hc-admin — Healthcare Administrator / Hospital Administrator — 2026-11-30 (placed in `hcare` cube)
 - [x] sm-tam — Technical Account Manager — 2026-11-30 (placed in `sm-spec` cube)
 - [x] sm-ppc — Paid Media / PPC Manager — 2026-11-30 (placed in `sm-spec` cube)
+- [x] sm-influencer — Influencer Marketing Manager — 2026-12-02 (placed in `sm-spec` cube)
+- [x] sm-mktanalyst — Marketing Analyst — 2026-12-02 (placed in `sm-spec` cube)
+- [x] hr-talentmgmt — Talent Management / Succession Planning Manager — 2026-12-02 (placed in `hr-ops` cube)
+- [x] hr-dei — Diversity, Equity & Inclusion (DEI) Manager — 2026-12-02 (placed in `hr-ops` cube)
+- [x] en-bim — BIM Manager / Coordinator — 2026-12-02 (placed in `en-spec` cube)
+- [x] en-surveyor — Land Surveyor / Survey Manager — 2026-12-02 (placed in `en-spec` cube)

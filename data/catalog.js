@@ -564,7 +564,9 @@ window.CATALOG = [
       { id: 'hr-er', title: 'Employee Relations Manager', level: 'Mid → Senior', blurb: 'Investigations, performance, accommodations, terminations, policy, risk.' },
       { id: 'hr-payroll', title: 'Payroll Manager', level: 'Mid → Manager', blurb: 'Multi-state payroll, taxes, garnishments, audits, compliance, systems.' },
       { id: 'hr-peopleanalytics', title: 'People Analytics Manager', level: 'Mid → Senior', blurb: 'Workforce metrics, attrition modeling, engagement surveys, dashboards, data quality, ethics, workforce planning.' },
-      { id: 'hr-od', title: 'Organizational Development Consultant', level: 'Mid → Senior', blurb: 'Diagnosis, change management, culture, team effectiveness, facilitation, resistance, OD models, measuring impact.' }
+      { id: 'hr-od', title: 'Organizational Development Consultant', level: 'Mid → Senior', blurb: 'Diagnosis, change management, culture, team effectiveness, facilitation, resistance, OD models, measuring impact.' },
+      { id: 'hr-talentmgmt', title: 'Talent Management / Succession Planning Manager', level: 'Mid → Senior', blurb: 'Talent reviews and calibration, 9-box, high-potential identification, succession planning and bench strength, development plans, key-role risk, retention of top talent, measuring talent-program impact.' },
+      { id: 'hr-dei', title: 'Diversity, Equity & Inclusion (DEI) Manager', level: 'Mid → Senior', blurb: 'DEI strategy and roadmap, ERGs, inclusive hiring and pay-equity analysis, representation metrics and goals, training and accountability, inclusion surveys, legal guardrails, executive buy-in and ROI.' }
     ]
   },
   {
@@ -592,7 +594,9 @@ window.CATALOG = [
       { id: 'sm-cro', title: 'Conversion Rate Optimization (CRO) Specialist', level: 'Mid → Senior', blurb: 'A/B and multivariate testing, statistical significance and sample size, funnel and drop-off analysis, qualitative research (heatmaps, recordings, surveys), hypothesis prioritization (ICE/PIE), landing-page and checkout optimization, guardrail metrics.' },
       { id: 'sm-affiliate', title: 'Affiliate / Partner Marketing Manager', level: 'Mid → Senior', blurb: 'Performance partner channel, commission models (CPA/CPS/CPL), networks vs in-house, cookie and postback tracking, incrementality, partner recruitment and management, fraud and brand-bidding, FTC disclosure, program economics.' },
       { id: 'sm-tam', title: 'Technical Account Manager (TAM)', level: 'Mid → Senior', blurb: 'Post-sales technical ownership, onboarding and success plans, escalation management, adoption, health scores, renewals and expansion, multi-threading, internal bridge to engineering.' },
-      { id: 'sm-ppc', title: 'Paid Media / PPC Manager', level: 'Mid → Senior', blurb: 'Google/Meta ads, CPC/CPA/ROAS, Quality Score and the auction, match types and negatives, smart bidding, creative testing, attribution and incrementality, budget allocation, landing-page optimization.' }
+      { id: 'sm-ppc', title: 'Paid Media / PPC Manager', level: 'Mid → Senior', blurb: 'Google/Meta ads, CPC/CPA/ROAS, Quality Score and the auction, match types and negatives, smart bidding, creative testing, attribution and incrementality, budget allocation, landing-page optimization.' },
+      { id: 'sm-influencer', title: 'Influencer Marketing Manager', level: 'Mid → Senior', blurb: 'Creator sourcing and vetting, briefs and contracts, FTC disclosure, whitelisting and usage rights, campaign ROI and EMV, micro vs macro creators, fraud and fake followers, measurement and attribution.' },
+      { id: 'sm-mktanalyst', title: 'Marketing Analyst', level: 'Entry → Senior', blurb: 'Campaign and channel analytics, multi-touch attribution, marketing-mix modeling, dashboards and reporting, funnel and cohort analysis, A/B test readout, ROI and CAC/LTV, SQL and data storytelling.' }
     ]
   },
   {
@@ -607,7 +611,9 @@ window.CATALOG = [
       { id: 'en-safety', title: 'Construction Safety / HSE Manager', level: 'Mid → Senior', blurb: 'OSHA, JHAs, incident investigation, training, audits, fall protection, culture.' },
       { id: 'en-transport', title: 'Transportation / Traffic Engineer', level: 'Mid → Senior', blurb: 'Roadway geometry, MUTCD, signal warrants and timing, traffic studies, level of service, safety analysis, multimodal.' },
       { id: 'en-packaging', title: 'Packaging Engineer', level: 'Entry → Senior', blurb: 'Materials and protective design, transit testing (ISTA/ASTM), distribution packaging, sustainability, cost, line fit and machinability, specs and supplier qualification.' },
-      { id: 'en-water', title: 'Water / Wastewater Engineer', level: 'Entry → Senior', blurb: 'Drinking water and wastewater treatment processes, hydraulics and pumping, Clean Water Act / NPDES, design flows, nutrient removal, distribution and collection systems.' }
+      { id: 'en-water', title: 'Water / Wastewater Engineer', level: 'Entry → Senior', blurb: 'Drinking water and wastewater treatment processes, hydraulics and pumping, Clean Water Act / NPDES, design flows, nutrient removal, distribution and collection systems.' },
+      { id: 'en-bim', title: 'BIM Manager / Coordinator', level: 'Mid → Senior', blurb: 'Revit and model authoring, clash detection (Navisworks), LOD and model standards, BIM execution plans, trade coordination, 4D/5D, common data environment, clash resolution workflow and handover.' },
+      { id: 'en-surveyor', title: 'Land Surveyor / Survey Manager', level: 'Entry → Senior', blurb: 'Boundary and topographic surveys, GPS/GNSS and RTK, total stations, legal descriptions and plats, ALTA surveys, datums and coordinate systems, control networks, licensure (PLS) and liability.' }
     ]
   },
   {
