@@ -211,18 +211,18 @@ HR & People (field `hr`) — cube `hr-ops`:
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 - [x] en-bim — BIM Manager / Coordinator — 2026-12-02 (built — BIM as process, LOD scale, clash detection/types, BEP, Revit model quality, shared coordinates, 4D/5D, CDE, IFC federation, coordination people-skills — see Done)
 - [x] en-surveyor — Land Surveyor / Survey Manager — 2026-12-02 (built — survey types/ALTA, GNSS/RTK vs total station, datums/coordinate systems, boundary evidence hierarchy, legal descriptions, traverse closure, monuments, licensure, field safety — see Done)
-- [ ] en-commissioning — Commissioning Engineer (Cx) (building systems commissioning, functional testing, LEED Cx) — verify vs `en-mep`
+- [x] en-commissioning — Commissioning Engineer (Cx) — 2026-12-03 (built — distinct from `en-mep` design: Cx process/ASHRAE Guideline 0, OPR/BOD, functional performance testing, BAS sequences, prefunctional checklists, LEED fundamental/enhanced Cx, retro-/re-Cx, systems manual — see Done)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
-- [ ] tr-sprinklerfitter — Fire Sprinkler Fitter (sprinkler system install, NFPA 13, hydraulics, hangers, testing) — verify vs `tr-plumber`/`en-fire`
-- [ ] tr-mason — Mason / Bricklayer (brick, block, stone, mortar, layout, scaffolding safety)
-- [ ] tr-roofer — Roofer (commercial/residential roofing systems, flashing, waterproofing, fall protection)
+- [x] tr-sprinklerfitter — Fire Sprinkler Fitter — 2026-12-03 (built — distinct from `tr-plumber`/`en-fire`: NFPA 13/13R/13D, wet/dry/preaction/deluge, hydraulics, pipe joining/hanging, seismic bracing, hydrostatic testing, impairments — see Done)
+- [x] tr-mason — Mason / Bricklayer — 2026-12-03 (built — brick/block/stone, mortar M-S-N-O, leads/coursing, bond, reinforcement/ties, moisture/flashing, joint tooling, repointing, silica safety — see Done)
+- [x] tr-roofer — Roofer — 2026-12-03 (built — steep/low-slope, shingles and single-ply (TPO/EPDM/PVC), flashing, underlayment/ice-and-water shield, seam welding, drainage/ventilation, leak diagnosis, fall protection — see Done)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-inspector — Building Inspector / Code Enforcement Officer (code compliance, permits, inspections, ICC)
+- [x] gv-inspector — Building Inspector / Code Enforcement Officer — 2026-12-03 (built — ICC model codes IBC/IRC/NEC, permits/plan review, staged inspections, life-safety/egress, zoning, violations and due process, unpermitted work, ICC certification, impartiality — see Done)
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
-- [ ] hs-crebroker — Commercial Real Estate Broker (leasing/sales, tenant/landlord rep, valuation, deal structuring) — verify vs `hs-realestate`/`bk-cre`
+- [x] hs-crebroker — Commercial Real Estate Broker — 2026-12-03 (built — distinct from `hs-realestate` residential and `bk-cre` lending: tenant/landlord rep, office/retail/industrial/multifamily, gross vs NNN, NOI/cap rates, underwriting, negotiation, LOI-to-close, fiduciary duty — see Done)
 - [ ] hs-appraiser — Real Estate Appraiser (valuation approaches, USPAP, comps, reports, licensure)
 - [ ] hs-lp — Loss Prevention / Asset Protection Manager (shrink, investigations, ORC, CCTV, audits, safety)
 
@@ -625,3 +625,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] hr-dei — Diversity, Equity & Inclusion (DEI) Manager — 2026-12-02 (placed in `hr-ops` cube)
 - [x] en-bim — BIM Manager / Coordinator — 2026-12-02 (placed in `en-spec` cube)
 - [x] en-surveyor — Land Surveyor / Survey Manager — 2026-12-02 (placed in `en-spec` cube)
+- [x] en-commissioning — Commissioning Engineer (Cx) — 2026-12-03 (placed in `en-spec` cube)
+- [x] tr-sprinklerfitter — Fire Sprinkler Fitter — 2026-12-03 (placed in `trades-core` cube)
+- [x] tr-mason — Mason / Bricklayer — 2026-12-03 (placed in `trades-core` cube)
+- [x] tr-roofer — Roofer — 2026-12-03 (placed in `trades-core` cube)
+- [x] gv-inspector — Building Inspector / Code Enforcement Officer — 2026-12-03 (placed in `gov-core` cube)
+- [x] hs-crebroker — Commercial Real Estate Broker — 2026-12-03 (placed in `hosp-core` cube)

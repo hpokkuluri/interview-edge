@@ -613,7 +613,8 @@ window.CATALOG = [
       { id: 'en-packaging', title: 'Packaging Engineer', level: 'Entry → Senior', blurb: 'Materials and protective design, transit testing (ISTA/ASTM), distribution packaging, sustainability, cost, line fit and machinability, specs and supplier qualification.' },
       { id: 'en-water', title: 'Water / Wastewater Engineer', level: 'Entry → Senior', blurb: 'Drinking water and wastewater treatment processes, hydraulics and pumping, Clean Water Act / NPDES, design flows, nutrient removal, distribution and collection systems.' },
       { id: 'en-bim', title: 'BIM Manager / Coordinator', level: 'Mid → Senior', blurb: 'Revit and model authoring, clash detection (Navisworks), LOD and model standards, BIM execution plans, trade coordination, 4D/5D, common data environment, clash resolution workflow and handover.' },
-      { id: 'en-surveyor', title: 'Land Surveyor / Survey Manager', level: 'Entry → Senior', blurb: 'Boundary and topographic surveys, GPS/GNSS and RTK, total stations, legal descriptions and plats, ALTA surveys, datums and coordinate systems, control networks, licensure (PLS) and liability.' }
+      { id: 'en-surveyor', title: 'Land Surveyor / Survey Manager', level: 'Entry → Senior', blurb: 'Boundary and topographic surveys, GPS/GNSS and RTK, total stations, legal descriptions and plats, ALTA surveys, datums and coordinate systems, control networks, licensure (PLS) and liability.' },
+      { id: 'en-commissioning', title: 'Commissioning Engineer (Cx)', level: 'Mid → Senior', blurb: 'Building systems commissioning, OPR and Basis of Design, functional performance testing, BAS and control sequences, prefunctional checklists, LEED fundamental/enhanced Cx, retro- and re-commissioning, systems manual and turnover.' }
     ]
   },
   {
@@ -668,7 +669,10 @@ window.CATALOG = [
       { id: 'tr-boilermaker', title: 'Boilermaker', level: 'Apprentice → Journeyman', blurb: 'Pressure vessels, ASME code welding, plate fabrication, boiler tube repair, rigging, confined space, outages.' },
       { id: 'tr-crane', title: 'Crane Operator', level: 'Entry → Journeyman', blurb: 'Load charts, setup and outriggers, rigging, hand signals, power-line clearance, inspection, NCCCO certification.' },
       { id: 'tr-heavyequip', title: 'Heavy Equipment Operator', level: 'Entry → Journeyman', blurb: 'Excavators, loaders, dozers and graders, grade and GPS machine control, trenching and cave-in safety, utility strikes, inspections, stability, loading.' },
-      { id: 'tr-sheetmetal', title: 'Sheet Metal Worker', level: 'Entry → Journeyman', blurb: 'Fabrication and layout, pattern development, HVAC ductwork, SMACNA, seams and connections, materials and gauge, installation and sealing, blueprints.' }
+      { id: 'tr-sheetmetal', title: 'Sheet Metal Worker', level: 'Entry → Journeyman', blurb: 'Fabrication and layout, pattern development, HVAC ductwork, SMACNA, seams and connections, materials and gauge, installation and sealing, blueprints.' },
+      { id: 'tr-sprinklerfitter', title: 'Fire Sprinkler Fitter', level: 'Entry → Journeyman', blurb: 'Water-based fire protection, NFPA 13/13R/13D, wet/dry/preaction/deluge systems, hydraulics, pipe joining and hanging, seismic bracing, risers and valves, hydrostatic testing, impairments and safety.' },
+      { id: 'tr-mason', title: 'Mason / Bricklayer', level: 'Entry → Journeyman', blurb: 'Brick, block and stone, mortar types, leads and coursing, bond patterns, reinforcement and ties, moisture management and flashing, joint tooling, repointing and restoration, scaffolding and silica safety.' },
+      { id: 'tr-roofer', title: 'Roofer', level: 'Entry → Journeyman', blurb: 'Steep- and low-slope systems, shingles and single-ply membranes, flashing and details, underlayment and ice-and-water shield, seam welding, drainage and ventilation, leak diagnosis, fall protection.' }
     ]
   },
   {
@@ -689,7 +693,8 @@ window.CATALOG = [
       { id: 'gv-fire', title: 'Firefighter / Fire Captain', level: 'Entry → Senior', blurb: 'Fire behavior, incident command, EMS, rescue, safety, prevention, leadership.' },
       { id: 'gv-revenue', title: 'Tax Examiner / Revenue Agent', level: 'Entry → Senior', blurb: 'Return examination, tax law, audits, integrity, documentation, fraud indicators.' },
       { id: 'gv-evidence', title: 'Property & Evidence Technician', level: 'Entry → Senior', blurb: 'Chain of custody, intake, storage, disposal, IAPE standards, testimony, inventory audits.' },
-      { id: 'gv-parole', title: 'Probation / Parole Officer', level: 'Entry → Senior', blurb: 'Community supervision, risk-needs assessment, case management, violations and graduated sanctions, de-escalation, ethics, safety.' }
+      { id: 'gv-parole', title: 'Probation / Parole Officer', level: 'Entry → Senior', blurb: 'Community supervision, risk-needs assessment, case management, violations and graduated sanctions, de-escalation, ethics, safety.' },
+      { id: 'gv-inspector', title: 'Building Inspector / Code Enforcement Officer', level: 'Entry → Senior', blurb: 'ICC model codes (IBC/IRC/NEC), permits and plan review, staged construction inspections, life-safety and egress, zoning, violations and due process, unpermitted work, ICC certification, impartiality and documentation.' }
     ]
   },
   {
@@ -708,7 +713,8 @@ window.CATALOG = [
       { id: 'hs-frontoffice', title: 'Front Office / Guest Services Manager', level: 'Mid → Senior', blurb: 'Front desk, check-in, guest issues, upsell, staff, systems.' },
       { id: 'hs-chef', title: 'Executive Chef / Culinary Director', level: 'Mid → Senior', blurb: 'Menu engineering, food & prime cost, HACCP, brigade, labor, consistency.' },
       { id: 'hs-casino', title: 'Casino / Gaming Operations Manager', level: 'Mid → Senior', blurb: 'Floor ops, drop/hold/win, Title 31 AML, surveillance, responsible gaming, internal controls.' },
-      { id: 'hs-merchandiser', title: 'Retail Buyer / Merchandiser', level: 'Mid → Senior', blurb: 'Assortment, open-to-buy, IMU and maintained margin, markdowns, vendors, sell-through, GMROI, allocation.' }
+      { id: 'hs-merchandiser', title: 'Retail Buyer / Merchandiser', level: 'Mid → Senior', blurb: 'Assortment, open-to-buy, IMU and maintained margin, markdowns, vendors, sell-through, GMROI, allocation.' },
+      { id: 'hs-crebroker', title: 'Commercial Real Estate Broker', level: 'Entry → Senior', blurb: 'Tenant and landlord rep, office/retail/industrial/multifamily, gross vs NNN leases, NOI and cap rates, deal underwriting, negotiation, LOI to closing, prospecting, licensing and fiduciary duty.' }
     ]
   },
   {
