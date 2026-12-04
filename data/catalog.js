@@ -468,7 +468,10 @@ window.CATALOG = [
       { id: 'hc-nucmed', title: 'Nuclear Medicine Technologist', level: 'Entry → Senior', blurb: 'Radiopharmaceuticals, imaging protocols, SPECT/PET, radiation safety and ALARA, QC, dose calculation, patient care.' },
       { id: 'hc-ma', title: 'Medical Assistant', level: 'Entry → Senior', blurb: 'Rooming, vitals, injections and EKGs, CLIA-waived tests, phlebotomy, EHR documentation, scheduling, scope of practice, infection control.' },
       { id: 'hc-radther', title: 'Radiation Therapist', level: 'Entry → Senior', blurb: 'Linac treatment delivery, patient positioning and immobilization, IGRT, IMRT/VMAT, fractionation, ALARA and radiation safety, QA, side-effect monitoring.' },
-      { id: 'hc-spd', title: 'Sterile Processing Technician', level: 'Entry → Mid', blurb: 'Decontamination, sterilization cycles, instrument inspection and tray assembly, IFU, Spaulding classification, monitoring (BI/CI/Bowie-Dick), tracking and recall.' }
+      { id: 'hc-spd', title: 'Sterile Processing Technician', level: 'Entry → Mid', blurb: 'Decontamination, sterilization cycles, instrument inspection and tray assembly, IFU, Spaulding classification, monitoring (BI/CI/Bowie-Dick), tracking and recall.' },
+      { id: 'hc-mri', title: 'MRI Technologist', level: 'Entry → Senior', blurb: 'Magnet safety and zones, ferromagnetic screening, pulse sequences (T1/T2/FLAIR/DWI), contrast and NSF/eGFR, SAR and acoustic noise, implant/device compatibility, positioning, image quality and artifacts, patient care.' },
+      { id: 'hc-cathlab', title: 'Cardiovascular / Cath Lab Technologist', level: 'Mid → Senior', blurb: 'Hemodynamics and waveforms, coronary anatomy and angiography, sterile field, scrub/monitor/circulate roles, PCI and stents, ACLS and emergencies, radiation safety, closure devices, STEMI activation.' },
+      { id: 'hc-histo', title: 'Histotechnologist', level: 'Entry → Mid', blurb: 'Grossing support, fixation, processing, embedding, microtomy, H&E and special stains, IHC, frozen sections, QC and troubleshooting, specimen identification and CLIA.' }
     ]
   },
   {
@@ -614,7 +617,8 @@ window.CATALOG = [
       { id: 'en-water', title: 'Water / Wastewater Engineer', level: 'Entry → Senior', blurb: 'Drinking water and wastewater treatment processes, hydraulics and pumping, Clean Water Act / NPDES, design flows, nutrient removal, distribution and collection systems.' },
       { id: 'en-bim', title: 'BIM Manager / Coordinator', level: 'Mid → Senior', blurb: 'Revit and model authoring, clash detection (Navisworks), LOD and model standards, BIM execution plans, trade coordination, 4D/5D, common data environment, clash resolution workflow and handover.' },
       { id: 'en-surveyor', title: 'Land Surveyor / Survey Manager', level: 'Entry → Senior', blurb: 'Boundary and topographic surveys, GPS/GNSS and RTK, total stations, legal descriptions and plats, ALTA surveys, datums and coordinate systems, control networks, licensure (PLS) and liability.' },
-      { id: 'en-commissioning', title: 'Commissioning Engineer (Cx)', level: 'Mid → Senior', blurb: 'Building systems commissioning, OPR and Basis of Design, functional performance testing, BAS and control sequences, prefunctional checklists, LEED fundamental/enhanced Cx, retro- and re-commissioning, systems manual and turnover.' }
+      { id: 'en-commissioning', title: 'Commissioning Engineer (Cx)', level: 'Mid → Senior', blurb: 'Building systems commissioning, OPR and Basis of Design, functional performance testing, BAS and control sequences, prefunctional checklists, LEED fundamental/enhanced Cx, retro- and re-commissioning, systems manual and turnover.' },
+      { id: 'en-controls-proj', title: 'Project Controls Engineer / Cost Engineer', level: 'Mid → Senior', blurb: 'Cost control and forecasting, CPM scheduling, earned value (CPI/SPI/EAC), baselines and change management, risk and contingency, cash flow, WBS, trending and reporting, claims support.' }
     ]
   },
   {
@@ -714,7 +718,9 @@ window.CATALOG = [
       { id: 'hs-chef', title: 'Executive Chef / Culinary Director', level: 'Mid → Senior', blurb: 'Menu engineering, food & prime cost, HACCP, brigade, labor, consistency.' },
       { id: 'hs-casino', title: 'Casino / Gaming Operations Manager', level: 'Mid → Senior', blurb: 'Floor ops, drop/hold/win, Title 31 AML, surveillance, responsible gaming, internal controls.' },
       { id: 'hs-merchandiser', title: 'Retail Buyer / Merchandiser', level: 'Mid → Senior', blurb: 'Assortment, open-to-buy, IMU and maintained margin, markdowns, vendors, sell-through, GMROI, allocation.' },
-      { id: 'hs-crebroker', title: 'Commercial Real Estate Broker', level: 'Entry → Senior', blurb: 'Tenant and landlord rep, office/retail/industrial/multifamily, gross vs NNN leases, NOI and cap rates, deal underwriting, negotiation, LOI to closing, prospecting, licensing and fiduciary duty.' }
+      { id: 'hs-crebroker', title: 'Commercial Real Estate Broker', level: 'Entry → Senior', blurb: 'Tenant and landlord rep, office/retail/industrial/multifamily, gross vs NNN leases, NOI and cap rates, deal underwriting, negotiation, LOI to closing, prospecting, licensing and fiduciary duty.' },
+      { id: 'hs-appraiser', title: 'Real Estate Appraiser', level: 'Entry → Senior', blurb: 'Three approaches to value, USPAP, comparable selection and adjustments, highest and best use, GLA/ANSI measurement, cost and income approaches, reconciliation, appraiser independence, URAR forms and licensure.' },
+      { id: 'hs-lp', title: 'Loss Prevention / Asset Protection Manager', level: 'Mid → Senior', blurb: 'Shrink reduction, internal vs external theft, investigations and interviews, organized retail crime, CCTV/EAS, inventory audits, safety, use of force and detention law, metrics.' }
     ]
   },
   {

@@ -223,50 +223,90 @@ Government & Public Sector (field `gov`) — cube `gov-core`:
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 - [x] hs-crebroker — Commercial Real Estate Broker — 2026-12-03 (built — distinct from `hs-realestate` residential and `bk-cre` lending: tenant/landlord rep, office/retail/industrial/multifamily, gross vs NNN, NOI/cap rates, underwriting, negotiation, LOI-to-close, fiduciary duty — see Done)
-- [ ] hs-appraiser — Real Estate Appraiser (valuation approaches, USPAP, comps, reports, licensure)
-- [ ] hs-lp — Loss Prevention / Asset Protection Manager (shrink, investigations, ORC, CCTV, audits, safety)
+- [x] hs-appraiser — Real Estate Appraiser — 2026-12-04 (built — three approaches to value, USPAP, comp adjustments/paired sales, highest and best use, GLA/ANSI, cost and income approaches, reconciliation, appraiser independence, URAR, licensure — see Done)
+- [x] hs-lp — Loss Prevention / Asset Protection Manager — 2026-12-04 (built — shrink diagnosis, internal/external theft, exception reporting, non-coercive investigations, ORC, CCTV/EAS, audits, safety, shopkeeper's privilege, metrics — see Done)
 
 ### Fresh batch (added 2026-12-02) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
 Technology & Product (field `tech`) — cubes `swe` / `data` / `sec` / `prod`:
 - [ ] tc-prompteng — AI / Prompt Engineer (LLM app building, prompting, RAG, evals, guardrails, cost/latency) — verify vs `ai-pm`/`da-ml`/`da-mlops`
-- [ ] da-analyticseng — Analytics Engineer (dbt, data modeling, warehouse, testing, semantic layer) — verify vs `da-eng`/`da-analyst`
-- [ ] sec-grc — Security GRC / Compliance Analyst (risk assessments, SOC 2/ISO 27001, controls, audits, policy) — verify vs existing `sec-*`
-- [ ] tc-salesforce-dev — Salesforce Developer / Administrator (Apex, flows, config, integrations) — verify vs `qa-sfdc`/`entapps`
+- [x] da-analyticseng — Analytics Engineer — skipped: semantic duplicate of existing `da-ae` "Analytics Engineer", confirmed 2026-12-04
+- [x] sec-grc — Security GRC / Compliance Analyst — skipped: already in catalog as `sec-grc` "GRC Analyst", confirmed 2026-12-04
+- [x] tc-salesforce-dev — Salesforce Developer / Administrator — skipped: semantic duplicate of existing `ea-sfadm` "Salesforce Administrator" + `ea-sfdev` "Salesforce Developer", confirmed 2026-12-04
 
 Finance & Accounting (field `fin`) — cubes `accops` / `audit`:
-- [ ] fa-cost — Cost Accountant (standard costing, variance analysis, inventory, manufacturing) — verify vs `fa-staff`
-- [ ] fa-revacct — Revenue Accountant (ASC 606, revenue recognition, contracts, SSP) — verify vs `fa-secrep`
+- [x] fa-cost — Cost Accountant — skipped: semantic duplicate of existing `fs-cost` "Cost Accountant", confirmed 2026-12-04
+- [x] fa-revacct — Revenue Accountant — skipped: semantic duplicate of existing `fs-rev` "Revenue Accountant (ASC 606)", confirmed 2026-12-04
 
 Healthcare & Allied Health (field `health`) — cube `health-clin`:
-- [ ] hc-mri — MRI Technologist (safety zones, sequences, contrast, screening, positioning) — verify vs `hc-radtech`
-- [ ] hc-cathlab — Cardiovascular / Cath Lab Technologist (hemodynamics, angiography, sterile field, emergencies)
-- [ ] hc-histo — Histotechnologist (grossing support, embedding, microtomy, staining, QC)
+- [x] hc-mri — MRI Technologist — 2026-12-04 (built — distinct from `hc-radtech`: magnet safety zones, ferromagnetic screening, MR Safe/Conditional/Unsafe implants, physics/TR-TE, T1/T2/FLAIR/DWI, gadolinium and NSF, SAR/acoustic noise, quench, artifacts, patient care — see Done)
+- [x] hc-cathlab — Cardiovascular / Cath Lab Technologist — 2026-12-04 (built — scrub/monitor/circulate roles, coronary anatomy/dominance, hemodynamic waveforms, sterile field, PCI/stents, STEMI/door-to-balloon, VF emergency/ACLS, radiation ALARA, radial vs femoral access — see Done)
+- [x] hc-histo — Histotechnologist — 2026-12-04 (built — accession-to-slide workflow, fixation (10% NBF), processing, embedding/orientation, microtomy troubleshooting, H&E, special stains, IHC/antigen retrieval, frozen sections, QC/specimen identity — see Done)
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
 - [ ] sm-seo — SEO Specialist / Technical SEO Manager (technical SEO, on-page, link building, Core Web Vitals) — verify vs `sm-content`
 - [ ] sm-email — Email Marketing Manager (deliverability, segmentation, automation, CAN-SPAM) — verify vs `sm-lifecycle`
 
 HR & People (field `hr`) — cube `hr-ops`:
-- [ ] hr-comp — Compensation & Benefits Analyst / Total Rewards (pay structures, benchmarking, equity, benefits) — verify vs `hr-payroll`
-- [ ] hr-ta — Talent Acquisition Manager / Recruiting Lead (sourcing strategy, pipeline, employer brand, metrics) — verify vs `hr-rec`
+- [x] hr-comp — Compensation & Benefits Analyst / Total Rewards — skipped: already in catalog as `hr-comp` "Compensation & Benefits Manager", confirmed 2026-12-04
+- [x] hr-ta — Talent Acquisition Manager / Recruiting Lead — skipped: already in catalog as `hr-ta` "Talent Acquisition Manager", confirmed 2026-12-04
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
-- [ ] en-controls-proj — Project Controls Engineer / Cost Engineer (cost control, scheduling, EVM, forecasting) — verify vs `en-est`
+- [x] en-controls-proj — Project Controls Engineer / Cost Engineer — 2026-12-04 (built — distinct from `en-est` estimating: baselines/change control, CPM and float, earned value (PV/EV/AC, CPI/SPI), EAC forecasting, trends, contingency vs risk, WBS/cost-coding, cash-flow S-curve, schedule quality, reporting — see Done)
 - [ ] en-hvac — HVAC / Mechanical Design Engineer (load calcs, equipment selection, ductwork, energy codes) — verify vs `en-mep`
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
-- [ ] tr-hvactech — HVAC Technician (install, troubleshooting, refrigerant/EPA 608, controls) — verify vs `tr-*`
+- [x] tr-hvactech — HVAC Technician — skipped: semantic duplicate of existing `tr-hvac` "HVAC Technician", confirmed 2026-12-04
 - [ ] tr-glazier — Glazier (glass/curtain wall install, cutting, sealing, safety)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-planner — Urban / City Planner (zoning, land use, comprehensive plans, permitting, public engagement)
+- [x] gv-planner — Urban / City Planner — skipped: already in catalog as `gv-planner` "Urban / City Planner", confirmed 2026-12-04
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 - [ ] hs-revmgr — Hotel Revenue Manager (RevPAR, ADR, forecasting, pricing, distribution/OTAs) — verify vs `hs-hotel`
 
 Legal (field `biz`) — cube `legal`:
-- [ ] lg-compliance — Corporate Compliance Officer (compliance programs, codes of conduct, investigations, training) — verify vs `lg-privacy`/`biz-tprisk`
+- [x] lg-compliance — Corporate Compliance Officer — skipped: semantic duplicate of existing `lg-comp` "Corporate Compliance Manager", confirmed 2026-12-04
+
+### Fresh batch (added 2026-12-04) — in-demand real titles, good salaries across varied verticals; all checked NOT in catalog as of 2026-12-04; still run the catalog/src novelty check and skip any semantic duplicate before building
+
+Technology & Product (field `tech`) — cubes `swe` / `data` / `sec`:
+- [ ] tc-fde — Forward Deployed Engineer (customer-embedded implementation, integrations, solutioning, scripting, stakeholder management) — verify vs `inf-sa`/`sm-se`
+- [ ] sec-aisec — AI Security / ML Red Team Engineer (prompt injection, model/data poisoning, jailbreaks, guardrails, AI threat modeling) — verify vs `sec-appsec`
+- [ ] da-dataqual — Data Quality / Data Reliability Engineer (data SLAs/SLOs, testing, lineage, anomaly detection, incident response) — verify vs `da-eng`/`da-gov`
+
+Healthcare & Allied Health (field `health`) — cube `health-clin`:
+- [ ] hc-cyto — Cytotechnologist (Pap and FNA screening, specimen prep, abnormal cell identification, Bethesda, QC) — distinct from `hc-histo`
+- [ ] hc-dialysis — Dialysis Technician / Nephrology Technician (hemodialysis setup, water treatment, vascular access, monitoring, safety)
+- [ ] hc-sleep — Polysomnographic (Sleep) Technologist (PSG hookup, sleep staging/scoring, CPAP titration, apnea, safety)
+- [ ] hc-eeg — Neurodiagnostic / EEG Technologist (10-20 electrode placement, montages, seizures/epileptiform patterns, evoked potentials, artifacts)
+- [ ] hc-bmet — Biomedical Equipment Technician (BMET) (medical device repair and PM, electrical safety testing, recalls, work orders) — distinct from `en-biomed` design
+
+Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
+- [ ] fa-sysanalyst — Financial Systems Analyst (ERP finance config, reconciliations and close automation, reporting, controls) — verify vs `it-entapps`
+- [ ] fa-loansvc — Loan Servicing / Portfolio Specialist (payment processing, escrow, modifications, delinquency/default, investor reporting) — verify vs `bk-*`
+
+Sales & Marketing (field `sales`) — cube `sm-spec`:
+- [ ] sm-enable — Sales Enablement Manager (onboarding, playbooks, content, tooling, training, ramp and quota attainment) — verify vs `hr-ld`/`sm-revops`
+
+HR & People (field `hr`) — cube `hr-ops`:
+- [ ] hr-leaves — Leave of Absence / Disability Specialist (FMLA, ADA accommodations, STD/LTD, workers' comp coordination, return-to-work) — verify vs `hr-payroll`/`hr-er`
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-cad — Design Drafter / CAD Designer (AutoCAD/Civil 3D/Revit, construction drawings, detailing, drawing standards, coordination)
+- [ ] en-qaqc — Construction QA/QC Manager (inspection and test plans, submittals, NCRs, materials testing, punch/turnover) — verify vs `en-safety`/`en-super`
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-tilesetter — Tile & Marble Setter (substrate prep, waterproofing, layout, setting, grouting, large-format, wet-area detailing)
+- [ ] tr-lowvolt — Low Voltage / Telecom Technician (structured cabling, fiber/copper terminations, BICSI, testing and certification, racks)
+- [ ] tr-concrete — Concrete Finisher (placement, screeding and floating, finishing, forms, curing, flatwork tolerances, safety)
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-gis — GIS Analyst / Specialist (spatial data, ArcGIS, geoprocessing, mapping, data quality, public-facing data)
+- [ ] gv-correctional — Correctional Officer (security and supervision, de-escalation, contraband, counts, reports, use-of-force policy)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-escrow — Escrow / Title Officer (title search and exam, settlement, closing disclosure, disbursement, trust accounting, compliance)
 
 ### Fresh batch (added 2026-11-07) — verified NOT in catalog; build these first
 
@@ -631,3 +671,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] tr-roofer — Roofer — 2026-12-03 (placed in `trades-core` cube)
 - [x] gv-inspector — Building Inspector / Code Enforcement Officer — 2026-12-03 (placed in `gov-core` cube)
 - [x] hs-crebroker — Commercial Real Estate Broker — 2026-12-03 (placed in `hosp-core` cube)
+- [x] hs-appraiser — Real Estate Appraiser — 2026-12-04 (placed in `hosp-core` cube)
+- [x] hs-lp — Loss Prevention / Asset Protection Manager — 2026-12-04 (placed in `hosp-core` cube)
+- [x] hc-mri — MRI Technologist — 2026-12-04 (placed in `health-clin` cube)
+- [x] hc-cathlab — Cardiovascular / Cath Lab Technologist — 2026-12-04 (placed in `health-clin` cube)
+- [x] hc-histo — Histotechnologist — 2026-12-04 (placed in `health-clin` cube)
+- [x] en-controls-proj — Project Controls Engineer / Cost Engineer — 2026-12-04 (placed in `en-spec` cube)
