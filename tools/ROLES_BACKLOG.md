@@ -229,7 +229,7 @@ Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 ### Fresh batch (added 2026-12-02) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
 Technology & Product (field `tech`) — cubes `swe` / `data` / `sec` / `prod`:
-- [ ] tc-prompteng — AI / Prompt Engineer (LLM app building, prompting, RAG, evals, guardrails, cost/latency) — verify vs `ai-pm`/`da-ml`/`da-mlops`
+- [x] tc-prompteng — AI / Prompt Engineer — skipped: semantic duplicate of existing `da-llm` "AI / LLM Engineer" (RAG, agents, evaluation, guardrails, prompt injection, cost and latency), confirmed 2026-12-05
 - [x] da-analyticseng — Analytics Engineer — skipped: semantic duplicate of existing `da-ae` "Analytics Engineer", confirmed 2026-12-04
 - [x] sec-grc — Security GRC / Compliance Analyst — skipped: already in catalog as `sec-grc` "GRC Analyst", confirmed 2026-12-04
 - [x] tc-salesforce-dev — Salesforce Developer / Administrator — skipped: semantic duplicate of existing `ea-sfadm` "Salesforce Administrator" + `ea-sfdev` "Salesforce Developer", confirmed 2026-12-04
@@ -244,8 +244,8 @@ Healthcare & Allied Health (field `health`) — cube `health-clin`:
 - [x] hc-histo — Histotechnologist — 2026-12-04 (built — accession-to-slide workflow, fixation (10% NBF), processing, embedding/orientation, microtomy troubleshooting, H&E, special stains, IHC/antigen retrieval, frozen sections, QC/specimen identity — see Done)
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
-- [ ] sm-seo — SEO Specialist / Technical SEO Manager (technical SEO, on-page, link building, Core Web Vitals) — verify vs `sm-content`
-- [ ] sm-email — Email Marketing Manager (deliverability, segmentation, automation, CAN-SPAM) — verify vs `sm-lifecycle`
+- [x] sm-seo — SEO Specialist / Technical SEO Manager — 2026-12-05 (built — distinct from `sm-content` content/SEO marketing: technical SEO — crawl/render/index pipeline, robots vs noindex, canonicalization, Core Web Vitals, structured data, site architecture, JS SEO, migrations/301s, white-hat links, measurement — see Done)
+- [x] sm-email — Email Marketing Manager — skipped: semantic duplicate of existing `sm-lifecycle` "Lifecycle / Retention Marketing Manager" (email/SMS, segmentation, automation, deliverability), confirmed 2026-12-05
 
 HR & People (field `hr`) — cube `hr-ops`:
 - [x] hr-comp — Compensation & Benefits Analyst / Total Rewards — skipped: already in catalog as `hr-comp` "Compensation & Benefits Manager", confirmed 2026-12-04
@@ -253,17 +253,17 @@ HR & People (field `hr`) — cube `hr-ops`:
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 - [x] en-controls-proj — Project Controls Engineer / Cost Engineer — 2026-12-04 (built — distinct from `en-est` estimating: baselines/change control, CPM and float, earned value (PV/EV/AC, CPI/SPI), EAC forecasting, trends, contingency vs risk, WBS/cost-coding, cash-flow S-curve, schedule quality, reporting — see Done)
-- [ ] en-hvac — HVAC / Mechanical Design Engineer (load calcs, equipment selection, ductwork, energy codes) — verify vs `en-mep`
+- [x] en-hvac — HVAC / Mechanical Design Engineer — 2026-12-05 (built — distinct from `en-mep` multi-discipline generalist: deep HVAC design — cooling/heating load calcs, psychrometrics, ventilation (ASHRAE 62.1), VAV/VRF/DOAS selection, duct and hydronic sizing, energy codes, refrigerants, controls/sequences — see Done)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
 - [x] tr-hvactech — HVAC Technician — skipped: semantic duplicate of existing `tr-hvac` "HVAC Technician", confirmed 2026-12-04
-- [ ] tr-glazier — Glazier (glass/curtain wall install, cutting, sealing, safety)
+- [x] tr-glazier — Glazier — 2026-12-05 (built — glass types (annealed/tempered/laminated), storefront vs curtain wall, insulated units, sealants and setting blocks, water management and weeps, Low-E, measuring/cutting, shop drawings, safe handling and fall protection — see Done)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
 - [x] gv-planner — Urban / City Planner — skipped: already in catalog as `gv-planner` "Urban / City Planner", confirmed 2026-12-04
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
-- [ ] hs-revmgr — Hotel Revenue Manager (RevPAR, ADR, forecasting, pricing, distribution/OTAs) — verify vs `hs-hotel`
+- [x] hs-revmgr — Hotel Revenue Manager — 2026-12-05 (built — distinct from `hs-hotel` operations: ADR/occupancy/RevPAR, TRevPAR/GOPPAR, demand forecasting and booking pace, dynamic pricing and rate fences, OTA distribution mix, overbooking, segmentation/displacement, STR comp-set, length-of-stay controls, RMS — see Done)
 
 Legal (field `biz`) — cube `legal`:
 - [x] lg-compliance — Corporate Compliance Officer — skipped: semantic duplicate of existing `lg-comp` "Corporate Compliance Manager", confirmed 2026-12-04
@@ -271,8 +271,8 @@ Legal (field `biz`) — cube `legal`:
 ### Fresh batch (added 2026-12-04) — in-demand real titles, good salaries across varied verticals; all checked NOT in catalog as of 2026-12-04; still run the catalog/src novelty check and skip any semantic duplicate before building
 
 Technology & Product (field `tech`) — cubes `swe` / `data` / `sec`:
-- [ ] tc-fde — Forward Deployed Engineer (customer-embedded implementation, integrations, solutioning, scripting, stakeholder management) — verify vs `inf-sa`/`sm-se`
-- [ ] sec-aisec — AI Security / ML Red Team Engineer (prompt injection, model/data poisoning, jailbreaks, guardrails, AI threat modeling) — verify vs `sec-appsec`
+- [x] tc-fde — Forward Deployed Engineer — 2026-12-05 (built — distinct from `inf-sa` pre-sales architecture and `sm-se` sales engineering: post-sale customer-embedded build, discovery/quick wins, messy-data integration, scope management, prototyping vs hardening, handoff/runbooks, product feedback loop, cross-system debugging — see Done)
+- [x] sec-aisec — AI Security / ML Red Team Engineer — 2026-12-05 (built — distinct from `sec-appsec`: AI threat modeling, prompt injection (direct/indirect) and defenses, data/model poisoning, model data leakage, agentic/tool-use risk, guardrails and their limits, adversarial examples, AI red teaming, OWASP LLM Top 10 / NIST AI RMF / MITRE ATLAS — see Done)
 - [ ] da-dataqual — Data Quality / Data Reliability Engineer (data SLAs/SLOs, testing, lineage, anomaly detection, incident response) — verify vs `da-eng`/`da-gov`
 
 Healthcare & Allied Health (field `health`) — cube `health-clin`:
@@ -531,6 +531,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] sm-seo — SEO Specialist / Technical SEO Manager — 2026-12-05 (placed in `sm-spec` cube)
+- [x] en-hvac — HVAC / Mechanical Design Engineer — 2026-12-05 (placed in `en-spec` cube)
+- [x] tr-glazier — Glazier — 2026-12-05 (placed in `trades-core` cube)
+- [x] hs-revmgr — Hotel Revenue Manager — 2026-12-05 (placed in `hosp-core` cube)
+- [x] tc-fde — Forward Deployed Engineer — 2026-12-05 (placed in `swe` cube)
+- [x] sec-aisec — AI Security / ML Red Team Engineer — 2026-12-05 (placed in `sec` cube)
 - [x] ed-teacher — K-12 Teacher — 2026-10-29
 - [x] ed-prof — Professor / Instructor — 2026-10-29
 - [x] ed-principal — School Principal / Administrator — 2026-10-29

@@ -275,7 +275,8 @@ window.CATALOG = [
       { id: 'swe-mob', title: 'Mobile Engineer (iOS / Android)', level: 'Mid → Senior', blurb: 'SwiftUI, Jetpack Compose, React Native, offline, performance, releases.' },
       { id: 'swe-staff', title: 'Staff / Principal Engineer', level: 'Staff · Principal', blurb: 'Technical strategy, cross-team architecture, influence, reliability, mentoring.' },
       { id: 'tc-gamedev', title: 'Game Developer / Gameplay Engineer', level: 'Mid → Senior', blurb: 'Game loop, delta time, frame budget, physics and collision, ECS, game feel, networking, optimization.' },
-      { id: 'tc-devrel', title: 'Developer Advocate / DevRel', level: 'Mid → Senior', blurb: 'Developer experience, docs and demos, community, feedback loop to product, activation metrics, talks, authenticity.' }
+      { id: 'tc-devrel', title: 'Developer Advocate / DevRel', level: 'Mid → Senior', blurb: 'Developer experience, docs and demos, community, feedback loop to product, activation metrics, talks, authenticity.' },
+      { id: 'tc-fde', title: 'Forward Deployed Engineer', level: 'Mid → Senior', blurb: 'Customer-embedded implementation and integrations, discovery and quick wins, messy-data ingestion, scope management, prototyping vs hardening, stakeholder judgment, handoff and runbooks, product feedback loop, and cross-system debugging.' }
     ]
   },
   {
@@ -324,7 +325,8 @@ window.CATALOG = [
       { id: 'sec-arch', title: 'Security Architect', level: 'Principal', blurb: 'Zero trust design, threat modeling, data protection, AI security.' },
       { id: 'sec-appsec', title: 'Application Security Engineer', level: 'Mid → Senior', blurb: 'Secure SDLC, threat modeling, SAST/DAST, injection and XSS, supply chain, auth flaws, dev partnership.' },
       { id: 'sec-ir', title: 'Incident Response / Digital Forensics Analyst', level: 'Mid → Senior', blurb: 'IR lifecycle, containment, forensics, order of volatility, chain of custody, ransomware, root cause.' },
-      { id: 'sec-ciso', title: 'CISO / Head of Security', level: 'Executive', blurb: 'Strategy, board reporting, budget, regulation, crisis leadership.' }
+      { id: 'sec-ciso', title: 'CISO / Head of Security', level: 'Executive', blurb: 'Strategy, board reporting, budget, regulation, crisis leadership.' },
+      { id: 'sec-aisec', title: 'AI Security / ML Red Team Engineer', level: 'Mid → Senior', blurb: 'AI threat modeling, prompt injection (direct and indirect) and defenses, data and model poisoning, model data leakage, agentic/tool-use risk, guardrails and their limits, adversarial examples, AI red teaming, and frameworks (OWASP LLM Top 10, NIST AI RMF, MITRE ATLAS).' }
     ]
   },
   {
@@ -599,7 +601,8 @@ window.CATALOG = [
       { id: 'sm-tam', title: 'Technical Account Manager (TAM)', level: 'Mid → Senior', blurb: 'Post-sales technical ownership, onboarding and success plans, escalation management, adoption, health scores, renewals and expansion, multi-threading, internal bridge to engineering.' },
       { id: 'sm-ppc', title: 'Paid Media / PPC Manager', level: 'Mid → Senior', blurb: 'Google/Meta ads, CPC/CPA/ROAS, Quality Score and the auction, match types and negatives, smart bidding, creative testing, attribution and incrementality, budget allocation, landing-page optimization.' },
       { id: 'sm-influencer', title: 'Influencer Marketing Manager', level: 'Mid → Senior', blurb: 'Creator sourcing and vetting, briefs and contracts, FTC disclosure, whitelisting and usage rights, campaign ROI and EMV, micro vs macro creators, fraud and fake followers, measurement and attribution.' },
-      { id: 'sm-mktanalyst', title: 'Marketing Analyst', level: 'Entry → Senior', blurb: 'Campaign and channel analytics, multi-touch attribution, marketing-mix modeling, dashboards and reporting, funnel and cohort analysis, A/B test readout, ROI and CAC/LTV, SQL and data storytelling.' }
+      { id: 'sm-mktanalyst', title: 'Marketing Analyst', level: 'Entry → Senior', blurb: 'Campaign and channel analytics, multi-touch attribution, marketing-mix modeling, dashboards and reporting, funnel and cohort analysis, A/B test readout, ROI and CAC/LTV, SQL and data storytelling.' },
+      { id: 'sm-seo', title: 'SEO Specialist / Technical SEO Manager', level: 'Mid → Senior', blurb: 'Crawling, rendering, indexing and the search pipeline, robots.txt vs noindex, canonicalization, Core Web Vitals, structured data, site architecture and internal linking, keyword intent, migrations and 301s, JavaScript SEO, white-hat link building and measurement.' }
     ]
   },
   {
@@ -618,7 +621,8 @@ window.CATALOG = [
       { id: 'en-bim', title: 'BIM Manager / Coordinator', level: 'Mid → Senior', blurb: 'Revit and model authoring, clash detection (Navisworks), LOD and model standards, BIM execution plans, trade coordination, 4D/5D, common data environment, clash resolution workflow and handover.' },
       { id: 'en-surveyor', title: 'Land Surveyor / Survey Manager', level: 'Entry → Senior', blurb: 'Boundary and topographic surveys, GPS/GNSS and RTK, total stations, legal descriptions and plats, ALTA surveys, datums and coordinate systems, control networks, licensure (PLS) and liability.' },
       { id: 'en-commissioning', title: 'Commissioning Engineer (Cx)', level: 'Mid → Senior', blurb: 'Building systems commissioning, OPR and Basis of Design, functional performance testing, BAS and control sequences, prefunctional checklists, LEED fundamental/enhanced Cx, retro- and re-commissioning, systems manual and turnover.' },
-      { id: 'en-controls-proj', title: 'Project Controls Engineer / Cost Engineer', level: 'Mid → Senior', blurb: 'Cost control and forecasting, CPM scheduling, earned value (CPI/SPI/EAC), baselines and change management, risk and contingency, cash flow, WBS, trending and reporting, claims support.' }
+      { id: 'en-controls-proj', title: 'Project Controls Engineer / Cost Engineer', level: 'Mid → Senior', blurb: 'Cost control and forecasting, CPM scheduling, earned value (CPI/SPI/EAC), baselines and change management, risk and contingency, cash flow, WBS, trending and reporting, claims support.' },
+      { id: 'en-hvac', title: 'HVAC / Mechanical Design Engineer', level: 'Mid → Senior', blurb: 'Cooling and heating load calculations, psychrometrics, ventilation (ASHRAE 62.1), system selection (VAV/VRF/DOAS), duct and hydronic sizing, energy codes (ASHRAE 90.1/IECC), refrigerants, controls and sequences, and trade coordination.' }
     ]
   },
   {
@@ -676,7 +680,8 @@ window.CATALOG = [
       { id: 'tr-sheetmetal', title: 'Sheet Metal Worker', level: 'Entry → Journeyman', blurb: 'Fabrication and layout, pattern development, HVAC ductwork, SMACNA, seams and connections, materials and gauge, installation and sealing, blueprints.' },
       { id: 'tr-sprinklerfitter', title: 'Fire Sprinkler Fitter', level: 'Entry → Journeyman', blurb: 'Water-based fire protection, NFPA 13/13R/13D, wet/dry/preaction/deluge systems, hydraulics, pipe joining and hanging, seismic bracing, risers and valves, hydrostatic testing, impairments and safety.' },
       { id: 'tr-mason', title: 'Mason / Bricklayer', level: 'Entry → Journeyman', blurb: 'Brick, block and stone, mortar types, leads and coursing, bond patterns, reinforcement and ties, moisture management and flashing, joint tooling, repointing and restoration, scaffolding and silica safety.' },
-      { id: 'tr-roofer', title: 'Roofer', level: 'Entry → Journeyman', blurb: 'Steep- and low-slope systems, shingles and single-ply membranes, flashing and details, underlayment and ice-and-water shield, seam welding, drainage and ventilation, leak diagnosis, fall protection.' }
+      { id: 'tr-roofer', title: 'Roofer', level: 'Entry → Journeyman', blurb: 'Steep- and low-slope systems, shingles and single-ply membranes, flashing and details, underlayment and ice-and-water shield, seam welding, drainage and ventilation, leak diagnosis, fall protection.' },
+      { id: 'tr-glazier', title: 'Glazier', level: 'Apprentice → Journeyman', blurb: 'Glass and glazing systems, annealed/tempered/laminated glass, storefronts and curtain walls, insulated units, sealants and setting blocks, water management and weeps, Low-E coatings, measuring and cutting, shop drawings, and safe handling and fall protection.' }
     ]
   },
   {
@@ -720,7 +725,8 @@ window.CATALOG = [
       { id: 'hs-merchandiser', title: 'Retail Buyer / Merchandiser', level: 'Mid → Senior', blurb: 'Assortment, open-to-buy, IMU and maintained margin, markdowns, vendors, sell-through, GMROI, allocation.' },
       { id: 'hs-crebroker', title: 'Commercial Real Estate Broker', level: 'Entry → Senior', blurb: 'Tenant and landlord rep, office/retail/industrial/multifamily, gross vs NNN leases, NOI and cap rates, deal underwriting, negotiation, LOI to closing, prospecting, licensing and fiduciary duty.' },
       { id: 'hs-appraiser', title: 'Real Estate Appraiser', level: 'Entry → Senior', blurb: 'Three approaches to value, USPAP, comparable selection and adjustments, highest and best use, GLA/ANSI measurement, cost and income approaches, reconciliation, appraiser independence, URAR forms and licensure.' },
-      { id: 'hs-lp', title: 'Loss Prevention / Asset Protection Manager', level: 'Mid → Senior', blurb: 'Shrink reduction, internal vs external theft, investigations and interviews, organized retail crime, CCTV/EAS, inventory audits, safety, use of force and detention law, metrics.' }
+      { id: 'hs-lp', title: 'Loss Prevention / Asset Protection Manager', level: 'Mid → Senior', blurb: 'Shrink reduction, internal vs external theft, investigations and interviews, organized retail crime, CCTV/EAS, inventory audits, safety, use of force and detention law, metrics.' },
+      { id: 'hs-revmgr', title: 'Hotel Revenue Manager', level: 'Mid → Senior', blurb: 'ADR, occupancy and RevPAR, TRevPAR/GOPPAR, demand forecasting and booking pace, dynamic pricing and rate fences, distribution and OTA mix, overbooking, segmentation and displacement, comp-set/STR benchmarking, length-of-stay controls and RMS tools.' }
     ]
   },
   {
