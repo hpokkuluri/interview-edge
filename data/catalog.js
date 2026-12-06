@@ -473,7 +473,9 @@ window.CATALOG = [
       { id: 'hc-spd', title: 'Sterile Processing Technician', level: 'Entry → Mid', blurb: 'Decontamination, sterilization cycles, instrument inspection and tray assembly, IFU, Spaulding classification, monitoring (BI/CI/Bowie-Dick), tracking and recall.' },
       { id: 'hc-mri', title: 'MRI Technologist', level: 'Entry → Senior', blurb: 'Magnet safety and zones, ferromagnetic screening, pulse sequences (T1/T2/FLAIR/DWI), contrast and NSF/eGFR, SAR and acoustic noise, implant/device compatibility, positioning, image quality and artifacts, patient care.' },
       { id: 'hc-cathlab', title: 'Cardiovascular / Cath Lab Technologist', level: 'Mid → Senior', blurb: 'Hemodynamics and waveforms, coronary anatomy and angiography, sterile field, scrub/monitor/circulate roles, PCI and stents, ACLS and emergencies, radiation safety, closure devices, STEMI activation.' },
-      { id: 'hc-histo', title: 'Histotechnologist', level: 'Entry → Mid', blurb: 'Grossing support, fixation, processing, embedding, microtomy, H&E and special stains, IHC, frozen sections, QC and troubleshooting, specimen identification and CLIA.' }
+      { id: 'hc-histo', title: 'Histotechnologist', level: 'Entry → Mid', blurb: 'Grossing support, fixation, processing, embedding, microtomy, H&E and special stains, IHC, frozen sections, QC and troubleshooting, specimen identification and CLIA.' },
+      { id: 'hc-dialysis', title: 'Dialysis Technician', level: 'Entry → Mid', blurb: 'Hemodialysis machine setup and the dialysis circuit, water treatment and AAMI standards, vascular access (fistula/graft/catheter), cannulation, dry weight and fluid removal, intradialytic monitoring and complications, infection control, safety and alarms.' },
+      { id: 'hc-sleep', title: 'Polysomnographic (Sleep) Technologist', level: 'Entry → Senior', blurb: 'PSG hookup and the 10-20 system, EEG/EOG/EMG/ECG channels, sleep staging and AASM scoring, apnea vs hypopnea and the AHI, CPAP/BiPAP titration, oxygen and safety, artifact troubleshooting, patient education.' }
     ]
   },
   {
@@ -703,7 +705,8 @@ window.CATALOG = [
       { id: 'gv-revenue', title: 'Tax Examiner / Revenue Agent', level: 'Entry → Senior', blurb: 'Return examination, tax law, audits, integrity, documentation, fraud indicators.' },
       { id: 'gv-evidence', title: 'Property & Evidence Technician', level: 'Entry → Senior', blurb: 'Chain of custody, intake, storage, disposal, IAPE standards, testimony, inventory audits.' },
       { id: 'gv-parole', title: 'Probation / Parole Officer', level: 'Entry → Senior', blurb: 'Community supervision, risk-needs assessment, case management, violations and graduated sanctions, de-escalation, ethics, safety.' },
-      { id: 'gv-inspector', title: 'Building Inspector / Code Enforcement Officer', level: 'Entry → Senior', blurb: 'ICC model codes (IBC/IRC/NEC), permits and plan review, staged construction inspections, life-safety and egress, zoning, violations and due process, unpermitted work, ICC certification, impartiality and documentation.' }
+      { id: 'gv-inspector', title: 'Building Inspector / Code Enforcement Officer', level: 'Entry → Senior', blurb: 'ICC model codes (IBC/IRC/NEC), permits and plan review, staged construction inspections, life-safety and egress, zoning, violations and due process, unpermitted work, ICC certification, impartiality and documentation.' },
+      { id: 'gv-gis', title: 'GIS Analyst / Specialist', level: 'Entry → Senior', blurb: 'Spatial data and geodatabases, ArcGIS Pro and QGIS, projections and datums, geoprocessing and spatial analysis, cartography and map design, geocoding and data quality, public-facing web maps, Python/SQL, metadata and governance.' }
     ]
   },
   {

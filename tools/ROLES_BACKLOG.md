@@ -277,8 +277,8 @@ Technology & Product (field `tech`) — cubes `swe` / `data` / `sec`:
 
 Healthcare & Allied Health (field `health`) — cube `health-clin`:
 - [ ] hc-cyto — Cytotechnologist (Pap and FNA screening, specimen prep, abnormal cell identification, Bethesda, QC) — distinct from `hc-histo`
-- [ ] hc-dialysis — Dialysis Technician / Nephrology Technician (hemodialysis setup, water treatment, vascular access, monitoring, safety)
-- [ ] hc-sleep — Polysomnographic (Sleep) Technologist (PSG hookup, sleep staging/scoring, CPAP titration, apnea, safety)
+- [x] hc-dialysis — Dialysis Technician — 2026-12-06 (built — kidney function and diffusion vs ultrafiltration, the hemodialysis circuit, fistula/graft/catheter access and assessment, dry weight and fluid removal, water treatment and AAMI/chloramine, monitoring, intradialytic complications, air embolism, infection control, long-term patient care — see Done)
+- [x] hc-sleep — Polysomnographic (Sleep) Technologist — 2026-12-06 (built — PSG montage and the 10-20 system, AASM sleep staging, apnea vs hypopnea and the AHI, obstructive vs central, CPAP titration and PAP modes, oxygen/safety, artifact troubleshooting, anxious-patient care, split-night protocol, scoring standards — see Done)
 - [ ] hc-eeg — Neurodiagnostic / EEG Technologist (10-20 electrode placement, montages, seizures/epileptiform patterns, evoked potentials, artifacts)
 - [ ] hc-bmet — Biomedical Equipment Technician (BMET) (medical device repair and PM, electrical safety testing, recalls, work orders) — distinct from `en-biomed` design
 
@@ -302,7 +302,7 @@ Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
 - [ ] tr-concrete — Concrete Finisher (placement, screeding and floating, finishing, forms, curing, flatwork tolerances, safety)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-gis — GIS Analyst / Specialist (spatial data, ArcGIS, geoprocessing, mapping, data quality, public-facing data)
+- [x] gv-gis — GIS Analyst / Specialist — 2026-12-06 (built — vector vs raster, projections/datums and define-vs-reproject, geoprocessing (buffer/overlay/spatial join), ArcGIS/QGIS/PostGIS/Python automation, data quality and topology, cartography and normalization, geocoding pitfalls, web maps/dashboards, ethics/privacy — see Done)
 - [ ] gv-correctional — Correctional Officer (security and supervision, de-escalation, contraband, counts, reports, use-of-force policy)
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
@@ -683,3 +683,6 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] hc-cathlab — Cardiovascular / Cath Lab Technologist — 2026-12-04 (placed in `health-clin` cube)
 - [x] hc-histo — Histotechnologist — 2026-12-04 (placed in `health-clin` cube)
 - [x] en-controls-proj — Project Controls Engineer / Cost Engineer — 2026-12-04 (placed in `en-spec` cube)
+- [x] hc-dialysis — Dialysis Technician — 2026-12-06 (placed in `health-clin` cube)
+- [x] hc-sleep — Polysomnographic (Sleep) Technologist — 2026-12-06 (placed in `health-clin` cube)
+- [x] gv-gis — GIS Analyst / Specialist — 2026-12-06 (placed in `gov-core` cube)
