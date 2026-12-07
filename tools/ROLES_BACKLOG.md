@@ -273,27 +273,27 @@ Legal (field `biz`) — cube `legal`:
 Technology & Product (field `tech`) — cubes `swe` / `data` / `sec`:
 - [x] tc-fde — Forward Deployed Engineer — 2026-12-05 (built — distinct from `inf-sa` pre-sales architecture and `sm-se` sales engineering: post-sale customer-embedded build, discovery/quick wins, messy-data integration, scope management, prototyping vs hardening, handoff/runbooks, product feedback loop, cross-system debugging — see Done)
 - [x] sec-aisec — AI Security / ML Red Team Engineer — 2026-12-05 (built — distinct from `sec-appsec`: AI threat modeling, prompt injection (direct/indirect) and defenses, data/model poisoning, model data leakage, agentic/tool-use risk, guardrails and their limits, adversarial examples, AI red teaming, OWASP LLM Top 10 / NIST AI RMF / MITRE ATLAS — see Done)
-- [ ] da-dataqual — Data Quality / Data Reliability Engineer (data SLAs/SLOs, testing, lineage, anomaly detection, incident response) — verify vs `da-eng`/`da-gov`
+- [x] da-dataqual — Data Quality / Data Reliability Engineer — 2026-12-07 (built — distinct from `da-eng` pipeline-building and `da-gov` governance/catalog: data quality dimensions, observability (freshness/volume/schema/distribution/lineage), SLAs/SLOs/error budgets, testing with dbt and Great Expectations, anomaly detection limits, incident response and root cause, data contracts, reconciliation — see Done)
 
 Healthcare & Allied Health (field `health`) — cube `health-clin`:
-- [ ] hc-cyto — Cytotechnologist (Pap and FNA screening, specimen prep, abnormal cell identification, Bethesda, QC) — distinct from `hc-histo`
+- [x] hc-cyto — Cytotechnologist — 2026-12-07 (built — distinct from `hc-histo` tissue work: Pap test workflow and the Bethesda System, cell recognition and N:C ratio, koilocytes/HPV effect, non-gyn specimens (effusions, urine, FNA/ROSE), specimen adequacy, CLIA workload limits and rescreening QC, reactive vs malignant, false-negative humility — see Done)
 - [x] hc-dialysis — Dialysis Technician — 2026-12-06 (built — kidney function and diffusion vs ultrafiltration, the hemodialysis circuit, fistula/graft/catheter access and assessment, dry weight and fluid removal, water treatment and AAMI/chloramine, monitoring, intradialytic complications, air embolism, infection control, long-term patient care — see Done)
 - [x] hc-sleep — Polysomnographic (Sleep) Technologist — 2026-12-06 (built — PSG montage and the 10-20 system, AASM sleep staging, apnea vs hypopnea and the AHI, obstructive vs central, CPAP titration and PAP modes, oxygen/safety, artifact troubleshooting, anxious-patient care, split-night protocol, scoring standards — see Done)
 - [ ] hc-eeg — Neurodiagnostic / EEG Technologist (10-20 electrode placement, montages, seizures/epileptiform patterns, evoked potentials, artifacts)
 - [ ] hc-bmet — Biomedical Equipment Technician (BMET) (medical device repair and PM, electrical safety testing, recalls, work orders) — distinct from `en-biomed` design
 
 Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
-- [ ] fa-sysanalyst — Financial Systems Analyst (ERP finance config, reconciliations and close automation, reporting, controls) — verify vs `it-entapps`
+- [x] fa-sysanalyst — Financial Systems Analyst — 2026-12-07 (built — placed in `accops`; distinct from `it-entapps` IT leadership: ERP finance modules and chart-of-accounts design, close automation and reconciliations, system integrations and mapping, SOX controls/segregation of duties, financial reporting, implementations and data migration, troubleshooting — see Done)
 - [ ] fa-loansvc — Loan Servicing / Portfolio Specialist (payment processing, escrow, modifications, delinquency/default, investor reporting) — verify vs `bk-*`
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
-- [ ] sm-enable — Sales Enablement Manager (onboarding, playbooks, content, tooling, training, ramp and quota attainment) — verify vs `hr-ld`/`sm-revops`
+- [x] sm-enable — Sales Enablement Manager — 2026-12-07 (built — distinct from `hr-ld` general L&D and `sm-revops` ops/systems: onboarding and ramp time, training and certification, playbooks, sales content usage, tool selection/adoption, launch enablement, the manager-coaching partnership and skill-decay, enablement metrics (quota attainment/win rate/cycle) — see Done)
 
 HR & People (field `hr`) — cube `hr-ops`:
-- [ ] hr-leaves — Leave of Absence / Disability Specialist (FMLA, ADA accommodations, STD/LTD, workers' comp coordination, return-to-work) — verify vs `hr-payroll`/`hr-er`
+- [x] hr-leaves — Leave of Absence / Disability Specialist — 2026-12-07 (built — distinct from `hr-payroll`/`hr-er`: FMLA eligibility and notices, ADA accommodations and the interactive process, STD/LTD coordination, workers comp concurrency, intermittent-leave tracking, return-to-work, state/paid-leave patchwork, medical confidentiality, FMLA-cliff/ADA analysis — see Done)
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
-- [ ] en-cad — Design Drafter / CAD Designer (AutoCAD/Civil 3D/Revit, construction drawings, detailing, drawing standards, coordination)
+- [x] en-cad — Design Drafter / CAD Designer — 2026-12-07 (built — placed in `engcore`: AutoCAD/Civil 3D/Revit, CAD and drawing standards (NCS), model vs paper space and scale, construction drawing sets and cross-referencing, detailing, blocks and xrefs, 2D vs BIM and clash detection, dimensioning, revisions and cross-discipline coordination — see Done)
 - [ ] en-qaqc — Construction QA/QC Manager (inspection and test plans, submittals, NCRs, materials testing, punch/turnover) — verify vs `en-safety`/`en-super`
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
@@ -531,6 +531,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] da-dataqual — Data Quality / Data Reliability Engineer — 2026-12-07 (placed in `data` cube)
+- [x] hc-cyto — Cytotechnologist — 2026-12-07 (placed in `health-clin` cube)
+- [x] fa-sysanalyst — Financial Systems Analyst — 2026-12-07 (placed in `accops` cube)
+- [x] sm-enable — Sales Enablement Manager — 2026-12-07 (placed in `sm-spec` cube)
+- [x] hr-leaves — Leave of Absence / Disability Specialist — 2026-12-07 (placed in `hr-ops` cube)
+- [x] en-cad — Design Drafter / CAD Designer — 2026-12-07 (placed in `engcore` cube)
 - [x] sm-seo — SEO Specialist / Technical SEO Manager — 2026-12-05 (placed in `sm-spec` cube)
 - [x] en-hvac — HVAC / Mechanical Design Engineer — 2026-12-05 (placed in `en-spec` cube)
 - [x] tr-glazier — Glazier — 2026-12-05 (placed in `trades-core` cube)

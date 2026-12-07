@@ -174,7 +174,8 @@ window.CATALOG = [
       { id: 'fa-ar', title: 'Accounts Receivable, Credit & Collections', level: 'Specialist → Manager', blurb: 'Billing, cash application, collections, credit, DSO, disputes.' },
       { id: 'fa-ctrl', title: 'Accounting Manager / Controller', level: 'Manager → Controller', blurb: 'Close leadership, reporting, controls, audit, policies, team.' },
       { id: 'fa-secrep', title: 'SEC Reporting / Technical Accounting Manager', level: 'Manager → Senior', blurb: '10-K/10-Q filings, EDGAR, technical accounting memos (ASC), ASC 606/842/805, EPS, non-GAAP, SOX/ICFR, auditor coordination.' },
-      { id: 'fa-grant', title: 'Grant / Fund Accountant (Nonprofit & Government)', level: 'Entry → Senior', blurb: 'Fund accounting, donor-restricted net assets (ASC 958), Uniform Guidance (2 CFR 200), allowable and indirect costs, time and effort, drawdowns and SF-425 reporting, match, Single Audit, grant closeout.' }
+      { id: 'fa-grant', title: 'Grant / Fund Accountant (Nonprofit & Government)', level: 'Entry → Senior', blurb: 'Fund accounting, donor-restricted net assets (ASC 958), Uniform Guidance (2 CFR 200), allowable and indirect costs, time and effort, drawdowns and SF-425 reporting, match, Single Audit, grant closeout.' },
+      { id: 'fa-sysanalyst', title: 'Financial Systems Analyst', level: 'Mid → Senior', blurb: 'ERP finance modules, chart of accounts design, close automation and reconciliations, system integrations and mapping, SOX controls and segregation of duties, financial reporting, implementations and data migration, troubleshooting.' }
     ]
   },
   {
@@ -294,7 +295,8 @@ window.CATALOG = [
       { id: 'da-head', title: 'Head of Data & AI / CDO', level: 'Director · VP · CDO', blurb: 'Data and AI strategy, value, operating model, responsible AI, culture.' },
       { id: 'da-gov', title: 'Data Governance / Data Management Analyst', level: 'Mid → Senior', blurb: 'Data quality, metadata and catalog, lineage, business glossary, stewardship, MDM, classification, privacy.' },
       { id: 'da-compvis', title: 'Computer Vision Engineer', level: 'Mid → Senior', blurb: 'CNNs and transformers, detection and segmentation, IoU/mAP, data and augmentation, optimization, deployment.' },
-      { id: 'da-mlops', title: 'MLOps Engineer', level: 'Mid → Senior', blurb: 'Model deployment and serving, CI/CD for ML, feature stores, model registry, drift monitoring, retraining, reproducibility, scaling and cost.' }
+      { id: 'da-mlops', title: 'MLOps Engineer', level: 'Mid → Senior', blurb: 'Model deployment and serving, CI/CD for ML, feature stores, model registry, drift monitoring, retraining, reproducibility, scaling and cost.' },
+      { id: 'da-dataqual', title: 'Data Quality / Data Reliability Engineer', level: 'Mid → Senior', blurb: 'Data quality dimensions, observability (freshness/volume/schema/distribution/lineage), SLAs/SLOs, testing with dbt and Great Expectations, anomaly detection, incident response, data contracts, reconciliation.' }
     ]
   },
   {
@@ -475,7 +477,8 @@ window.CATALOG = [
       { id: 'hc-cathlab', title: 'Cardiovascular / Cath Lab Technologist', level: 'Mid → Senior', blurb: 'Hemodynamics and waveforms, coronary anatomy and angiography, sterile field, scrub/monitor/circulate roles, PCI and stents, ACLS and emergencies, radiation safety, closure devices, STEMI activation.' },
       { id: 'hc-histo', title: 'Histotechnologist', level: 'Entry → Mid', blurb: 'Grossing support, fixation, processing, embedding, microtomy, H&E and special stains, IHC, frozen sections, QC and troubleshooting, specimen identification and CLIA.' },
       { id: 'hc-dialysis', title: 'Dialysis Technician', level: 'Entry → Mid', blurb: 'Hemodialysis machine setup and the dialysis circuit, water treatment and AAMI standards, vascular access (fistula/graft/catheter), cannulation, dry weight and fluid removal, intradialytic monitoring and complications, infection control, safety and alarms.' },
-      { id: 'hc-sleep', title: 'Polysomnographic (Sleep) Technologist', level: 'Entry → Senior', blurb: 'PSG hookup and the 10-20 system, EEG/EOG/EMG/ECG channels, sleep staging and AASM scoring, apnea vs hypopnea and the AHI, CPAP/BiPAP titration, oxygen and safety, artifact troubleshooting, patient education.' }
+      { id: 'hc-sleep', title: 'Polysomnographic (Sleep) Technologist', level: 'Entry → Senior', blurb: 'PSG hookup and the 10-20 system, EEG/EOG/EMG/ECG channels, sleep staging and AASM scoring, apnea vs hypopnea and the AHI, CPAP/BiPAP titration, oxygen and safety, artifact troubleshooting, patient education.' },
+      { id: 'hc-cyto', title: 'Cytotechnologist', level: 'Entry → Senior', blurb: 'Pap test screening and the Bethesda System, cell recognition and N:C ratio, HPV co-testing, non-gyn specimens (effusions, urine, FNA/ROSE), specimen adequacy, CLIA workload limits and rescreening QC, reactive vs malignant.' }
     ]
   },
   {
@@ -513,7 +516,8 @@ window.CATALOG = [
       { id: 'en-structural', title: 'Structural Engineer', level: 'Mid → Senior', blurb: 'Load paths, ASCE 7 loads, steel (AISC) and concrete (ACI) design, lateral systems, seismic ductility, foundations, connections, PE ethics.' },
       { id: 'en-geotech', title: 'Geotechnical Engineer', level: 'Mid → Senior', blurb: 'Soil mechanics, site investigation, bearing capacity, settlement, slope stability, retaining walls, liquefaction, foundations.' },
       { id: 'en-fire', title: 'Fire Protection Engineer', level: 'Mid → Senior', blurb: 'NFPA 13 sprinklers, egress and NFPA 101, fire alarm, smoke control, hydraulics, fire modeling, performance-based design.' },
-      { id: 'en-mep', title: 'MEP / Building Systems Engineer', level: 'Mid → Senior', blurb: 'HVAC loads and systems, electrical distribution, plumbing design, energy codes (ASHRAE 90.1), ventilation, coordination, commissioning.' }
+      { id: 'en-mep', title: 'MEP / Building Systems Engineer', level: 'Mid → Senior', blurb: 'HVAC loads and systems, electrical distribution, plumbing design, energy codes (ASHRAE 90.1), ventilation, coordination, commissioning.' },
+      { id: 'en-cad', title: 'Design Drafter / CAD Designer', level: 'Entry → Senior', blurb: 'AutoCAD, Civil 3D and Revit, CAD and drawing standards (NCS), model vs paper space and scale, construction drawing sets, detailing, blocks and xrefs, 2D vs BIM and clash detection, dimensioning, revisions and coordination.' }
     ]
   },
   {
@@ -573,7 +577,8 @@ window.CATALOG = [
       { id: 'hr-peopleanalytics', title: 'People Analytics Manager', level: 'Mid → Senior', blurb: 'Workforce metrics, attrition modeling, engagement surveys, dashboards, data quality, ethics, workforce planning.' },
       { id: 'hr-od', title: 'Organizational Development Consultant', level: 'Mid → Senior', blurb: 'Diagnosis, change management, culture, team effectiveness, facilitation, resistance, OD models, measuring impact.' },
       { id: 'hr-talentmgmt', title: 'Talent Management / Succession Planning Manager', level: 'Mid → Senior', blurb: 'Talent reviews and calibration, 9-box, high-potential identification, succession planning and bench strength, development plans, key-role risk, retention of top talent, measuring talent-program impact.' },
-      { id: 'hr-dei', title: 'Diversity, Equity & Inclusion (DEI) Manager', level: 'Mid → Senior', blurb: 'DEI strategy and roadmap, ERGs, inclusive hiring and pay-equity analysis, representation metrics and goals, training and accountability, inclusion surveys, legal guardrails, executive buy-in and ROI.' }
+      { id: 'hr-dei', title: 'Diversity, Equity & Inclusion (DEI) Manager', level: 'Mid → Senior', blurb: 'DEI strategy and roadmap, ERGs, inclusive hiring and pay-equity analysis, representation metrics and goals, training and accountability, inclusion surveys, legal guardrails, executive buy-in and ROI.' },
+      { id: 'hr-leaves', title: 'Leave of Absence / Disability Specialist', level: 'Entry → Senior', blurb: 'FMLA eligibility and notices, ADA accommodations and the interactive process, STD/LTD coordination, workers comp concurrency, intermittent leave tracking, return-to-work, state/paid-leave laws, medical confidentiality.' }
     ]
   },
   {
@@ -604,7 +609,8 @@ window.CATALOG = [
       { id: 'sm-ppc', title: 'Paid Media / PPC Manager', level: 'Mid → Senior', blurb: 'Google/Meta ads, CPC/CPA/ROAS, Quality Score and the auction, match types and negatives, smart bidding, creative testing, attribution and incrementality, budget allocation, landing-page optimization.' },
       { id: 'sm-influencer', title: 'Influencer Marketing Manager', level: 'Mid → Senior', blurb: 'Creator sourcing and vetting, briefs and contracts, FTC disclosure, whitelisting and usage rights, campaign ROI and EMV, micro vs macro creators, fraud and fake followers, measurement and attribution.' },
       { id: 'sm-mktanalyst', title: 'Marketing Analyst', level: 'Entry → Senior', blurb: 'Campaign and channel analytics, multi-touch attribution, marketing-mix modeling, dashboards and reporting, funnel and cohort analysis, A/B test readout, ROI and CAC/LTV, SQL and data storytelling.' },
-      { id: 'sm-seo', title: 'SEO Specialist / Technical SEO Manager', level: 'Mid → Senior', blurb: 'Crawling, rendering, indexing and the search pipeline, robots.txt vs noindex, canonicalization, Core Web Vitals, structured data, site architecture and internal linking, keyword intent, migrations and 301s, JavaScript SEO, white-hat link building and measurement.' }
+      { id: 'sm-seo', title: 'SEO Specialist / Technical SEO Manager', level: 'Mid → Senior', blurb: 'Crawling, rendering, indexing and the search pipeline, robots.txt vs noindex, canonicalization, Core Web Vitals, structured data, site architecture and internal linking, keyword intent, migrations and 301s, JavaScript SEO, white-hat link building and measurement.' },
+      { id: 'sm-enable', title: 'Sales Enablement Manager', level: 'Mid → Senior', blurb: 'Onboarding and ramp time, training and certification, playbooks, sales content management and usage, tool selection and adoption, launch enablement, manager coaching partnership, metrics (quota attainment, win rate, cycle).' }
     ]
   },
   {
