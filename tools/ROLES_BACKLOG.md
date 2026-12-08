@@ -268,6 +268,41 @@ Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 Legal (field `biz`) — cube `legal`:
 - [x] lg-compliance — Corporate Compliance Officer — skipped: semantic duplicate of existing `lg-comp` "Corporate Compliance Manager", confirmed 2026-12-04
 
+### Fresh batch (added 2026-12-08) — in-demand real titles, good salaries across varied verticals; still run the catalog/src novelty check and skip any semantic duplicate before building (the clean fresh queue had dropped to ~3 buildable items, so this tops it up)
+
+Healthcare & Allied Health (field `health`) — cube `health-clin`:
+- [ ] hc-perfusion — Perfusionist (cardiopulmonary bypass circuit, oxygenators, anticoagulation/ACT, myocardial protection, blood management, ECMO)
+- [ ] hc-surgassist — Surgical First Assistant (tissue handling, retraction, hemostasis, suturing/closure, sterile technique, scope vs surgeon)
+- [ ] hc-genetic — Genetic Counselor (pedigree/risk assessment, test selection, variant interpretation, results counseling, ethics, non-directiveness)
+- [ ] hc-audiologist — Audiologist (audiometry, tympanometry, hearing-aid fitting, cochlear implants, balance/VNG, pediatric vs geriatric)
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-painter — Industrial / Commercial Painter & Coatings Applicator (surface prep/abrasive blasting, coating systems, DFT/mil gauges, spray application, containment, confined space)
+- [ ] tr-insulator — Mechanical Insulation Worker (pipe/duct/vessel insulation, materials, jacketing, vapor barriers, energy and personnel protection, asbestos awareness)
+- [ ] tr-pipelayer — Underground Utility / Pipelayer (trenching and shoring, grade and laser, water/sewer/storm pipe, bedding and backfill, locates, confined space)
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-epidemiologist — Public Health Epidemiologist (surveillance, outbreak investigation, study design, biostatistics, reportable diseases, communication)
+- [ ] gv-assessor — Property Assessor / Appraisal Specialist (mass appraisal, valuation approaches, exemptions, appeals, assessment ratios, equity) — verify vs `hs-appraiser`
+- [ ] gv-courtclerk — Court Clerk / Judicial Assistant (case files and dockets, filings, procedure, records and confidentiality, courtroom support, public service)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-exechousekeeper — Executive Housekeeper / Director of Housekeeping (room/public-area standards, labor and par levels, inventory, inspections, safety/bloodborne, turnover)
+- [ ] hs-fnb — Food & Beverage Director (outlets and banquets, menu and cost controls, labor, compliance and alcohol service, guest experience, P&L)
+- [ ] hs-clubmgr — Private Club / Golf Club General Manager (membership, F&B and events, board/committee relations, budgets, amenities, member experience)
+
+Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
+- [ ] trn-dispatcher — Truck / Fleet Dispatcher (load assignment and routing, HOS/ELD compliance, driver communication, exceptions, on-time and cost)
+- [ ] trn-avionics — Avionics Technician (aircraft electrical/electronic systems, troubleshooting, FAA regs and documentation, EWIS, testing, airworthiness)
+- [ ] trn-loadplanner — Transportation / Load Planner (network optimization, consolidation, mode selection, capacity, cost per mile, TMS)
+
+Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
+- [ ] fa-paymentsops — Payments Operations Specialist (ACH/wire/card rails, settlement and reconciliation, chargebacks/disputes, fraud controls, NACHA) — verify vs `bk-*`
+- [ ] fa-billing — Billing / Invoicing Manager (order-to-cash, invoicing accuracy, revenue recognition handoff, AR aging, disputes, systems)
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-geotech — Geotechnical Engineer (soil and rock mechanics, site investigation/borings, foundations, slope stability, settlement, retaining structures, liquefaction)
+
 ### Fresh batch (added 2026-12-04) — in-demand real titles, good salaries across varied verticals; all checked NOT in catalog as of 2026-12-04; still run the catalog/src novelty check and skip any semantic duplicate before building
 
 Technology & Product (field `tech`) — cubes `swe` / `data` / `sec`:
@@ -279,12 +314,12 @@ Healthcare & Allied Health (field `health`) — cube `health-clin`:
 - [x] hc-cyto — Cytotechnologist — 2026-12-07 (built — distinct from `hc-histo` tissue work: Pap test workflow and the Bethesda System, cell recognition and N:C ratio, koilocytes/HPV effect, non-gyn specimens (effusions, urine, FNA/ROSE), specimen adequacy, CLIA workload limits and rescreening QC, reactive vs malignant, false-negative humility — see Done)
 - [x] hc-dialysis — Dialysis Technician — 2026-12-06 (built — kidney function and diffusion vs ultrafiltration, the hemodialysis circuit, fistula/graft/catheter access and assessment, dry weight and fluid removal, water treatment and AAMI/chloramine, monitoring, intradialytic complications, air embolism, infection control, long-term patient care — see Done)
 - [x] hc-sleep — Polysomnographic (Sleep) Technologist — 2026-12-06 (built — PSG montage and the 10-20 system, AASM sleep staging, apnea vs hypopnea and the AHI, obstructive vs central, CPAP titration and PAP modes, oxygen/safety, artifact troubleshooting, anxious-patient care, split-night protocol, scoring standards — see Done)
-- [ ] hc-eeg — Neurodiagnostic / EEG Technologist (10-20 electrode placement, montages, seizures/epileptiform patterns, evoked potentials, artifacts)
-- [ ] hc-bmet — Biomedical Equipment Technician (BMET) (medical device repair and PM, electrical safety testing, recalls, work orders) — distinct from `en-biomed` design
+- [x] hc-eeg — Neurodiagnostic / EEG Technologist — 2026-12-08 (built — placed in `health-clin`: 10-20 system and placement, bipolar vs referential montages and phase reversal, normal rhythms/posterior dominant rhythm, epileptiform discharges and seizures, artifact recognition, activation procedures (HV/photic/sleep), study types, evoked potentials, impedance, infection control, ICU cEEG and ECS/brain-death protocol — see Done)
+- [x] hc-bmet — Biomedical Equipment Technician (BMET) — 2026-12-08 (built — placed in `health-clin`; distinct from `en-biomed` design: PM and repair, electrical safety testing/leakage (NFPA 99/IEC 62353), incoming inspection, troubleshooting, recalls/alerts (FDA/ECRI), work orders/CMMS, regulatory (Joint Commission/CMS/AAMI/AEM), networked-device cybersecurity, test-equipment calibration, device-incident response — see Done)
 
 Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
 - [x] fa-sysanalyst — Financial Systems Analyst — 2026-12-07 (built — placed in `accops`; distinct from `it-entapps` IT leadership: ERP finance modules and chart-of-accounts design, close automation and reconciliations, system integrations and mapping, SOX controls/segregation of duties, financial reporting, implementations and data migration, troubleshooting — see Done)
-- [ ] fa-loansvc — Loan Servicing / Portfolio Specialist (payment processing, escrow, modifications, delinquency/default, investor reporting) — verify vs `bk-*`
+- [x] fa-loansvc — Loan Servicing / Portfolio Specialist — 2026-12-08 (built — placed in `finspec`; distinct from `bk-*` origination: payment application/waterfalls, escrow and the RESPA annual analysis, delinquency stages and loss mitigation (forbearance/modification/short sale/deed-in-lieu), investor reporting and remittance, payoffs and lien release, regulatory (RESPA/TILA/FDCPA/FCRA/SCRA/CFPB, dual-tracking), bankruptcy/automatic stay, portfolio metrics — see Done)
 
 Sales & Marketing (field `sales`) — cube `sm-spec`:
 - [x] sm-enable — Sales Enablement Manager — 2026-12-07 (built — distinct from `hr-ld` general L&D and `sm-revops` ops/systems: onboarding and ramp time, training and certification, playbooks, sales content usage, tool selection/adoption, launch enablement, the manager-coaching partnership and skill-decay, enablement metrics (quota attainment/win rate/cycle) — see Done)
@@ -294,11 +329,11 @@ HR & People (field `hr`) — cube `hr-ops`:
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 - [x] en-cad — Design Drafter / CAD Designer — 2026-12-07 (built — placed in `engcore`: AutoCAD/Civil 3D/Revit, CAD and drawing standards (NCS), model vs paper space and scale, construction drawing sets and cross-referencing, detailing, blocks and xrefs, 2D vs BIM and clash detection, dimensioning, revisions and cross-discipline coordination — see Done)
-- [ ] en-qaqc — Construction QA/QC Manager (inspection and test plans, submittals, NCRs, materials testing, punch/turnover) — verify vs `en-safety`/`en-super`
+- [x] en-qaqc — Construction QA/QC Manager — 2026-12-08 (built — placed in `en-spec`; distinct from `en-safety`/`en-super`: QA vs QC, inspection and test plans with hold/witness points, submittal control, materials testing (concrete slump/cylinders, Proctor compaction, welds/AWS D1.1), nonconformance reports and disposition, documentation, code special inspections (IBC Ch.17), punch/turnover, RFIs for document conflicts — see Done)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
-- [ ] tr-tilesetter — Tile & Marble Setter (substrate prep, waterproofing, layout, setting, grouting, large-format, wet-area detailing)
-- [ ] tr-lowvolt — Low Voltage / Telecom Technician (structured cabling, fiber/copper terminations, BICSI, testing and certification, racks)
+- [x] tr-tilesetter — Tile & Marble Setter — 2026-12-08 (built — placed in `trades-core`: substrate prep and deflection (L/360 vs L/720), mortar selection (modified vs unmodified, medium-bed), wet-area waterproofing (ANSI A118.10) and shower detailing, layout and balanced cuts, mortar coverage and back-buttering, large-format/lippage control, movement joints (TCNA EJ171), grout types, natural stone, silica safety, failure diagnosis — see Done)
+- [x] tr-lowvolt — Low Voltage / Telecom Technician — 2026-12-08 (built — placed in `trades-core`: structured cabling (TIA-568, 100m channel), copper categories and termination (T568A/B, untwist), fiber types (SM vs MM) and fusion/mechanical splicing, testing/certification (wire map, NEXT, insertion loss, OTDR/OLTS), pathways and rack dressing, TIA/BICSI/NEC standards, plenum vs riser ratings, safety — see Done)
 - [ ] tr-concrete — Concrete Finisher (placement, screeding and floating, finishing, forms, curing, flatwork tolerances, safety)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
@@ -692,3 +727,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 - [x] hc-dialysis — Dialysis Technician — 2026-12-06 (placed in `health-clin` cube)
 - [x] hc-sleep — Polysomnographic (Sleep) Technologist — 2026-12-06 (placed in `health-clin` cube)
 - [x] gv-gis — GIS Analyst / Specialist — 2026-12-06 (placed in `gov-core` cube)
+- [x] hc-eeg — Neurodiagnostic / EEG Technologist — 2026-12-08 (placed in `health-clin` cube)
+- [x] hc-bmet — Biomedical Equipment Technician (BMET) — 2026-12-08 (placed in `health-clin` cube)
+- [x] fa-loansvc — Loan Servicing / Portfolio Specialist — 2026-12-08 (placed in `finspec` cube)
+- [x] en-qaqc — Construction QA/QC Manager — 2026-12-08 (placed in `en-spec` cube)
+- [x] tr-tilesetter — Tile & Marble Setter — 2026-12-08 (placed in `trades-core` cube)
+- [x] tr-lowvolt — Low Voltage / Telecom Technician — 2026-12-08 (placed in `trades-core` cube)
