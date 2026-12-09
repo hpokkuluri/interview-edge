@@ -271,23 +271,23 @@ Legal (field `biz`) — cube `legal`:
 ### Fresh batch (added 2026-12-08) — in-demand real titles, good salaries across varied verticals; still run the catalog/src novelty check and skip any semantic duplicate before building (the clean fresh queue had dropped to ~3 buildable items, so this tops it up)
 
 Healthcare & Allied Health (field `health`) — cube `health-clin`:
-- [ ] hc-perfusion — Perfusionist (cardiopulmonary bypass circuit, oxygenators, anticoagulation/ACT, myocardial protection, blood management, ECMO)
-- [ ] hc-surgassist — Surgical First Assistant (tissue handling, retraction, hemostasis, suturing/closure, sterile technique, scope vs surgeon)
-- [ ] hc-genetic — Genetic Counselor (pedigree/risk assessment, test selection, variant interpretation, results counseling, ethics, non-directiveness)
-- [ ] hc-audiologist — Audiologist (audiometry, tympanometry, hearing-aid fitting, cochlear implants, balance/VNG, pediatric vs geriatric)
+- [x] hc-perfusion — Perfusionist — skipped: already built and in catalog/src (Done 2026-11-17), duplicate queue entry, confirmed 2026-12-09
+- [x] hc-surgassist — Surgical First Assistant — 2026-12-09 (built — distinct from `hc-surgtech` scrub/instrument role: operative-field assisting — exposure/retraction, tissue handling, hemostasis, suturing/closure, sterile technique, counts, positioning, anatomy, working under the surgeon — see Done)
+- [x] hc-genetic — Genetic Counselor — skipped: already built and in catalog/src, duplicate queue entry, confirmed 2026-12-09
+- [x] hc-audiologist — Audiologist — skipped: already built and in catalog/src, duplicate queue entry, confirmed 2026-12-09
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
-- [ ] tr-painter — Industrial / Commercial Painter & Coatings Applicator (surface prep/abrasive blasting, coating systems, DFT/mil gauges, spray application, containment, confined space)
-- [ ] tr-insulator — Mechanical Insulation Worker (pipe/duct/vessel insulation, materials, jacketing, vapor barriers, energy and personnel protection, asbestos awareness)
-- [ ] tr-pipelayer — Underground Utility / Pipelayer (trenching and shoring, grade and laser, water/sewer/storm pipe, bedding and backfill, locates, confined space)
+- [x] tr-painter — Industrial / Commercial Painter & Coatings Applicator — 2026-12-09 (built — protective coatings on steel/concrete: SSPC surface prep and abrasive blasting, coating systems (zinc/epoxy/urethane), WFT/DFT film thickness, airless vs HVLP spray, dew-point conditions, containment, CUI, confined-space tank work, safety — see Done)
+- [x] tr-insulator — Mechanical Insulation Worker — 2026-12-09 (built — pipe/duct/equipment insulation: material selection by service temperature, fitting fabrication, vapor barriers and condensation control, jacketing to shed water, CUI prevention, energy/personnel protection, duct/acoustic, asbestos awareness — see Done)
+- [x] tr-pipelayer — Underground Utility / Pipelayer — 2026-12-09 (built — distinct from `tr-plumber` building plumbing: trench safety and cave-in protection, line and grade for gravity pipe, bedding, joints and thrust, 811 utility locates, dewatering, compaction, acceptance testing, plan-and-profile — see Done)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-epidemiologist — Public Health Epidemiologist (surveillance, outbreak investigation, study design, biostatistics, reportable diseases, communication)
-- [ ] gv-assessor — Property Assessor / Appraisal Specialist (mass appraisal, valuation approaches, exemptions, appeals, assessment ratios, equity) — verify vs `hs-appraiser`
-- [ ] gv-courtclerk — Court Clerk / Judicial Assistant (case files and dockets, filings, procedure, records and confidentiality, courtroom support, public service)
+- [x] gv-epidemiologist — Public Health Epidemiologist — skipped: semantic duplicate of existing `gv-epi` "Epidemiologist" (surveillance, study design, outbreak investigation, biostatistics, risk communication), confirmed 2026-12-09
+- [x] gv-assessor — Property Assessor / Appraisal Specialist — 2026-12-09 (built — distinct from `hs-appraiser` single-property fee appraisal: mass appraisal for property tax — three approaches, CAMA models, ratio studies (median/COD/PRD), reappraisal and sales-chasing, exemptions and use-value, highest and best use, appeals, equity, impartiality — see Done)
+- [x] gv-courtclerk — Court Clerk / Judicial Assistant — skipped: semantic duplicate of existing `gv-clerk` "Court / Administrative Clerk" (records, filings, procedures, public service, confidentiality), confirmed 2026-12-09
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
-- [ ] hs-exechousekeeper — Executive Housekeeper / Director of Housekeeping (room/public-area standards, labor and par levels, inventory, inspections, safety/bloodborne, turnover)
+- [x] hs-exechousekeeper — Executive Housekeeper / Director of Housekeeping — 2026-12-09 (built — running the housekeeping operation: scheduling labor to occupancy, cleanliness standards and inspection, linen/supply par levels, front-desk room-status coordination, safety/bloodborne, team leadership and retention, deep-clean rotation, department budget/cost-per-occupied-room — see Done)
 - [ ] hs-fnb — Food & Beverage Director (outlets and banquets, menu and cost controls, labor, compliance and alcohol service, guest experience, P&L)
 - [ ] hs-clubmgr — Private Club / Golf Club General Manager (membership, F&B and events, board/committee relations, budgets, amenities, member experience)
 
@@ -301,7 +301,7 @@ Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
 - [ ] fa-billing — Billing / Invoicing Manager (order-to-cash, invoicing accuracy, revenue recognition handoff, AR aging, disputes, systems)
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
-- [ ] en-geotech — Geotechnical Engineer (soil and rock mechanics, site investigation/borings, foundations, slope stability, settlement, retaining structures, liquefaction)
+- [x] en-geotech — Geotechnical Engineer — skipped: already built and in catalog/src (Done 2026-11-18), duplicate queue entry, confirmed 2026-12-09
 
 ### Fresh batch (added 2026-12-04) — in-demand real titles, good salaries across varied verticals; all checked NOT in catalog as of 2026-12-04; still run the catalog/src novelty check and skip any semantic duplicate before building
 
@@ -566,6 +566,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] hc-surgassist — Surgical First Assistant — 2026-12-09 (placed in `health-clin` cube; distinct from `hc-surgtech`)
+- [x] tr-painter — Industrial / Commercial Painter & Coatings Applicator — 2026-12-09 (placed in `trades-core` cube)
+- [x] tr-insulator — Mechanical Insulation Worker — 2026-12-09 (placed in `trades-core` cube)
+- [x] tr-pipelayer — Underground Utility / Pipelayer — 2026-12-09 (placed in `trades-core` cube; distinct from `tr-plumber`)
+- [x] gv-assessor — Property Assessor / Appraisal Specialist — 2026-12-09 (placed in `gov-core` cube; distinct from `hs-appraiser`)
+- [x] hs-exechousekeeper — Executive Housekeeper / Director of Housekeeping — 2026-12-09 (placed in `hosp-core` cube)
 - [x] da-dataqual — Data Quality / Data Reliability Engineer — 2026-12-07 (placed in `data` cube)
 - [x] hc-cyto — Cytotechnologist — 2026-12-07 (placed in `health-clin` cube)
 - [x] fa-sysanalyst — Financial Systems Analyst — 2026-12-07 (placed in `accops` cube)
