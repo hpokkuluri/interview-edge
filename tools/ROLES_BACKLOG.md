@@ -92,12 +92,6 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] it-meddev — Medical Device Software V&V Engineer (at 40, add ~10)
-- [ ] it-pay — Banking & Payments Tester (at 40, add ~10)
-- [ ] it-telecom — Telecom / Network Test Engineer (at 40, add ~10)
-- [ ] qa-uat — UAT Coordinator / Business Tester (at 40, add ~10)
-- [ ] it-csv — Computer System Validation (CSV/CSA) Engineer (at 42, add ~8)
-- [ ] qa-game — Game Tester / Game QA (at 42, add ~8)
 - [ ] qa-sfdc — Salesforce Tester (at 42, add ~8)
 - [ ] qa-a11y — Accessibility Tester (at 46, add ~4)
 - [ ] qa-sap — SAP Tester (at 46, add ~4)
@@ -109,6 +103,12 @@ role banks automatically and are handled separately — not listed here.)
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
+- [x] it-meddev — Medical Device Software V&V Engineer — 2026-12-10 (40 → 53)
+- [x] it-pay — Banking & Payments Tester — 2026-12-10 (40 → 52)
+- [x] it-telecom — Telecom / Network Test Engineer — 2026-12-10 (40 → 52)
+- [x] qa-uat — UAT Coordinator / Business Tester — 2026-12-10 (40 → 52)
+- [x] it-csv — Computer System Validation (CSV/CSA) Engineer — 2026-12-10 (42 → 52)
+- [x] qa-game — Game Tester / Game QA — 2026-12-10 (42 → 52)
 - [x] ls-cpm — Clinical Project Manager / Clinical Ops Lead — 2026-12-01
 - [x] ls-ctc — Clinical Trial Coordinator / Assistant — 2026-12-01
 - [x] ls-cdm — Clinical Data Manager — 2026-12-01
