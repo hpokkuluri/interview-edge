@@ -14,3 +14,92 @@ QB["tr-welder"] = (QB["tr-welder"] || []).concat([
 ["Practical", "How do you set amperage and avoid burn-through or lack of penetration?", "**Why they ask:** dialing in settings is a daily skill.\n\n**Answer:**\n\"Amperage is set by material thickness, electrode size, and position — too hot burns through thin material and undercuts; too cold leaves lack of penetration and fusion. A rough guide for stick is roughly the electrode diameter in thousandths as the amperage range, then I fine-tune on a scrap or the actual joint by watching the puddle. Travel speed matters as much — too slow piles up and overheats, too fast leaves a thin, cold bead. I read the puddle and the bead profile and adjust until I get good wetting and penetration without burn-through.\"\n\nTip: Reading the puddle and adjusting on scrap is what dials it in.", "D", "M", null, {"f":["What does too-slow travel speed cause?","Excess heat and buildup — a wide, piled-up bead, possible burn-through on thin metal, and distortion from too much heat input."]}],
 ["Closing", "Why welding?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like making things with my hands and the skill and precision it takes — a good weld is part craft, part science. It's in demand across construction, manufacturing, pipelines, and more, pays well, especially for certified and specialized welders, and it can't be outsourced. There's real pride in building something that'll hold strong for decades. And there's always a harder material or position to master.\"\n\nTip: Craftsmanship, strong demand, pride in the result.", "B", "E", null, {"f":["What specialization interests you?","Tailor it — pipe welding, TIG/aerospace, underwater, pressure vessel — the specialized certs pay the most and are in demand."]}]
 ]);
+
+// tr-welder — deepen
+QB["tr-welder"] = (QB["tr-welder"] || []).concat([
+[
+"Processes",
+"Which welding processes are you qualified in?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"SMAW stick for structural and field work, GMAW MIG for production, FCAW flux-core for heavy structural, and GTAW TIG for precise and stainless or aluminum work. I'm certified to AWS D1.1 for structural steel.\"\n\nTip: List processes and positions.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What does a 3G or 4G certification mean?",
+"Vertical (3G) or overhead (4G) plate welding positions."
+]
+}
+],
+[
+"Symbols",
+"How do you read welding symbols?",
+"**Why they ask:** blueprints.\n\n**Answer:**\n\"The reference line, arrow side and other side, weld type like fillet or groove, size, length and pitch, and finish and contour symbols. Tail notes give process or specs.\"\n\nTip: Arrow side versus other side.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does a flag on the symbol mean?",
+"Field weld, done at the job site."
+]
+}
+],
+[
+"Defects",
+"What common weld defects do you watch for?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Porosity, undercut, incomplete fusion, lack of penetration, cracks and slag inclusions. Causes include wrong settings, contamination or technique, and I fix them by adjusting and preparing surfaces properly.\"\n\nTip: Prevention through prep.",
+"B",
+"M",
+null,
+{
+"f": [
+"What causes porosity?",
+"Contamination, moisture or poor shielding gas coverage."
+]
+}
+],
+[
+"Safety",
+"What safety practices do you follow?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"PPE including helmet with correct shade, gloves and jacket, ventilation for fumes, fire watch and hot work permits, and checking cylinders and hoses.\"\n\nTip: Hot work permits.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is fire watch needed?",
+"Sparks can ignite materials and smolder after work stops."
+]
+}
+],
+[
+"Inspection",
+"How are welds inspected?",
+"**Why they ask:** quality control.\n\n**Answer:**\n\"Visual inspection first, then NDT like dye penetrant, magnetic particle, ultrasonic or radiography depending on the code and criticality.\"\n\nTip: Visual first.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does UT find?",
+"Internal defects like lack of fusion or cracks."
+]
+}
+],
+[
+"Metals",
+"How does welding stainless or aluminum differ from carbon steel?",
+"**Why they ask:** materials.\n\n**Answer:**\n\"Stainless needs heat control to avoid distortion and loss of corrosion resistance; aluminum needs clean surfaces, AC TIG or spool gun MIG, and handles heat quickly with oxide layers.\"\n\nTip: Cleanliness for aluminum.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why preheat some steels?",
+"To reduce cracking risk in thick or high-carbon steels."
+]
+}
+]
+]);

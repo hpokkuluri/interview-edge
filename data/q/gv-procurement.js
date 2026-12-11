@@ -14,3 +14,78 @@ QB["gv-procurement"] = (QB["gv-procurement"] || []).concat([
 ["Process", "How do you handle an urgent or emergency purchase?", "**Why they ask:** real situations need speed within rules.\n\n**Answer:**\n\"Procurement rules have provisions for genuine emergencies and urgency — allowing faster or sole-source acquisition when there's a real, documented justification (a true emergency threatening safety or operations), not merely poor planning. I use those provisions correctly, document the justification thoroughly, keep whatever competition is feasible, and still protect the public interest on price and terms. I don't abuse emergency authority to skip competition for convenience, because that invites abuse and audit findings. Balancing legitimate speed with the rules and documentation is the skill — fast when truly needed, but still defensible.\"\n\nTip: Use emergency/sole-source provisions with real justification and documentation — don't abuse them.", "D", "S", null, {"f":["Why not use emergency authority for convenience?","It bypasses competition and the safeguards against favoritism and overpayment; abusing it for poor planning invites audit findings and undermines the integrity of the whole system."]}],
 ["Closing", "Why government procurement?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like being the steward who ensures public money is spent fairly and gets real value — it's detailed, rules-based work that genuinely protects taxpayers and ensures fair competition. There's satisfaction in running a clean, defensible process and in the problem-solving of complex acquisitions. It sits at the intersection of law, business, and public service, and done right it both serves the mission by getting agencies what they need and upholds the integrity that public trust depends on.\"\n\nTip: Stewardship of public funds, fairness, and real value — rules-based public service.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior contracting officer, procurement manager/director, or specialization in complex acquisitions — tailor to your stage and certifications."]}]
 ]);
+
+// gv-procurement — deepen
+QB["gv-procurement"] = (QB["gv-procurement"] || []).concat([
+[
+"Methods",
+"What procurement methods do governments use?",
+"**Why they ask:** basics.\n\n**Answer:**\n\"Small purchases with quotes, invitations for bid where lowest responsive responsible bidder wins, requests for proposals where best value is evaluated, sole source with justification, and cooperative contracts.\"\n\nTip: Bid versus RFP.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"When is sole source allowed?",
+"When only one supplier can meet the need, with documented justification."
+]
+}
+],
+[
+"Fairness",
+"How do you ensure fair, transparent procurement?",
+"**Why they ask:** integrity.\n\n**Answer:**\n\"Clear specifications, public advertising, equal information to all bidders, documented evaluation criteria and scoring, conflict of interest declarations, and records available for audit.\"\n\nTip: Documented criteria.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a bid protest?",
+"A formal challenge by a bidder to the award process."
+]
+}
+],
+[
+"Evaluation",
+"How do you run an RFP evaluation committee?",
+"**Why they ask:** process.\n\n**Answer:**\n\"Brief evaluators on criteria and confidentiality, have them score independently, discuss differences, check references, and document the recommendation.\"\n\nTip: Independent scoring.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if an evaluator has a conflict?",
+"They must declare it and step aside."
+]
+}
+],
+[
+"Contracts",
+"How do you manage contracts after award?",
+"**Why they ask:** contract management.\n\n**Answer:**\n\"Track deliverables, performance, invoices and changes, hold regular reviews, and document issues. Change orders need approval and justification.\"\n\nTip: Track performance.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a change order?",
+"A formal change to contract scope, cost or time."
+]
+}
+],
+[
+"Small Business",
+"How do you support small and diverse businesses in procurement?",
+"**Why they ask:** policy.\n\n**Answer:**\n\"Outreach events, breaking large contracts into smaller lots where allowed, set-asides, simplified processes and prompt payment.\"\n\nTip: Outreach and set-asides.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a set-aside?",
+"A contract reserved for certain business types, like small businesses."
+]
+}
+]
+]);

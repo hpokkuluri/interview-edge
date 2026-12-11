@@ -14,3 +14,92 @@ QB["tr-hvac"] = (QB["tr-hvac"] || []).concat([
 ["Practical", "How do you measure and set proper airflow?", "**Why they ask:** airflow problems cause most comfort and efficiency complaints.\n\n**Answer:**\n\"I verify airflow is around the design target — typically about 400 CFM per ton for cooling. I check static pressure across the system with a manometer; high static means restriction (undersized ducts, dirty filter or coil, closed dampers) that chokes the system and can freeze the coil or burn out the blower. I measure temperature rise on heating and the split on cooling to confirm airflow is right. A lot of 'low on refrigerant' calls are really airflow problems, so I check airflow before condemning the charge.\"\n\nTip: ~400 CFM/ton and static pressure — airflow masquerades as charge problems.", "D", "S", null, {"f":["What does high static pressure indicate?","Restricted airflow — undersized or blocked ducts, a dirty filter or coil, or closed dampers — which hurts performance and can damage equipment."]}],
 ["Closing", "Why HVAC?", "**Why they ask:** motivation.\n\n**Answer:**\n\"It's technical and varied — electrical, mechanical, refrigeration, airflow, controls — so it keeps me learning, and the diagnostic puzzle is satisfying. Demand is strong year-round, it pays well, and it can't be outsourced. I like that I'm keeping people comfortable and safe, and there's always more to master, from new refrigerants to smart controls. It's a trade with a real future.\"\n\nTip: Technical depth, strong demand, continuous learning.", "B", "E", null, {"f":["Where do you want to grow?","Toward lead/senior tech, commercial or controls specialization, or NATE certification and running service calls independently — tailor to your stage."]}]
 ]);
+
+// tr-hvac — deepen
+QB["tr-hvac"] = (QB["tr-hvac"] || []).concat([
+[
+"Refrigeration",
+"Explain the refrigeration cycle.",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"The compressor raises refrigerant pressure and temperature; the condenser rejects heat and turns it to liquid; the metering device drops pressure; the evaporator absorbs heat from the space as refrigerant boils back to vapor, which returns to the compressor.\"\n\nTip: Four components.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What does superheat tell you?",
+"How much the vapor is heated above boiling point; it helps check charge on fixed-orifice systems."
+]
+}
+],
+[
+"Charging",
+"How do you check refrigerant charge?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Measure pressures and temperatures, calculate superheat for fixed orifice systems and subcooling for TXV systems, and compare with manufacturer charts and conditions.\"\n\nTip: Superheat versus subcooling.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why not charge by pressure alone?",
+"Pressure changes with conditions; superheat and subcooling show the actual charge."
+]
+}
+],
+[
+"EPA",
+"What does EPA 608 certification cover?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"Rules for handling refrigerants: recovery, recycling, leak repair, and venting prohibition. Types I, II and III cover small appliances, high-pressure and low-pressure systems; Universal covers all.\"\n\nTip: Universal certification.",
+"B",
+"E",
+null,
+{
+"f": [
+"Can you vent refrigerant?",
+"No, intentional venting is illegal."
+]
+}
+],
+[
+"Airflow",
+"Why does airflow matter and how do you check it?",
+"**Why they ask:** performance.\n\n**Answer:**\n\"Low airflow causes freezing coils, poor comfort and efficiency. Check filters, static pressure, blower settings, duct leaks and temperature split across the coil.\"\n\nTip: Static pressure.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a normal temperature split in cooling?",
+"Often around 16–22°F, depending on conditions."
+]
+}
+],
+[
+"Troubleshooting",
+"A customer says the AC runs but doesn't cool. What do you check?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Thermostat settings, filter and airflow, outdoor unit running and condenser coil clean, capacitor and contactor, refrigerant pressures, and for leaks.\"\n\nTip: Start with airflow and condenser.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does a frozen evaporator mean?",
+"Low airflow or low refrigerant charge."
+]
+}
+],
+[
+"Electrical",
+"Which electrical components fail most in HVAC?",
+"**Why they ask:** electrical knowledge.\n\n**Answer:**\n\"Capacitors, contactors, fan motors, relays and control boards. I test with a multimeter and capacitance meter and check wiring and voltage.\"\n\nTip: Capacitors fail often.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you test a capacitor?",
+"Discharge it safely, then measure capacitance against its rating."
+]
+}
+]
+]);

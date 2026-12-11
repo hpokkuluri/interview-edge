@@ -14,3 +14,78 @@ QB["md-ux"] = (QB["md-ux"] || []).concat([
 ["Skills", "How do you give and receive design critique?", "**Why they ask:** critique is central to design craft.\n\n**Answer:**\n\"I give critique focused on the design against its goals and the user, not the person — specific, constructive, and asking about intent rather than just declaring preferences. Receiving it, I stay open and non-defensive, separate my ego from the work, and treat feedback as data to make the design better, probing for the underlying issue behind a comment. Good critique culture makes designs stronger, so I create safety for honest feedback. The best designers actively seek critique early and often rather than protecting their work, because the goal is the best outcome for users, not being right.\"\n\nTip: Critique the work against goals (not the person); receive it openly as data to improve.", "D", "M", null, {"f":["Why separate your ego from the work?","Design improves through feedback; taking critique personally makes you defensive and protects weak solutions — detachment lets you use feedback to reach the best outcome for users."]}],
 ["Closing", "Why UX / product design?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love solving problems for people and the blend of empathy, creativity, logic, and craft it takes — understanding users, figuring out the right solution, and making it real and usable. It's satisfying to take something confusing or frustrating and make it clear and delightful, and to see real people use what I designed more easily. I like that it's grounded in evidence and impact, not just taste, and that it sits between users, business, and technology. Making products genuinely work better for people is meaningful and endlessly interesting work.\"\n\nTip: Solving problems for people; empathy + creativity + craft + evidence and impact.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior/lead designer, a specialty like research or design systems, or design management — tailor to your stage and interests."]}]
 ]);
+
+// md-ux — deepen
+QB["md-ux"] = (QB["md-ux"] || []).concat([
+[
+"Process",
+"Walk me through your design process.",
+"**Why they ask:** core question.\n\n**Answer:**\n\"Understand users and goals through research, define the problem, explore ideas with sketches and wireframes, prototype, test with users, iterate, and work with developers through delivery and measure results.\"\n\nTip: Show iteration.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you handle little time for research?",
+"Use quick methods like a few user interviews or existing data."
+]
+}
+],
+[
+"Portfolio",
+"How do you present a case study?",
+"**Why they ask:** portfolio.\n\n**Answer:**\n\"Problem, my role, constraints, process with key decisions and why, the final design and measurable results. Show trade-offs and what I'd do differently.\"\n\nTip: Decisions and results.",
+"B",
+"M",
+null,
+{
+"f": [
+"How long should a case study presentation be?",
+"About 10–15 minutes per project."
+]
+}
+],
+[
+"Accessibility",
+"How do you design for accessibility?",
+"**Why they ask:** inclusive design.\n\n**Answer:**\n\"Follow WCAG: contrast, keyboard access, clear labels, readable text and alternatives for media. Include accessibility in reviews and test with assistive technologies.\"\n\nTip: WCAG.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the minimum contrast for normal text?",
+"4.5:1 under WCAG AA."
+]
+}
+],
+[
+"Collaboration",
+"How do you work with developers?",
+"**Why they ask:** teamwork.\n\n**Answer:**\n\"Involve them early, share design systems and specs, discuss feasibility, be available during build, and review implementation together.\"\n\nTip: Involve early.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if developers say a design is too hard?",
+"Understand the constraint and find a simpler solution together."
+]
+}
+],
+[
+"Metrics",
+"How do you measure design success?",
+"**Why they ask:** impact.\n\n**Answer:**\n\"Task success rate, time on task, conversion, errors, satisfaction scores like SUS, and business metrics tied to the goal.\"\n\nTip: Tie to goals.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is SUS?",
+"System Usability Scale, a standard usability questionnaire."
+]
+}
+]
+]);

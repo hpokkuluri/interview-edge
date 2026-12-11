@@ -14,3 +14,78 @@ QB["gv-budget"] = (QB["gv-budget"] || []).concat([
 ["Finance", "How do you handle capital budgets versus operating budgets?", "**Why they ask:** government distinguishes these.\n\n**Answer:**\n\"The operating budget funds ongoing costs (salaries, services, supplies) from recurring revenue, while the capital budget funds long-lived assets (buildings, infrastructure, equipment) often over multiple years and financed differently (bonds, pay-as-you-go, grants). I analyze capital requests with a multi-year, lifecycle view — the asset's full cost over time, not just the purchase — prioritize them in a capital improvement plan, and ensure we're not funding ongoing operating costs with one-time or borrowed money, which is a classic fiscal mistake. Understanding the different nature, funding, and analysis of capital versus operating spending is essential to sound public budgeting and keeping the government's finances sustainable.\"\n\nTip: Operating (recurring) vs capital (long-lived assets, multi-year); never fund ongoing costs with one-time money.", "D", "M", null, {"f":["Why not fund operating costs with one-time or borrowed money?","Ongoing costs recur every year, so funding them with one-time money or debt just creates a future gap and debt for non-lasting benefits — a recipe for fiscal trouble."]}],
 ["Closing", "Why government budget analysis?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like analytical, detail-oriented work with real consequence — the numbers I analyze shape what public services get funded and how taxpayer money is used. I find satisfaction in the rigor of the analysis, the problem-solving of balancing needs against resources, and the public-service mission of stewarding public funds well. It suits my analytical mind and my interest in how government works, and it's meaningful to help ensure limited public money goes to the highest-value uses through honest, careful analysis. The combination of analytics and public stewardship is what draws me.\"\n\nTip: Analytical rigor, real fiscal impact, public stewardship mission.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior budget analyst, budget manager/director, or broader public finance leadership — tailor to your stage and interests."]}]
 ]);
+
+// gv-budget — deepen
+QB["gv-budget"] = (QB["gv-budget"] || []).concat([
+[
+"Budget Cycle",
+"Walk me through the public budget cycle.",
+"**Why they ask:** basics.\n\n**Answer:**\n\"Agencies prepare requests, the budget office reviews and the executive proposes a budget, the legislature reviews and adopts it, agencies execute with monitoring, and audits review spending afterwards.\"\n\nTip: Four phases.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a continuing resolution?",
+"Temporary funding when a budget isn't passed on time."
+]
+}
+],
+[
+"Funds",
+"What is fund accounting in government?",
+"**Why they ask:** public finance.\n\n**Answer:**\n\"Governments use separate funds — general, special revenue, capital projects, enterprise and others — to track resources with legal restrictions. Each fund has its own balanced set of accounts.\"\n\nTip: Restricted resources.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is GASB?",
+"The Governmental Accounting Standards Board, setting standards for state and local governments."
+]
+}
+],
+[
+"Forecasting",
+"How do you forecast revenue like sales or property tax?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Use historical trends, economic indicators, rate and policy changes and assessments, with ranges and scenarios. I document assumptions and update during the year.\"\n\nTip: Document assumptions.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why use scenarios?",
+"Revenue is uncertain, so ranges help decision makers."
+]
+}
+],
+[
+"Variance",
+"How do you monitor budget versus actual?",
+"**Why they ask:** monitoring.\n\n**Answer:**\n\"Monthly reports by department and fund, explain variances, project year-end, and alert leaders to overspending early so they can adjust.\"\n\nTip: Year-end projections.",
+"B",
+"M",
+null,
+{
+"f": [
+"What happens if a department will overspend?",
+"Reallocation, spending controls or a budget amendment."
+]
+}
+],
+[
+"Performance",
+"What is performance-based budgeting?",
+"**Why they ask:** modern practice.\n\n**Answer:**\n\"Linking funding to measurable outcomes, like response times or graduation rates, so decisions consider results, not just last year's spending.\"\n\nTip: Outcomes, not inputs.",
+"D",
+"M",
+null,
+{
+"f": [
+"What's a challenge?",
+"Choosing measures that are meaningful and not easy to game."
+]
+}
+]
+]);

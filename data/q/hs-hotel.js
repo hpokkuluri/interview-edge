@@ -14,3 +14,78 @@ QB["hs-hotel"] = (QB["hs-hotel"] || []).concat([
 ["Finance", "What key metrics do you watch to run the hotel?", "**Why they ask:** data-driven management.\n\n**Answer:**\n\"Occupancy, ADR, and RevPAR for revenue performance; the guest satisfaction scores and review ratings for the experience; labor cost percentage and cost per occupied room for efficiency; and for full-service, F&B metrics and departmental profit. I also watch booking pace and the forecast to staff and price ahead. I benchmark against budget, last year, and the competitive set (RevPAR index). These numbers tell me where to focus — a dip in RevPAR, a slide in scores, labor creeping up — so I can act before it becomes a trend. Running on data keeps both the experience and the P&L on track.\"\n\nTip: RevPAR, ADR, occupancy, guest scores, labor %, benchmarked against comp set and budget.", "D", "M", null, {"f":["What is RevPAR index?","Your RevPAR compared to your competitive set's — above 100 means you're outperforming comparable hotels, below means losing share; it shows how you're doing relative to the market."]}],
 ["Closing", "Why hospitality management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I genuinely enjoy taking care of people and creating great experiences, and I like the pace and variety — no two days are the same, and I'm leading a team, solving problems, and seeing immediate results in guests' faces and the numbers. It blends people leadership, operations, and business. There's real satisfaction in a smoothly run property with happy guests and an engaged team, and I like that good hospitality management directly, visibly improves people's experiences.\"\n\nTip: Love of service and people, variety, team leadership, tangible results.", "B", "E", null, {"f":["Where do you want to grow?","Toward general manager of a larger property, multi-property or regional roles, or brand/corporate operations — tailor to your stage."]}]
 ]);
+
+// hs-hotel — deepen
+QB["hs-hotel"] = (QB["hs-hotel"] || []).concat([
+[
+"Revenue",
+"How do you increase hotel revenue?",
+"**Why they ask:** business sense.\n\n**Answer:**\n\"Revenue management with dynamic pricing, channel mix to reduce commissions, upselling rooms and packages, group and event sales, and strong guest reviews that support rates.\"\n\nTip: RevPAR focus.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is RevPAR?",
+"Revenue per available room — occupancy times average daily rate."
+]
+}
+],
+[
+"Service Recovery",
+"A guest's room isn't ready and they're angry. What do you do?",
+"**Why they ask:** guest service.\n\n**Answer:**\n\"Apologize sincerely, offer a place to wait with a drink, give a realistic time, check their luggage, and compensate if appropriate. Follow up personally.\"\n\nTip: Personal follow-up.",
+"B",
+"E",
+null,
+{
+"f": [
+"What compensation would you offer?",
+"Depends on policy, like an upgrade, credit or amenity."
+]
+}
+],
+[
+"Staffing",
+"How do you manage staffing with changing occupancy?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Forecast occupancy and events, schedule flexibly, cross-train staff, and watch labor cost per occupied room.\"\n\nTip: Cross-training.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is labor cost per occupied room?",
+"Total labor cost divided by occupied rooms, a key efficiency metric."
+]
+}
+],
+[
+"Reviews",
+"How do you manage online reviews?",
+"**Why they ask:** reputation.\n\n**Answer:**\n\"Respond to all reviews professionally, thank positive ones, address negative ones with solutions, share feedback with teams and fix recurring issues.\"\n\nTip: Fix recurring issues.",
+"B",
+"E",
+null,
+{
+"f": [
+"Should you respond to every negative review?",
+"Yes, professionally and without arguing."
+]
+}
+],
+[
+"Safety",
+"What safety and security responsibilities does a hotel manager have?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Fire safety and evacuation plans, key control, CCTV, food safety, guest privacy, staff training and incident reporting.\"\n\nTip: Key control.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is key control?",
+"Managing who has which room keys to protect guests."
+]
+}
+]
+]);
