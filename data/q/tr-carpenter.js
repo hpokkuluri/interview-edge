@@ -14,3 +14,78 @@ QB["tr-carpenter"] = (QB["tr-carpenter"] || []).concat([
 ["Behavioral", "Tell me about a challenging build you completed.", "**Why they ask:** real experience.\n\n**Answer (example):**\n\"I built a curved staircase in an older home where nothing was square or level. I had to scribe and template carefully, work from accurate field measurements rather than trusting the plans, and fit each piece to the real conditions. It took patience and layout skill, but it came out tight and looked custom. Working to the actual conditions instead of assuming everything was true was the key — in renovation, the building tells you the truth, not the plans.\"\n\nTip: Show adapting to real-world conditions and precision layout.", "D", "M", null, {"f":["Why not just trust the plans in a renovation?","Older buildings are rarely square, level, or plumb; you measure the actual conditions and fit to them, or nothing lines up."]}],
 ["Closing", "Why carpentry?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like building real, lasting things with my hands and the craftsmanship it takes — from framing a whole house to fitting trim that looks custom. It's skilled, in-demand, hands-on work you can see and be proud of at the end of the day, and there's always a harder build or finer finish to master. It can't be outsourced, pays well with skill, and there's deep satisfaction in a job well built.\"\n\nTip: Craftsmanship, tangible results, lasting pride.", "B", "E", null, {"f":["Rough or finish — which do you prefer?","Tailor it: framing is fast and physical; finish is precise and shows your craft — say which fits you and why."]}]
 ]);
+
+// tr-carpenter — deepen
+QB["tr-carpenter"] = (QB["tr-carpenter"] || []).concat([
+[
+"Framing",
+"How do you lay out a wall?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Snap lines, mark plates with stud spacing, usually 16 inches on center, mark openings, headers and corners, then assemble and plumb.\"\n\nTip: 16 inches on center.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a king stud?",
+"A full-height stud next to a window or door opening."
+]
+}
+],
+[
+"Measurements",
+"How do you ensure accuracy?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Measure twice, check square with the 3-4-5 method, use levels and lasers, and verify against plans.\"\n\nTip: 3-4-5.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is the 3-4-5 method?",
+"A way to check square using a right triangle."
+]
+}
+],
+[
+"Finish Work",
+"What's your experience with finish carpentry?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Installing trim, doors, cabinets and stairs with tight joints, scribing and coping, and attention to detail.\"\n\nTip: Coping joints.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is coping?",
+"Cutting a molding profile to fit against another piece at inside corners."
+]
+}
+],
+[
+"Safety",
+"What safety practices do you follow?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"PPE, safe saw use with guards, fall protection on heights, ladder safety and clean work areas.\"\n\nTip: Fall protection.",
+"B",
+"E",
+null,
+{
+"f": [
+"When is fall protection required?",
+"Generally at 6 feet in construction under OSHA."
+]
+}
+],
+[
+"Plans",
+"How do you read construction drawings?",
+"**Why they ask:** plans.\n\n**Answer:**\n\"Read floor plans, elevations, sections and details, check dimensions and notes, and ask questions through the supervisor when something conflicts.\"\n\nTip: Ask early.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a section drawing?",
+"A cut-through view showing how parts are built."
+]
+}
+]
+]);

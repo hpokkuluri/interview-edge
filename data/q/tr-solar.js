@@ -15,3 +15,78 @@ QB["tr-solar"] = (QB["tr-solar"] || []).concat([
 ["Electrical", "How do you safely work on or de-energize a PV array given it's live in daylight?", "**Why they ask:** unlike most circuits, a PV array can't simply be switched off, which is a unique and dangerous trap.\n\n**Answer:**\n\"The thing people from other electrical backgrounds have to internalize is that a PV module makes voltage any time light hits it — you cannot make it truly dead by flipping a switch during the day. So I plan around that. I open the DC disconnects and AC disconnect to isolate sections, use rapid shutdown where equipped, and I still treat the module conductors as energized because they are. I pull or make connections on the DC side carefully, never breaking a connector under load, and I use insulated tools and PPE rated for the DC voltage. When I really need the modules de-energized, I cover them or work at night for certain tasks. Treating 'the sun is the on-switch' as a literal fact is what keeps me from a DC arc or shock.\"\n\nTip: 'you can't switch a panel off in daylight — the sun is the on-switch' is the single most important solar safety mindset to voice.", "D", "S", null, {"t":1,"f":["Why is breaking a DC connector under load dangerous?","DC doesn't self-extinguish an arc the way AC does, so pulling a loaded connector can draw a sustained, damaging arc — you isolate and de-load the circuit first, then disconnect."]}],
 ["Scenario", "A homeowner's monthly production is lower than the sales estimate and they're upset. How do you handle it?", "**Why they ask:** managing expectations honestly protects the customer relationship and the company.\n\n**Answer:**\n\"I'd take it seriously and investigate rather than get defensive. First I confirm the system is actually healthy — monitoring, no faulted modules or microinverters, nothing shading or soiling the array — because a real underproduction issue needs fixing. If the hardware is fine, I'd walk them through the honest factors: estimates are modeled on typical weather, and a cloudy stretch or a seasonal low will produce less, which usually evens out over the year. I'd compare their actual output to the design model over a fair window, not one bad month, and set realistic expectations. If the original estimate was genuinely too optimistic, I'd be straight about that and escalate it. The goal is an informed, trusting customer — not winning an argument — so I lead with checking the system and giving them real data.\"\n\nTip: check the system is truly healthy first, then explain weather/seasonal variation honestly over a yearly window — don't just hand-wave the complaint away.", "B", "M", null, {"f":["Why compare production over a year rather than a month?","Solar output swings with season and weather — short winters and cloudy months underproduce while summer overproduces; an annual comparison against the model is the only fair measure of whether a system meets its estimate."]}]
 ]);
+
+// tr-solar — deepen
+QB["tr-solar"] = (QB["tr-solar"] || []).concat([
+[
+"Design",
+"What affects solar system output?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Panel orientation and tilt, shading, temperature, inverter efficiency, wiring losses and dirt.\"\n\nTip: Shading.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why does shading matter so much?",
+"Shading one panel can reduce a whole string's output."
+]
+}
+],
+[
+"Installation",
+"Walk me through a residential solar install.",
+"**Why they ask:** process.\n\n**Answer:**\n\"Site assessment, permits, roof mounting and flashing, panel installation, wiring to inverters, grounding, inspection and utility interconnection.\"\n\nTip: Flashing prevents leaks.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is net metering?",
+"Credit for excess power sent to the grid."
+]
+}
+],
+[
+"Safety",
+"What safety risks exist in solar work?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Falls from roofs, electrical shock from DC that's always live in sunlight, heat and lifting. Use fall protection and follow electrical safety.\"\n\nTip: DC is always live.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is DC from panels dangerous?",
+"Panels produce voltage whenever light hits them."
+]
+}
+],
+[
+"Code",
+"Which code rules matter for solar?",
+"**Why they ask:** code.\n\n**Answer:**\n\"NEC Article 690, rapid shutdown requirements, grounding, labeling and fire setbacks.\"\n\nTip: Rapid shutdown.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is rapid shutdown?",
+"A requirement to reduce voltage quickly for firefighter safety."
+]
+}
+],
+[
+"Troubleshooting",
+"How do you troubleshoot low output?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Check monitoring data, inverter errors, shading, connections, string voltages and currents, and panel damage.\"\n\nTip: Compare strings.",
+"B",
+"M",
+null,
+{
+"f": [
+"What tool helps find bad panels?",
+"An IV curve tracer or thermal camera."
+]
+}
+]
+]);

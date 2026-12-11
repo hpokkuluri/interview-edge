@@ -14,3 +14,78 @@ QB["tr-maintenance"] = (QB["tr-maintenance"] || []).concat([
 ["Mechanical", "How do you properly install and tension belts and chains?", "**Why they ask:** power transmission basics.\n\n**Answer:**\n\"For belts, correct tension is key — too loose slips and wears, too tight overloads bearings and shafts. I tension to spec (deflection or a tension gauge), make sure sheaves are aligned, and replace matched sets together. For chains, proper tension with a little slack, good lubrication, and sprocket alignment and wear checks — a worn sprocket chews up a new chain. Misalignment and wrong tension are the common causes of premature belt, chain, and bearing failure, so I take the time to align and tension correctly rather than eyeballing it, which pays off in far longer component life.\"\n\nTip: Align sheaves/sprockets and tension to spec — eyeballing causes early failures.", "D", "M", null, {"f":["Why replace belts in matched sets?","Belts stretch with use; mixing a new belt with old ones means the new one carries uneven load, so they're replaced as a matched set to share the load evenly."]}],
 ["Closing", "Why industrial maintenance?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like being a generalist problem-solver across mechanical, electrical, hydraulic, and controls — every day is different and there's real urgency and satisfaction in getting production back up. It's in-demand, pays well, can't be outsourced, and keeps getting more technical with automation and PLCs, so there's always more to learn. I take pride in keeping the plant running and in preventing the breakdowns before they happen.\"\n\nTip: Broad problem-solving, high stakes, strong demand.", "B", "E", null, {"f":["Where do you want to grow?","Toward lead/maintenance supervisor, controls and automation specialization, or reliability engineering — tailor to your interests and stage."]}]
 ]);
+
+// tr-maintenance — deepen
+QB["tr-maintenance"] = (QB["tr-maintenance"] || []).concat([
+[
+"PM",
+"What is preventive maintenance and why does it matter?",
+"**Why they ask:** reliability.\n\n**Answer:**\n\"Scheduled inspections and servicing to prevent failures — lubrication, filter changes, inspections — reducing downtime and repair costs.\"\n\nTip: Prevent failures.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is predictive maintenance?",
+"Using condition data like vibration or temperature to predict failures."
+]
+}
+],
+[
+"Troubleshooting",
+"How do you troubleshoot a machine that stopped?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Talk to the operator, check alarms and safety interlocks, lock out if needed, test power, controls, sensors and mechanical parts in a logical order, fix the root cause and document.\"\n\nTip: Root cause.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a common hidden cause?",
+"A faulty sensor or limit switch."
+]
+}
+],
+[
+"Electrical",
+"What electrical skills do maintenance techs need?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Reading schematics, using multimeters, troubleshooting motors, starters, VFDs and PLC inputs and outputs, all with lockout and safety.\"\n\nTip: Schematics.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a VFD?",
+"A variable frequency drive that controls motor speed."
+]
+}
+],
+[
+"CMMS",
+"How do you use a CMMS?",
+"**Why they ask:** systems.\n\n**Answer:**\n\"Log work orders, record parts and labor, schedule PMs, and track equipment history to find repeat failures.\"\n\nTip: Equipment history.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why record history?",
+"To find patterns and improve reliability."
+]
+}
+],
+[
+"Safety",
+"What safety practices are most important?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Lockout/tagout, PPE, confined space and hot work permits, fall protection, and never bypassing safety guards.\"\n\nTip: Never bypass guards.",
+"B",
+"E",
+null,
+{
+"f": [
+"When is a confined space permit needed?",
+"When entering spaces with hazards like toxic air or engulfment."
+]
+}
+]
+]);
