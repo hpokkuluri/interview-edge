@@ -14,3 +14,64 @@ QB["lg-litig"] = (QB["lg-litig"] || []).concat([
 ["Behavioral", "Tell me about a difficult case and how you handled it.", "**Why they ask:** they want evidence of real judgment and resilience under adverse facts.\n\n**Answer (example):**\n\"I had a case where a key document surfaced in discovery that cut against us. Rather than pretend it wasn't there, I reassessed honestly, reframed the case around our remaining strengths, and advised the client candidly that our settlement posture had weakened. We negotiated a resolution that was far better than rolling the dice at trial on damaged facts. The lesson was to face bad facts head-on and adjust strategy quickly — denial loses cases. Clients ultimately trust a lawyer who tells them the hard truth and still fights smart.\"\n\nTip: Face bad facts honestly, re-strategize, and advise the client candidly.", "D", "S", null, {"f":["Why not just push forward and hope the bad document doesn't matter?","Ignoring a damaging fact lets the other side exploit it and leaves the client blindsided — realistic reassessment leads to better decisions and preserves trust."]}],
 ["Why", "Why litigation rather than transactional practice?", "**Why they ask:** fit — the two tracks suit very different temperaments.\n\n**Answer (example):**\n\"I'm drawn to the adversarial problem-solving — building an argument, anticipating the other side, and advocating for a client when something real is on the line. I like that litigation has clear outcomes and that persuasion, strategy, and command of facts all matter. I'm energized rather than drained by the competitive, high-stakes nature of disputes, and I find courtroom and deposition work genuinely compelling. Transactional work is valuable, but I want to be the one resolving the conflict, not only preventing it.\"\n\nTip: Adversarial problem-solving, advocacy, and high stakes — genuine temperament fit.", "B", "E", null, {"f":["What area of litigation interests you most?","Name a real area — commercial, employment, IP, insurance defense — and give a concrete reason tied to the kind of problems or clients involved."]}]
 ]);
+
+// lg-litig — deepen
+QB["lg-litig"] = (QB["lg-litig"] || []).concat([
+[
+"Discovery",
+"How do you manage discovery in litigation?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Plan scope, issue preservation holds, collect documents with e-discovery tools, review for relevance and privilege, produce on time and keep a privilege log.\"\n\nTip: Privilege log.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a litigation hold?",
+"A notice requiring preservation of relevant documents."
+]
+}
+],
+[
+"Depositions",
+"How do you prepare a witness for deposition?",
+"**Why they ask:** preparation.\n\n**Answer:**\n\"Review documents and key issues, explain the process, practice answering only the question asked, staying calm and truthful, and not guessing.\"\n\nTip: Truthful and concise.",
+"B",
+"M",
+null,
+{
+"f": [
+"What should a witness never do?",
+"Guess, speculate or argue."
+]
+}
+],
+[
+"Motions",
+"When would you file a motion for summary judgment?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"When there are no genuine disputes of material fact and the law favors your client, to resolve the case or issues without trial.\"\n\nTip: No material disputes.",
+"D",
+"M",
+null,
+{
+"f": [
+"What standard applies?",
+"Whether a reasonable jury could find for the non-moving party."
+]
+}
+],
+[
+"Settlement",
+"How do you advise a client on settlement?",
+"**Why they ask:** judgment.\n\n**Answer:**\n\"Assess strengths, risks, costs and likely outcomes, explain options clearly, and respect the client's decision.\"\n\nTip: Client decides.",
+"B",
+"M",
+null,
+{
+"f": [
+"What factors matter most?",
+"Likelihood of success, damages range, costs and business impact."
+]
+}
+]
+]);

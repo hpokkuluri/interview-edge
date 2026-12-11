@@ -14,3 +14,64 @@ QB["hc-paramedic"] = (QB["hc-paramedic"] || []).concat([
 ["Communication", "How do you handle an agitated or uncooperative patient?", "**Why they ask:** de-escalation keeps everyone safe and is a daily part of the job.\n\n**Answer:**\n\"My first move is to consider medical causes — hypoxia, hypoglycemia, head injury, and intoxication can all look like 'uncooperative,' so I don't just label someone combative without checking a glucose and SpO2. For de-escalation I keep my tone calm and low, give them space, don't crowd or corner them, explain what I'm doing, and try to meet a real need. I bring in law enforcement for safety when needed and don't try to physically win a fight I don't have to. I use restraint only as a last resort for safety, per protocol, and I monitor a restrained patient closely for airway and breathing. The frame I hold is that agitation is often a symptom, so I treat the person and look for the cause rather than taking it personally.\"\n\nTip: Rule out medical causes first, de-escalate with calm and space, restraint only as a protocol-driven last resort with monitoring.", "B", "M", null, {"t":0,"f":["What are the risks of restraining a patient?","Positional asphyxia and missed medical causes — a restrained, agitated patient can stop breathing or have an underlying problem like hypoxia, so they need close airway and vital-sign monitoring the whole time."]}],
 ["Why", "This job is demanding and the pay isn't high. Why do you want to do it?", "**Why they ask:** they want durable motivation, because burnout and turnover are real in EMS.\n\n**Answer:**\n\"I'm drawn to it because it's hands-on medicine in the moments that matter most, where what I do in the first few minutes genuinely changes outcomes — a controlled bleed, an airway, an early STEMI activation. I like the autonomy of being the clinician in someone's living room making real decisions, and the variety: no two shifts are the same. I'm honest that it's hard — the hours, the weight of bad calls, the pay — so I protect myself with good habits, leaning on my crew, and taking the debriefs and mental-health support seriously, because I want a long career, not a short burst. I'd want to grow here, keep my skills sharp, and be the medic my partners trust on a bad call. The meaning of the work is what sustains me through the hard parts.\"\n\nTip: Tie motivation to real impact and autonomy, and show self-awareness about burnout and longevity.", "B", "E", null, {"t":0,"f":["How do you cope after a difficult or traumatic call?","I don't bottle it — I use crew debriefs, talk to people I trust, use the agency's peer support or EAP when I need it, and keep up the basics like sleep and exercise, because untreated cumulative stress is what ends careers."]}]
 ]);
+
+// hc-paramedic — deepen
+QB["hc-paramedic"] = (QB["hc-paramedic"] || []).concat([
+[
+"Scene Safety",
+"What is your first priority at an emergency scene?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Scene safety for myself, my partner, bystanders and the patient. If unsafe, wait for police or fire. Then assess the number of patients and need for resources.\"\n\nTip: Scene safety first.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why is scene safety first?",
+"An injured responder can't help anyone."
+]
+}
+],
+[
+"Assessment",
+"Walk me through a primary assessment.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"General impression, level of consciousness, airway, breathing, circulation including major bleeding, then decide on priority and transport. In trauma, control major bleeding first.\"\n\nTip: Treat life threats as found.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the order in major trauma?",
+"Control massive bleeding, then airway, breathing and circulation."
+]
+}
+],
+[
+"Stroke",
+"How do you handle a suspected stroke?",
+"**Why they ask:** time-critical care.\n\n**Answer:**\n\"Use a stroke scale like BE-FAST, note the last known well time, check glucose, and transport quickly to a stroke center with prenotification.\"\n\nTip: Last known well.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why does last known well matter?",
+"Treatment options depend on time since symptoms began."
+]
+}
+],
+[
+"Documentation",
+"Why is the patient care report important?",
+"**Why they ask:** legal and clinical.\n\n**Answer:**\n\"It records assessment, treatment and handover for continuity of care, billing, quality review and legal protection. It should be accurate, complete and objective.\"\n\nTip: Objective.",
+"B",
+"E",
+null,
+{
+"f": [
+"What makes a good handover?",
+"A structured report like MIST or SBAR."
+]
+}
+]
+]);

@@ -14,3 +14,64 @@ QB["hc-radtech"] = (QB["hc-radtech"] || []).concat([
 ["Technical", "What do you know about imaging modalities and when each is used?", "**Why they ask:** breadth of imaging knowledge.\n\n**Answer:**\n\"Each modality has strengths: plain X-ray for bone and chest, fast and cheap; CT for detailed cross-sectional imaging of trauma, bleeds, and complex anatomy, using more radiation; MRI for soft tissue, brain, and joints with no ionizing radiation but longer scans and strong magnetic-field safety concerns; ultrasound for real-time, radiation-free imaging of soft tissue and vessels; and fluoroscopy for real-time studies. Understanding what each is good for, their radiation and safety considerations, and why a particular study is ordered helps me perform exams well and appreciate how they fit the diagnostic picture. I specialize in my modality while understanding the broader imaging landscape.\"\n\nTip: Know each modality's strengths, radiation profile, and safety — X-ray, CT, MRI, ultrasound, fluoroscopy.", "D", "M", null, {"t":1,"f":["Why is MRI safety handled so differently?","MRI uses no ionizing radiation but a powerful magnet — the hazard is ferromagnetic objects becoming projectiles and implant risks, so screening for metal and implants is the critical safety step."]}],
 ["Closing", "Why radiologic technology?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like the blend of technology, anatomy, and hands-on patient care, and that the images I produce directly enable diagnosis — it's technical and consequential work with real patient interaction. I enjoy the skill of positioning and getting a great image, the responsibility of radiation safety, and caring for patients who are often scared or in pain during a quick but important encounter. Combining the technical craft of imaging with compassionate patient care, and knowing my work helps physicians diagnose accurately, is what makes the role meaningful to me.\"\n\nTip: Technology + anatomy + patient care; images that directly enable diagnosis.", "B", "E", null, {"f":["Where do you want to grow?","Toward advanced modalities (CT, MRI, interventional), a specialty, or lead/supervisor roles — tailor to your stage and interests."]}]
 ]);
+
+// hc-radtech — deepen
+QB["hc-radtech"] = (QB["hc-radtech"] || []).concat([
+[
+"Safety",
+"How do you apply ALARA in radiography?",
+"**Why they ask:** radiation safety.\n\n**Answer:**\n\"Keep doses as low as reasonably achievable using time, distance and shielding, correct technique and collimation, and avoiding repeat exposures.\"\n\nTip: Time, distance, shielding.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is collimation?",
+"Limiting the x-ray beam to the area of interest."
+]
+}
+],
+[
+"Patient ID",
+"How do you prevent wrong-patient or wrong-site imaging?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Use two identifiers, confirm the order and site with the patient, check pregnancy status when relevant, and follow the time-out process.\"\n\nTip: Two identifiers.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why check pregnancy status?",
+"To protect a fetus from unnecessary radiation."
+]
+}
+],
+[
+"Positioning",
+"How do you image a patient who can't move easily?",
+"**Why they ask:** adaptability.\n\n**Answer:**\n\"Adapt projections, use positioning aids, get help safely, and communicate clearly, while keeping image quality.\"\n\nTip: Adapt projections.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if image quality is poor?",
+"Assess cause and repeat only when necessary."
+]
+}
+],
+[
+"Contrast",
+"How do you handle a contrast reaction?",
+"**Why they ask:** emergency care.\n\n**Answer:**\n\"Stop the injection, assess the patient, call for help, follow the reaction protocol and give treatment per orders, then document.\"\n\nTip: Know the protocol.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are signs of a severe reaction?",
+"Breathing difficulty, swelling, low blood pressure."
+]
+}
+]
+]);

@@ -15,3 +15,64 @@ QB["hc-ot"] = (QB["hc-ot"] || []).concat([
 ["Behavioral", "Tell me about a time you helped a patient achieve a meaningful goal.", "**Why they ask:** they want a real, concrete story that shows your approach and impact.\n\n**Answer (example):**\n\"Pick a genuine case and structure it: who the person was, what they wanted to be able to do, the barriers, what you did, and the outcome. The strongest stories center on a meaningful functional goal — someone returning to a role or activity that mattered to them, like getting back to cooking for their family, returning to work, or a child participating in school — and show your clinical reasoning and the client-centered, creative problem-solving along the way. Include a moment of adapting when something didn't work. If you're newer, a fieldwork or student case is completely appropriate. What interviewers want to hear is that you see the person and their goals, not just the diagnosis, and that your work translated into a real change in their daily life.\"\n\nTip: Tell a real STAR story built around a meaningful functional goal, showing client-centered reasoning and a concrete change in the person's life.", "B", "E", null, {"f":["Can I use a fieldwork example as a new grad?","Absolutely — fieldwork cases are expected and appropriate for new graduates; what matters is demonstrating your reasoning, client-centeredness, and the functional outcome, not years of experience."]}],
 ["Closing", "Why did you become an occupational therapist?", "**Why they ask:** motivation and genuine fit for this particular helping profession.\n\n**Answer:**\n\"What drew me is that OT is about helping people reclaim the activities that make life theirs — it's deeply practical and deeply human at the same time. I like that I'm not just treating an impairment in the abstract; I'm helping someone get back to cooking, working, caring for their kids, or living independently, which is what actually matters to people. The problem-solving appeals to me — every person is different, and figuring out creative ways to adapt a task or environment so someone can do what they couldn't is genuinely satisfying. And I value the relationships; you work with people over time and see real change. The combination of meaningful human impact, creative problem-solving, and functional, hands-on work is exactly why I chose it and why I stay committed to it.\"\n\nTip: Tie the human impact of restoring meaningful daily activities to the creative, individualized problem-solving you enjoy.", "B", "E", null, {"f":["What setting or population are you most drawn to?","Answer honestly — pediatrics, hand therapy, acute care, geriatrics, mental health — and give a real reason, while showing you value the core client-centered approach across any setting."]}]
 ]);
+
+// hc-ot — deepen
+QB["hc-ot"] = (QB["hc-ot"] || []).concat([
+[
+"Evaluation",
+"How do you evaluate a patient in occupational therapy?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Assess daily activities like dressing and bathing, cognition, motor skills, environment and the patient's goals, then set functional goals and a plan.\"\n\nTip: Goals that matter to the patient.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an ADL?",
+"Activities of daily living like eating, dressing and bathing."
+]
+}
+],
+[
+"Adaptive Equipment",
+"How do you recommend adaptive equipment?",
+"**Why they ask:** practical care.\n\n**Answer:**\n\"Match equipment to the patient's limitations and environment, train them to use it, and check it improves independence safely.\"\n\nTip: Train and check.",
+"B",
+"E",
+null,
+{
+"f": [
+"Give an example.",
+"A reacher and sock aid after hip surgery."
+]
+}
+],
+[
+"Home Safety",
+"How do you assess home safety?",
+"**Why they ask:** discharge planning.\n\n**Answer:**\n\"Look at trip hazards, bathroom safety, lighting, stairs and access, and recommend changes like grab bars or rearranging furniture.\"\n\nTip: Bathroom safety.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why focus on the bathroom?",
+"Many falls happen there."
+]
+}
+],
+[
+"Documentation",
+"How do you show progress in documentation?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Use measurable functional outcomes, compare to baseline, describe skilled interventions and the patient's response.\"\n\nTip: Measurable outcomes.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is skilled OT?",
+"Interventions needing a therapist's expertise."
+]
+}
+]
+]);

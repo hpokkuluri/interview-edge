@@ -14,3 +14,64 @@ QB["hc-medtech"] = (QB["hc-medtech"] || []).concat([
 ["Technical", "How do you recognize and handle interfering substances or erroneous results?", "**Why they ask:** interference causes false results.\n\n**Answer:**\n\"I know the common interferences for the assays I run — hemolysis, lipemia, icterus, certain medications, or clotting — that can falsely raise or lower results, and I check specimen condition and look for results that don't fit clinically or against prior values. When something's suspect, I investigate: inspect the specimen, repeat, dilute, or use an alternate method, and recollect if needed rather than report a compromised result. Recognizing when a result is likely an artifact of interference rather than real is a key analytical skill — reporting a falsely abnormal value can trigger unnecessary or harmful treatment, so catching interference protects the patient.\"\n\nTip: Know common interferences, check specimen and plausibility, investigate suspect results before reporting.", "D", "S", null, {"f":["Why does hemolysis interfere with results?","Ruptured red cells release substances (like potassium) into the sample, falsely elevating some results — so a hemolyzed specimen may need recollection to get an accurate value."]}],
 ["Closing", "Why medical laboratory science?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I'm drawn to the precision and the science — the satisfaction of producing accurate results that quietly drive most medical decisions, and the detective work of analysis and troubleshooting. I like that it's detailed, methodical, and genuinely consequential: patients I never meet get the right diagnosis because the testing was done right. The combination of laboratory science, technology, and real impact on care suits how I think, and I take pride in the quality and accuracy that the whole system of patient care quietly depends on.\"\n\nTip: Precision, science, the behind-the-scenes impact on diagnosis through accurate testing.", "B", "E", null, {"f":["Where do you want to grow?","Toward a specialty area, lead tech or lab supervisor, or quality/management roles — tailor to your stage and interests."]}]
 ]);
+
+// hc-medtech — deepen
+QB["hc-medtech"] = (QB["hc-medtech"] || []).concat([
+[
+"QC",
+"How do you handle a failed quality control run?",
+"**Why they ask:** lab quality.\n\n**Answer:**\n\"Don't report patient results. Check the QC rule violated, look for causes like reagent lot, calibration or instrument issues, fix and rerun QC, then review patient results since the last good QC.\"\n\nTip: Westgard rules.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are Westgard rules?",
+"Statistical rules for judging whether QC runs are acceptable."
+]
+}
+],
+[
+"Critical Values",
+"What do you do with a critical lab value?",
+"**Why they ask:** patient safety.\n\n**Answer:**\n\"Verify the result, then call it to the responsible provider or nurse within the required time, use read-back to confirm, and document who received it and when.\"\n\nTip: Read-back.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is read-back important?",
+"It confirms the result was heard correctly."
+]
+}
+],
+[
+"Specimens",
+"How do you handle a poorly labeled specimen?",
+"**Why they ask:** pre-analytical errors.\n\n**Answer:**\n\"Follow policy — usually reject and request a new specimen — because mislabeling can cause serious errors. Document and notify the collector.\"\n\nTip: Reject mislabeled specimens.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a pre-analytical error?",
+"Errors before testing, like wrong labels or collection problems."
+]
+}
+],
+[
+"Regulation",
+"What does CLIA require?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"CLIA sets quality standards for US labs: personnel qualifications, quality control, proficiency testing, and inspections, based on test complexity.\"\n\nTip: Proficiency testing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is proficiency testing?",
+"External testing of unknown samples to check lab accuracy."
+]
+}
+]
+]);

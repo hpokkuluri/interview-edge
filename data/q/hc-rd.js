@@ -15,3 +15,64 @@ QB["hc-rd"] = (QB["hc-rd"] || []).concat([
 ["Behavioral", "Tell me about a time a patient wasn't making progress. What did you do?", "**Why they ask:** they want to see persistence, humility, and adaptation rather than blaming the patient.\n\n**Answer:**\n\"I'd describe a patient whose labs and weight weren't moving despite a plan we'd agreed on. Rather than assume non-compliance, I revisited it with curiosity — what's actually getting in the way? It often turns out the plan didn't fit their life, or there was a barrier they hadn't mentioned, like shift work wrecking meal timing or a medication affecting appetite. I adjusted the plan to their constraints, simplified the goals, and sometimes looped in the physician if something medical was interfering. I also checked my own assumptions. The lesson I carry is that lack of progress is usually a sign the plan needs to change, not that the patient is failing — and staying collaborative keeps them engaged instead of giving up.\"\n\nTip: Investigate barriers with curiosity, adjust the plan to their life, involve the team, and don't blame the patient.", "D", "M", null, {"t":0,"f":["How do you avoid the patient feeling blamed?","I frame it as the plan needing to fit them better, not them falling short — 'let's figure out what's realistic' rather than 'you didn't follow it.'"]}],
 ["Why", "Why dietetics, and why this role?", "**Why they ask:** they want genuine motivation and fit, since turnover is costly.\n\n**Answer:**\n\"I came to dietetics because food is something everyone deals with every day, and getting it right prevents and manages so much disease — it's high-leverage, evidence-based, and personal all at once. I like the mix of science and human connection; I'm translating physiology and research into something a real person can actually do at their kitchen table. For this role specifically, I'm drawn to the patient population and the team-based approach you described, because I do my best work when nutrition is integrated into care rather than an afterthought. I'm looking to grow my clinical depth and build long-term relationships with patients, and this looks like the kind of place where thorough, honest nutrition care is valued.\"\n\nTip: Connect the science-plus-human-connection appeal to something specific about their population or team.", "B", "E", null, {"t":0,"f":["What's an area of dietetics you want to develop?","I'd like to deepen my clinical skills in a specialty like renal or critical-care nutrition, and strengthen my counseling toolkit so I'm even more effective at driving real behavior change."]}]
 ]);
+
+// hc-rd — deepen
+QB["hc-rd"] = (QB["hc-rd"] || []).concat([
+[
+"Assessment",
+"How do you complete a nutrition assessment?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Review anthropometrics, labs, diet history, medical conditions and medications, assess needs, identify a nutrition diagnosis using PES statements, and plan interventions.\"\n\nTip: PES statements.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a PES statement?",
+"Problem, etiology, signs and symptoms — a structured nutrition diagnosis."
+]
+}
+],
+[
+"Diabetes",
+"How do you counsel a patient with type 2 diabetes?",
+"**Why they ask:** counseling.\n\n**Answer:**\n\"Focus on carbohydrate awareness, balanced meals, portions, consistent timing, label reading and realistic goals, coordinated with their medications and activity.\"\n\nTip: Realistic goals.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the plate method?",
+"Half non-starchy vegetables, a quarter protein, a quarter carbohydrates."
+]
+}
+],
+[
+"Tube Feeding",
+"How do you decide on enteral nutrition?",
+"**Why they ask:** clinical nutrition.\n\n**Answer:**\n\"When patients can't eat enough by mouth but the gut works, choose formula and rate based on needs and tolerance, and monitor labs and tolerance.\"\n\nTip: If the gut works, use it.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is refeeding syndrome?",
+"Dangerous electrolyte shifts when feeding restarts after starvation."
+]
+}
+],
+[
+"Food Service",
+"How do dietitians work with food service?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Plan therapeutic menus, check diets match orders, monitor food safety and patient satisfaction, and train staff.\"\n\nTip: Therapeutic menus.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a therapeutic diet?",
+"A modified diet for a medical condition, like low sodium."
+]
+}
+]
+]);
