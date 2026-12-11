@@ -28,6 +28,9 @@ window.CATALOG = [
           { id: 'ora-staff-fin', label: 'Finance', blurb: 'Finance platform strategy, global design, controls, M&A, performance.' },
           { id: 'ora-staff-scm', label: 'SCM', blurb: 'Supply chain platform strategy, global templates, complex flows, scale.' } ] },
       { id: 'ora-fin-principal', title: 'Oracle Cloud Finance Industry Principal', level: 'Principal', blurb: 'Consulting/SI role: Finance design (GL, AP, AR, FA, CM), EPM, configure-to-order and projects, CRPs, governance, margins and RFPs.' },
+      { id: 'ora-epm', title: 'Oracle EPM Cloud Consultant', level: 'Mid → Senior', blurb: 'Planning, FCCS consolidation, Account Reconciliation, EDM, business rules and Groovy, Fusion GL integration.' },
+      { id: 'ora-ppm-fc', title: 'Oracle Fusion Projects (PPM) Consultant', level: 'Mid → Senior', blurb: 'Project Costing, Billing, Contracts, labor and burdening, capital projects, integrations with Finance.' },
+      { id: 'ora-support', title: 'Oracle ERP Production Support Analyst', level: 'Entry → Mid', blurb: 'Tickets, SLAs, Oracle SRs, month-end close support, quarterly updates and root-cause fixes.' },
       { id: 'ora-hcm', title: 'Oracle HCM Cloud Lead', level: '5–10 yrs', blurb: 'Core HR, Payroll, Absence, Talent, security and HDL.' },
       { id: 'ora-assoc-dir', title: 'Associate Director, ERP', level: 'Assoc. Director', blurb: 'Leads a functional team and workstreams; delivery, people and stakeholders.' },
       { id: 'ora-dir', title: 'Director, Oracle ERP', level: 'Director', blurb: 'Runs ERP delivery and support; programs, governance, vendors and team growth.' },
@@ -122,6 +125,8 @@ window.CATALOG = [
         tracks: [
           { id: 'et-stc-fus', label: 'Fusion', blurb: 'OIC, REST/SOAP, BICC, VBCS/VB Studio, ESS jobs, security, performance.' },
           { id: 'et-stc-ebs', label: 'EBS', blurb: 'APIs, workflow, OAF, performance tuning, conversions, AME, upgrades.' } ] },
+      { id: 'et-oic', title: 'Oracle Integration Cloud (OIC) Developer', level: 'Mid → Senior', blurb: 'Integration patterns, ERP adapter, FBDI with callbacks, business events, error handling, security and monitoring.' },
+      { id: 'et-reports', title: 'Oracle Fusion Reporting Developer', level: 'Mid → Senior', blurb: 'OTBI, BI Publisher data models and bursting, report security, FDI and BICC extracts.' },
       { id: 'et-lead', title: 'Oracle Technical Lead', level: '10–15 yrs', blurb: 'Leads a technical team: integration design, standards, reviews, delivery.' },
       { id: 'et-arch', title: 'Oracle Technical Architect', level: '15+ yrs', blurb: 'Integration and extension architecture, OCI, security, migration from EBS.' },
       { id: 'et-dba', title: 'Oracle EBS Apps DBA', level: 'All levels', blurb: 'EBS architecture, patching (adop), cloning, performance, upgrades, OCI.' }
