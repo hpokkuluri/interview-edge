@@ -15,3 +15,78 @@ QB["hr-leaves"] = (QB["hr-leaves"] || []).concat([
 ["Compassion", "How do you balance compliance with supporting someone going through a hard time?", "**Why they ask:** the role demands both rule-precision and human empathy, which can feel in tension.\n\n**Answer:**\n\"I don't actually see them as opposed — doing the compliance well is one of the most supportive things I can do, because it protects the person's job and benefits when they're most vulnerable. But the tone matters enormously. Someone contacting me is often scared or overwhelmed, dealing with their own illness, a sick parent, or a new baby, so I lead with empathy and plain language, not a wall of forms and deadlines. I explain their rights and options clearly, proactively flag the paid-benefit pieces so they're not blindsided financially, and make myself a steady point of contact rather than a bureaucratic obstacle. At the same time I'm honest about what the rules do and don't provide — false reassurance helps no one. The combination I aim for is rigorous on the substance, warm and clear in the delivery, so the person feels both protected and treated like a human.\"\n\nTip: Compliance done well is itself support — it protects job and benefits — but lead with empathy and plain language, flag pay proactively, be a steady contact, and stay honest about what the rules provide.", "B", "M", null, {"f":["How do you deliver bad news, like a benefit not applying?","Clearly and honestly but humanely — explain why, lay out any alternatives (other benefits, state programs, EAP), and avoid false reassurance, because a kind-but-untrue answer leaves the person worse off later."]}],
 ["Closing", "Why this field, and what makes someone good at leave and disability administration?", "**Why they ask:** motivation and fit for a demanding compliance-and-care role.\n\n**Answer:**\n\"I'm drawn to it because it combines detailed problem-solving with showing up for people at genuinely hard moments — I get to make sure someone keeps their job and income while they recover or care for family, which is meaningful. What makes someone good at it is a specific blend: real mastery of a complex, shifting set of laws — FMLA, ADA, workers' comp, and a patchwork of state rules — plus the discipline to document and hit deadlines, because the process requirements are where cases are won or lost. Equally important is discretion with sensitive information and genuine empathy, since you're handling people's health and family crises. And good judgment about when to involve legal, because the high-risk calls shouldn't be made solo. Precision and compassion together — that's really the whole job.\"\n\nTip: It blends complex, changing compliance (FMLA/ADA/comp/state), documentation discipline, discretion with sensitive data, and empathy — plus knowing when to escalate to legal; precision and compassion together define the role.", "B", "E", null, {"f":["What's the most common mistake in this role?","Treating the FMLA 12-week point as an automatic end — terminating without running the ADA interactive process — along with missing notice deadlines and failing to run overlapping leaves concurrently; all are frequent, costly errors."]}]
 ]);
+
+// hr-leaves — deepen
+QB["hr-leaves"] = (QB["hr-leaves"] || []).concat([
+[
+"FMLA",
+"Explain FMLA eligibility and entitlement.",
+"**Why they ask:** core law.\n\n**Answer:**\n\"Eligible employees work for a covered employer for 12 months, 1,250 hours, at a site with 50 employees within 75 miles. They get up to 12 weeks of job-protected unpaid leave for qualifying reasons, or 26 weeks for military caregiver leave.\"\n\nTip: Know the eligibility tests.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are qualifying reasons?",
+"Own serious health condition, caring for family, birth or adoption, and certain military needs."
+]
+}
+],
+[
+"ADA",
+"How do leaves interact with the ADA?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"After FMLA ends, extra leave may be a reasonable accommodation under the ADA. You must engage in the interactive process and assess undue hardship case by case.\"\n\nTip: Interactive process.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the interactive process?",
+"A good-faith dialogue to find reasonable accommodations."
+]
+}
+],
+[
+"State Laws",
+"How do you manage state paid leave programs?",
+"**Why they ask:** complexity.\n\n**Answer:**\n\"Track each state's paid family and medical leave rules, coordinate with benefits and payroll, and update policies as laws change. Many states differ from FMLA.\"\n\nTip: Track by state.",
+"B",
+"M",
+null,
+{
+"f": [
+"Can state leave run with FMLA?",
+"Often yes, concurrently, depending on the state law."
+]
+}
+],
+[
+"Communication",
+"How do you communicate with an employee on leave?",
+"**Why they ask:** empathy and compliance.\n\n**Answer:**\n\"Be clear and kind about rights, deadlines and documents, respect privacy, and keep communication documented.\"\n\nTip: Privacy.",
+"B",
+"E",
+null,
+{
+"f": [
+"Who should know medical details?",
+"Only those with a need to know, kept confidential."
+]
+}
+],
+[
+"Return to Work",
+"How do you manage return to work?",
+"**Why they ask:** process.\n\n**Answer:**\n\"Confirm fitness-for-duty requirements, discuss accommodations, coordinate with the manager, and follow up after return.\"\n\nTip: Accommodations.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is intermittent leave?",
+"Leave taken in separate blocks rather than all at once."
+]
+}
+]
+]);

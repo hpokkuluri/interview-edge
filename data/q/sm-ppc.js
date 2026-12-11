@@ -15,3 +15,64 @@ QB["sm-ppc"] = (QB["sm-ppc"] || []).concat([
 ["Judgment", "Leadership wants to cut PPC budget 30% but keep lead volume flat. How do you respond?", "**Why they ask:** tests honesty, prioritization and managing expectations with data.\n\n**Answer:**\n\"I'd be honest that you can't simply cut 30% and hold volume flat if the account is already efficient — but I'd show exactly how to minimize the damage. I'd rank campaigns by efficiency and cut the weakest spend first, protect the high-ROAS core, and find efficiency gains — better negatives, bids, creative and landing pages — to offset part of the loss. I'd model the realistic trade-off: 'here's the volume at the reduced budget, and here's what I can recover through optimization.' Setting a realistic expectation with data beats promising the impossible and missing.\"\n\nTip: Be honest about the trade-off, cut weakest spend first, offset with efficiency, model it.", "D", "S", null, {"f":["Why not just promise to hit the target?","Because if the account is already optimized, promising flat volume on 30% less spend sets you up to fail; credibility comes from an honest, data-backed plan."]}],
 ["Closing", "Why paid media / PPC?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I love that it's measurable and fast — I can test an idea today and see real business results tomorrow, and directly connect my work to revenue. It's a rare blend of analytical rigor and creative experimentation: optimizing a bidding strategy one hour and testing a bold creative angle the next. And the platforms and privacy landscape keep changing, so it never gets stale. Turning a budget into customers efficiently, and continuously making that machine better, is genuinely satisfying work for me.\"\n\nTip: Highlight the measurable revenue impact and the analytical-plus-creative mix.", "B", "M", null, {"f":["What's your strongest PPC skill?","Pick one — analytical optimization, creative testing, or budget/strategy — and give a concrete example of a result."]}]
 ]);
+
+// sm-ppc — deepen
+QB["sm-ppc"] = (QB["sm-ppc"] || []).concat([
+[
+"Bidding",
+"How do you choose a bidding strategy?",
+"**Why they ask:** paid search.\n\n**Answer:**\n\"Depends on goals and data: manual CPC for control, target CPA or ROAS for conversion goals once there's enough data, and maximize clicks for awareness.\"\n\nTip: Data volume matters.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is ROAS?",
+"Return on ad spend — revenue divided by ad cost."
+]
+}
+],
+[
+"Quality Score",
+"What is Quality Score and how do you improve it?",
+"**Why they ask:** Google Ads.\n\n**Answer:**\n\"A measure of ad relevance, expected click-through rate and landing page experience. Improve with tight keyword groups, relevant ads and good landing pages.\"\n\nTip: Relevance.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why does Quality Score matter?",
+"Higher scores lower costs and improve ad position."
+]
+}
+],
+[
+"Negative Keywords",
+"Why use negative keywords?",
+"**Why they ask:** efficiency.\n\n**Answer:**\n\"They stop ads showing for irrelevant searches, saving budget and improving conversion rates. I review search term reports regularly.\"\n\nTip: Search term reports.",
+"B",
+"E",
+null,
+{
+"f": [
+"Give an example.",
+"Adding 'free' for a paid product."
+]
+}
+],
+[
+"Testing",
+"How do you test ads?",
+"**Why they ask:** optimization.\n\n**Answer:**\n\"Test one variable at a time — headlines, descriptions, landing pages — with enough traffic for significance, and keep winners.\"\n\nTip: One variable.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are responsive search ads?",
+"Ads that mix headlines and descriptions automatically to find the best combination."
+]
+}
+]
+]);

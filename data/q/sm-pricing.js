@@ -15,3 +15,64 @@ QB["sm-pricing"] = (QB["sm-pricing"] || []).concat([
 ["Behavioral", "Tell me about a pricing recommendation you made and its impact.", "**Why they ask:** they want evidence of real, data-backed impact.\n\n**Answer (example):**\n\"We had a product priced cost-plus and heavily discounted in the field, with margin leaking through the waterfall. I analyzed realized versus list price by segment and found we were underpricing a high-value segment that had few alternatives while over-discounting a price-sensitive one. I recommended a value-based re-tiering with tighter discount governance on the high-value segment, backed by willingness-to-pay data and a model showing the profit impact under conservative assumptions. We piloted it, watched churn and win rates, and it improved margin without material volume loss. The key was letting the data — the waterfall and the segment analysis — tell us where the money actually was, rather than an across-the-board change.\"\n\nTip: Show you found a segment-specific mispricing in the data, backed a value-based change with modeling, piloted it, and improved margin without losing volume.", "D", "S", null, {"t":1,"f":["How did you get sales to accept tighter discounting?","By showing the margin leak with their own deal data and giving them value arguments and concession trades to use, so it felt like better selling tools rather than just a restriction."]}],
 ["Closing", "Why pricing as a specialty?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"Pricing is where analytical rigor meets real business impact — it's quietly one of the biggest profit levers, yet it's often done by gut. I like that it combines data and modeling with strategy, psychology, and cross-functional influence across finance, sales, and marketing. A well-reasoned pricing change can move the bottom line more than almost anything else, and I find the puzzle of understanding value and willingness to pay genuinely interesting. It rewards being both rigorous and commercially minded, which fits how I like to work.\"\n\nTip: High-leverage, under-managed, and a blend of analytics, strategy, and influence — pricing moves profit more than almost anything.", "B", "M", null, {"f":["What's your strongest pricing skill?","Pick one — the analytics and modeling, value and willingness-to-pay research, or packaging and strategy — and support it with a concrete result."]}]
 ]);
+
+// sm-pricing — deepen
+QB["sm-pricing"] = (QB["sm-pricing"] || []).concat([
+[
+"Strategy",
+"What pricing strategies have you used?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Cost-plus, value-based, competitive, tiered and dynamic pricing. Value-based pricing usually captures the most margin when customers see clear value.\"\n\nTip: Value-based.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"When is cost-plus appropriate?",
+"For commodities or contracts where cost transparency is expected."
+]
+}
+],
+[
+"Elasticity",
+"How do you measure price elasticity?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Use historical price and volume data, experiments like A/B tests, and models controlling for seasonality and promotions. Elasticity tells how demand changes with price.\"\n\nTip: Experiments.",
+"D",
+"M",
+null,
+{
+"f": [
+"What does elastic demand mean?",
+"Demand changes a lot when price changes."
+]
+}
+],
+[
+"Discounts",
+"How do you control discounting?",
+"**Why they ask:** margin protection.\n\n**Answer:**\n\"Discount guidelines and approval levels, deal desk reviews, monitoring realized price versus list, and training sales on value selling.\"\n\nTip: Price waterfall.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a price waterfall?",
+"A view of how list price drops to pocket price through discounts and costs."
+]
+}
+],
+[
+"Increases",
+"How do you implement a price increase?",
+"**Why they ask:** execution.\n\n**Answer:**\n\"Analyze impact by segment, communicate value and timing, equip sales with talking points, and monitor churn and win rates.\"\n\nTip: Segmented approach.",
+"B",
+"M",
+null,
+{
+"f": [
+"How much notice should customers get?",
+"Depends on contracts, often 30–90 days."
+]
+}
+]
+]);

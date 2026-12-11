@@ -16,3 +16,78 @@ QB["hr-od"] = (QB["hr-od"] || []).concat([
 ["Behavioral", "Tell me about an OD or change initiative you led and its outcome.", "**Why they ask:** they want concrete evidence of diagnosis, facilitation, and results.\n\n**Answer:**\n\"I'd describe one concretely: the situation and presenting problem, how I diagnosed the real root cause with data, the intervention I designed and facilitated, how I built sponsorship and worked with resistance, and the measurable outcome against the goals I set up front. I'd be honest about what was hard and what I'd do differently, because change work is rarely linear. The structure is situation, diagnosis, intervention, how I led people through it, results, and lessons. What I want to demonstrate is that I diagnose rather than jump to solutions, I work through people and leadership rather than imposing change, and I tie the work to real outcomes — and that I learn from the parts that don't go to plan.\"\n\nTip: Situation → data-driven diagnosis → designed intervention → managing people/resistance → measured outcome → honest lessons.", "B", "M", null, {"f":["What's a lesson you carry from a change effort that struggled?","Commonly: secure genuine leadership sponsorship and address resistance earlier — underestimating the human side is the usual cause of trouble."]}],
 ["Closing", "Why organizational development, and what makes someone good at it?", "**Why they ask:** motivation and fit for a role blending behavioral science, consulting, and change.\n\n**Answer:**\n\"I'm drawn to OD because it's where you can improve how people experience work and how organizations actually perform, by understanding the human system rather than just the org chart. A good OD practitioner combines analytical, systems thinking to diagnose accurately with strong interpersonal and facilitation skills to work through people, plus the courage to tell honest truths and the patience for change that unfolds slowly. You need genuine empathy balanced with business grounding, comfort with ambiguity, and the integrity to put the organization's health ahead of pleasing a sponsor. I like that the work is both intellectually rigorous and deeply human, and that done well it leaves an organization not just fixed for now but more capable of changing itself. That combination is exactly what I find meaningful.\"\n\nTip: Pitch systems-thinking diagnosis plus facilitation and courage, empathy with business grounding, and patience for real change.", "B", "M", null, {"f":["What's the most common mistake in OD work?","Jumping to a solution or a workshop before truly diagnosing the root cause — treating symptoms instead of the system."]}]
 ]);
+
+// hr-od — deepen
+QB["hr-od"] = (QB["hr-od"] || []).concat([
+[
+"Diagnosis",
+"How do you diagnose an organization's problems?",
+"**Why they ask:** OD process.\n\n**Answer:**\n\"Gather data through interviews, surveys and focus groups, use a model like Burke-Litwin or McKinsey 7S, find root causes, and share findings with leaders before designing interventions.\"\n\nTip: Diagnose before prescribing.",
+"D",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the 7S model?",
+"Strategy, structure, systems, shared values, style, staff and skills."
+]
+}
+],
+[
+"Change",
+"How do you lead change management?",
+"**Why they ask:** change.\n\n**Answer:**\n\"Clear case for change, sponsor commitment, stakeholder analysis, communication plan, training and support, and measuring adoption. Models like ADKAR or Kotter help structure it.\"\n\nTip: Mention ADKAR.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does ADKAR stand for?",
+"Awareness, Desire, Knowledge, Ability and Reinforcement."
+]
+}
+],
+[
+"Org Design",
+"How do you approach an org redesign?",
+"**Why they ask:** design.\n\n**Answer:**\n\"Start with strategy and work, define design criteria, consider options like functional or product structures, assess spans and layers, and plan transition with people impacts.\"\n\nTip: Strategy first.",
+"D",
+"S",
+null,
+{
+"f": [
+"What are spans and layers?",
+"How many people each manager leads and how many levels exist."
+]
+}
+],
+[
+"Culture",
+"How do you assess and shift culture?",
+"**Why they ask:** culture.\n\n**Answer:**\n\"Define desired behaviors, measure current culture through surveys and observation, align leaders, systems and rewards, and reinforce through stories and recognition.\"\n\nTip: Align systems and rewards.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why do culture changes fail?",
+"Leaders don't model behaviors and systems reward the old way."
+]
+}
+],
+[
+"Teams",
+"How do you improve team effectiveness?",
+"**Why they ask:** team development.\n\n**Answer:**\n\"Assess with team surveys, clarify goals and roles, build trust and communication norms, and run facilitated sessions with follow-up.\"\n\nTip: Clarity and trust.",
+"B",
+"M",
+null,
+{
+"f": [
+"What model do you use for teams?",
+"Lencioni's five dysfunctions or the GRPI model."
+]
+}
+]
+]);

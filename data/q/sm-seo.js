@@ -17,3 +17,64 @@ QB["sm-seo"] = (QB["sm-seo"] || []).concat([
 ["Scenario", "Organic traffic dropped 30% overnight. Walk me through your diagnosis.", "**Why they ask:** calm, structured triage separates seniors from juniors.\n\n**Answer:**\n\"First I confirm it's real and not analytics breakage — check tracking, filters, and whether it's sitewide or specific pages. Then I bracket the cause by timing and scope. Sudden sitewide drop points to a technical issue — an accidental noindex deployed, robots.txt blocking, a server outage, or a botched migration — so I check Search Console coverage, crawl stats, and recent deploys. A drop concentrated on certain query types around a known update date points to an algorithm update. A gradual slide suggests rising competition or content decay. I look at Search Console's impressions versus clicks to tell a ranking loss from a visibility or SERP-feature change, then fix the specific cause.\"\n\nTip: Confirm it's real, then split by timing and scope — technical deploy, algorithm update, or competition — before fixing.", "D", "S", null, {"t":1,"f":["Impressions steady but clicks down — what does that suggest?","You're still ranking and showing, but losing the click — often a SERP change like a new ad block, AI overview, or a featured snippet taking the click, or a weaker title. That's a different fix than a ranking loss."]}],
 ["Closing", "SEO has a reputation for snake oil. How do you stay credible?", "**Why they ask:** integrity and realistic expectations matter in this field.\n\n**Answer:**\n\"I set honest expectations: SEO is a compounding, long-game investment, not a switch, and nobody can guarantee a number-one ranking — anyone who does is selling something. I only use techniques I'd be comfortable explaining to Google, because black-hat tricks eventually get penalized and clients pay the price. I tie my work to business outcomes, not vanity rankings, and I'm transparent about what I changed and why, including when something didn't work. Credibility comes from being the person who tells the truth about timelines and trade-offs rather than overpromising.\"\n\nTip: No ranking guarantees, white-hat only, tie to business outcomes, and be transparent — including about what didn't work.", "B", "M", null, {"f":["Why avoid guaranteeing a #1 ranking?","Rankings depend on competitors and an algorithm you don't control, both constantly changing. Guaranteeing a position is either dishonest or implies manipulation that won't last."]}]
 ]);
+
+// sm-seo — deepen
+QB["sm-seo"] = (QB["sm-seo"] || []).concat([
+[
+"Basics",
+"How does SEO work?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Search engines crawl, index and rank pages. Rankings depend on relevance, content quality, technical health, links and user experience. SEO improves each area.\"\n\nTip: Crawl, index, rank.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is technical SEO?",
+"Making sites crawlable and fast, with good structure and markup."
+]
+}
+],
+[
+"Keywords",
+"How do you do keyword research?",
+"**Why they ask:** research.\n\n**Answer:**\n\"Understand customer intent, use tools for volume and difficulty, group keywords by topic, and map them to pages.\"\n\nTip: Intent first.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is search intent?",
+"What the searcher wants: information, navigation or purchase."
+]
+}
+],
+[
+"AI Search",
+"How do AI answers change SEO?",
+"**Why they ask:** current trends.\n\n**Answer:**\n\"AI overviews and assistants answer questions directly, reducing clicks. Focus on authoritative, structured content, brand signals and being cited as a source.\"\n\nTip: Be the cited source.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is structured data?",
+"Markup that helps search engines understand content, like schema.org."
+]
+}
+],
+[
+"Measurement",
+"How do you measure SEO success?",
+"**Why they ask:** metrics.\n\n**Answer:**\n\"Organic traffic, rankings for key terms, conversions from organic, and visibility. Search Console and analytics tools help.\"\n\nTip: Conversions, not just traffic.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is Search Console?",
+"Google's tool showing search performance and indexing issues."
+]
+}
+]
+]);
