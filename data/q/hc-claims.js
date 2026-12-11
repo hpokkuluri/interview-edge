@@ -14,3 +14,92 @@ QB["hc-claims"] = (QB["hc-claims"] || []).concat([
 ["Compliance", "How do HIPAA and fraud, waste and abuse controls shape your work?", "**Why they ask:** claims examiners handle protected health information and sit on the front line against improper payments.\n\n**Answer:**\n\"HIPAA governs how I handle protected health information — I access only the minimum necessary to do my job, keep it confidential, never share it improperly, and follow the privacy and security rules exactly, because a breach is both a serious compliance failure and a harm to the member. On fraud, waste and abuse, examiners are a first line of defense: I watch for red flags like billing for services not rendered, upcoding, unbundling to inflate payment, duplicate billing, impossible frequencies, or patterns that don't add up, and I refer suspected fraud to the special investigations unit rather than just denying and moving on. The distinction matters — fraud is intentional deception, while waste and abuse can be errors or overuse — but all of it drives up cost and my job is to catch and route it. Following the rules and documenting my decisions protects the plan, the members and me.\"\n\nTip: HIPAA minimum-necessary access and confidentiality; watch for FWA red flags (upcoding, unbundling, phantom billing) and refer to investigations.", "D", "M", null, {"t":1,"f":["What's the difference between fraud, waste and abuse?","Fraud is intentional deception for gain, like billing for services never provided; waste is overuse or inefficiency; abuse is practices inconsistent with sound standards that cause improper payment without the intent of fraud."]}],
 ["Behavioral", "This role is detail-heavy and high-volume. How do you stay accurate under production pressure?", "**Why they ask:** examiners face productivity targets and accuracy audits simultaneously, and they want to see you balance both.\n\n**Answer (example):**\n\"I treat accuracy as the non-negotiable and build speed on top of a disciplined process, not instead of one. I work claims in a consistent order so I don't skip a step under pressure — eligibility, benefits, coding, auth, cost-sharing — and I lean on the system edits and references rather than relying on memory for plan details that vary. When something is ambiguous, I'd rather take the extra minute or pend it for review than guess and create a rework loop or an improper payment. I keep up with plan and policy changes because yesterday's rule may be wrong today. And I pay attention to my own error patterns from quality audits so I fix the root cause instead of repeating it. Over time, a solid process actually makes you faster, because rework and appeals are what really slow you down.\"\n\nTip: Accuracy first with a consistent step-by-step process, pend when unsure, keep current on plan changes, and learn from your audit error patterns.", "B", "M", null, {"f":["How do you handle a claim where you're genuinely unsure of the right decision?","I don't guess — I check the plan documents and payer rules, ask a lead or route it for review, and pend it for more information if needed, because a wrong decision creates appeals and rework that cost far more than the pause."]}]
 ]);
+
+// hc-claims — deepen
+QB["hc-claims"] = (QB["hc-claims"] || []).concat([
+[
+"Process",
+"Walk me through the claims process.",
+"**Why they ask:** basics.\n\n**Answer:**\n\"Claim received, verified for eligibility and completeness, coded and adjudicated against policy and benefits, priced, paid or denied, with an explanation of benefits sent. Appeals handle disputes.\"\n\nTip: Eligibility, adjudication, payment.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is adjudication?",
+"Deciding if and how much a claim pays under the policy."
+]
+}
+],
+[
+"Denials",
+"What are common reasons claims are denied?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Eligibility issues, missing information, non-covered services, lack of prior authorization, coding errors, duplicate claims and timely filing limits.\"\n\nTip: Prior authorization.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is timely filing?",
+"The deadline to submit a claim after the service."
+]
+}
+],
+[
+"Fraud",
+"How do you spot potential claims fraud?",
+"**Why they ask:** integrity.\n\n**Answer:**\n\"Unusual billing patterns, services not plausible for the diagnosis, billing for services not provided, duplicate billing, or upcoding. Flag to the special investigations unit with documentation.\"\n\nTip: Refer to SIU.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is SIU?",
+"Special Investigations Unit handling suspected fraud."
+]
+}
+],
+[
+"Coordination",
+"What is coordination of benefits?",
+"**Why they ask:** benefits rules.\n\n**Answer:**\n\"When a person has more than one insurance, rules decide which pays first and how the second pays the remainder, avoiding overpayment.\"\n\nTip: Primary and secondary.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the birthday rule?",
+"For children with two parents' plans, the plan of the parent whose birthday is earlier in the year usually pays first."
+]
+}
+],
+[
+"Customer Service",
+"How do you explain a denial to a frustrated member?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Explain clearly and kindly, using plain language, what was denied and why, what they can do next — like appeal steps — and offer help with documents.\"\n\nTip: Next steps.",
+"B",
+"E",
+null,
+{
+"f": [
+"What info should an appeal include?",
+"Claim details, reason for disagreement and supporting medical records."
+]
+}
+],
+[
+"Accuracy",
+"How do you maintain accuracy with high volumes?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Follow procedures and checklists, double-check high-value claims, use system edits, and learn from audit feedback.\"\n\nTip: Checklists and audits.",
+"B",
+"E",
+null,
+{
+"f": [
+"What accuracy is typically expected?",
+"Often 97% or higher for processing accuracy."
+]
+}
+]
+]);

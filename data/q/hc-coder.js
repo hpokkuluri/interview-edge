@@ -14,3 +14,120 @@ QB["hc-coder"] = (QB["hc-coder"] || []).concat([
 ["Skills", "How do you handle different payers and their specific rules?", "**Why they ask:** payer rules vary and drive denials.\n\n**Answer:**\n\"Different payers — Medicare, Medicaid, and commercial plans — have their own rules, coverage policies, modifiers, and documentation requirements, so I can't code and bill one-size-fits-all. I know the major payer-specific rules relevant to our practice, follow their coverage determinations and edits (like Medicare's NCCI edits and LCDs/NCDs), apply the right modifiers, and keep current as policies change. Payer-specific knowledge prevents a large share of denials that come from billing something a particular payer handles differently. Understanding and applying each payer's rules correctly — not just the general code sets — is what gets claims paid the first time across the payer mix.\"\n\nTip: Know payer-specific rules (Medicare NCCI/LCD, commercial policies, modifiers) — prevents payer-driven denials.", "D", "M", null, {"f":["Why do payer-specific rules matter beyond the general code sets?","Payers differ in coverage, required modifiers, and edits; billing correctly for the general codes but ignoring a payer's specific rules still gets the claim denied — payer knowledge prevents that."]}],
 ["Closing", "Why medical coding / billing?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like detailed, rules-based work with real consequence — the puzzle of translating a clinical record into exactly the right codes, and knowing it drives correct reimbursement and compliance that keep a healthcare organization running. It suits my precision and my interest in the medical side without being clinical. I enjoy staying current with the evolving rules and the problem-solving of denials and documentation. It's behind-the-scenes but genuinely important work, and I take pride in accuracy and compliance that protect both the organization and the integrity of the record.\"\n\nTip: Detailed, rules-based, consequential; precision and the medical domain without clinical work.", "B", "E", null, {"f":["Where do you want to grow?","Toward specialty coding (inpatient, surgical), auditing, CDI (clinical documentation improvement), or coding management — tailor to your stage and credentials."]}]
 ]);
+
+// hc-coder — deepen
+QB["hc-coder"] = (QB["hc-coder"] || []).concat([
+[
+"Code Sets",
+"What code sets do medical coders use?",
+"**Why they ask:** basics.\n\n**Answer:**\n\"ICD-10-CM for diagnoses, ICD-10-PCS for inpatient hospital procedures, CPT for outpatient and physician procedures, and HCPCS Level II for supplies, drugs and services not in CPT. Modifiers add detail to CPT and HCPCS codes.\"\n\nTip: Know which setting uses which.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"When is ICD-10-PCS used?",
+"For inpatient hospital procedures only."
+]
+}
+],
+[
+"Modifiers",
+"Give examples of common CPT modifiers.",
+"**Why they ask:** practical coding.\n\n**Answer:**\n\"Modifier 25 for a significant, separately identifiable E/M service on the same day as a procedure; 59 or X modifiers for distinct procedural services; 26 for the professional component; TC for the technical component; and LT/RT for sides.\"\n\nTip: Explain 25 carefully.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why is modifier 25 audited often?",
+"Because it's frequently overused to bill extra E/M visits."
+]
+}
+],
+[
+"E/M",
+"How did 2021 E/M guideline changes affect office visit coding?",
+"**Why they ask:** current rules.\n\n**Answer:**\n\"Office and outpatient E/M levels are now based on medical decision making or total time on the date of service, not history and exam elements. Documentation must support the MDM level or time.\"\n\nTip: MDM or time.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are the three MDM elements?",
+"Number and complexity of problems, data reviewed, and risk of management."
+]
+}
+],
+[
+"Compliance",
+"How do you avoid upcoding and unbundling?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Code only what's documented, follow NCCI edits, query providers when documentation is unclear, and stay current with guidelines. Audits and education help prevent patterns.\"\n\nTip: NCCI edits.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is unbundling?",
+"Billing separately for services that should be billed as one combined code."
+]
+}
+],
+[
+"Queries",
+"How do you write a compliant provider query?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Use non-leading questions, present clinical indicators from the record, offer multiple reasonable options including 'other' or 'unable to determine', and never suggest a diagnosis for reimbursement.\"\n\nTip: Non-leading.",
+"D",
+"M",
+null,
+{
+"f": [
+"Who sets query guidelines?",
+"AHIMA and ACDIS publish joint compliant query practice guidance."
+]
+}
+],
+[
+"Denials",
+"How do you handle coding-related claim denials?",
+"**Why they ask:** revenue cycle.\n\n**Answer:**\n\"Review the denial reason, check documentation and codes, correct and resubmit if there's an error, or appeal with supporting records if the coding was correct. Track denial trends and fix root causes.\"\n\nTip: Track trends.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a common coding denial?",
+"Medical necessity denials when diagnosis codes don't support the service."
+]
+}
+],
+[
+"Productivity",
+"How do you balance coding productivity and accuracy?",
+"**Why they ask:** performance.\n\n**Answer:**\n\"Use coding tools and references efficiently, focus on accuracy first, and track both measures. Most organizations expect around 95% accuracy along with productivity targets by chart type.\"\n\nTip: Accuracy first.",
+"B",
+"E",
+null,
+{
+"f": [
+"What accuracy rate is usually expected?",
+"Around 95% or higher."
+]
+}
+],
+[
+"DRGs",
+"What is a DRG and how does coding affect it?",
+"**Why they ask:** inpatient coding.\n\n**Answer:**\n\"Diagnosis-related groups classify inpatient stays for payment based on principal diagnosis, secondary diagnoses like CCs and MCCs, and procedures. Accurate coding of complications and comorbidities affects the DRG and payment.\"\n\nTip: CCs and MCCs.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is an MCC?",
+"A major complication or comorbidity that raises the DRG weight."
+]
+}
+]
+]);

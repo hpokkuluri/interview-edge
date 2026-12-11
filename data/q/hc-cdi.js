@@ -15,3 +15,92 @@ QB["hc-cdi"] = (QB["hc-cdi"] || []).concat([
 ["Regulatory", "What do you know about the OIG and audit risk in documentation?", "**Why they ask:** CDI must understand the compliance stakes.\n\n**Answer:**\n\"Documentation and coding are audited by payers, RAC auditors and ultimately the OIG, and patterns like sudden CMI jumps, heavy MCC capture, or sepsis and malnutrition coding draw scrutiny. If diagnoses aren't supported in the record, codes get denied or clawed back, and systematic unsupported upcoding can become a False Claims Act issue. That's exactly why I keep queries clinically grounded and non-leading — defensible documentation is the best protection, and shortcuts that boost revenue create audit exposure.\"\n\nTip: Payer/RAC/OIG audits target unsupported high-severity coding — clean, supported documentation is the defense.", "D", "S", null, {"f":["What's a RAC?","A Recovery Audit Contractor — CMS-contracted auditors who review claims and recover improper payments, including documentation that doesn't support the codes billed."]}],
 ["Closing", "Why clinical documentation integrity?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"It lets me use my clinical background in a way that protects the whole picture — the record, the data, the hospital's integrity and ultimately the patient's story being told accurately. I like the detective element of reading a chart and spotting what's missing, and the fact that accuracy serves everyone honestly, versus the temptation to just chase revenue. It's a role where doing it right and doing it ethically are the same thing, and that fits how I work.\"\n\nTip: Show you value accuracy, clinical reasoning, and ethics being aligned with the job.", "B", "M", null, {"f":["What background helps most in CDI?","A clinical one — nursing or similar — so you can read the whole record and recognize when documentation doesn't match the patient's actual condition."]}]
 ]);
+
+// hc-cdi — deepen
+QB["hc-cdi"] = (QB["hc-cdi"] || []).concat([
+[
+"Role",
+"What does a clinical documentation integrity specialist do?",
+"**Why they ask:** role overview.\n\n**Answer:**\n\"Reviews patient records concurrently, identifies gaps or unclear documentation, sends compliant queries to providers, and educates them so records reflect the patient's true severity and care. This supports quality scores, coding accuracy and appropriate reimbursement.\"\n\nTip: Severity and quality, not just money.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What background do CDI specialists have?",
+"Often nursing or coding, with clinical knowledge."
+]
+}
+],
+[
+"Metrics",
+"Which CDI metrics do you track?",
+"**Why they ask:** performance.\n\n**Answer:**\n\"Review rate, query rate, query response and agreement rates, CMI changes, CC/MCC capture rates, and severity of illness and risk of mortality scores.\"\n\nTip: Query agreement rate.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is CMI?",
+"Case Mix Index — the average DRG weight of patients."
+]
+}
+],
+[
+"Quality",
+"How does CDI affect quality measures?",
+"**Why they ask:** quality link.\n\n**Answer:**\n\"Accurate documentation of comorbidities improves risk adjustment, so expected mortality and complication rates reflect patient severity. Poor documentation can make outcomes look worse than they are.\"\n\nTip: Risk adjustment.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is SOI/ROM?",
+"Severity of illness and risk of mortality scores in APR-DRGs."
+]
+}
+],
+[
+"Education",
+"How do you educate physicians on documentation?",
+"**Why they ask:** influence.\n\n**Answer:**\n\"Short, specialty-specific sessions with real examples, tip sheets, feedback on their own records, and focusing on patient care accuracy rather than revenue.\"\n\nTip: Specialty-specific.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if a physician ignores queries?",
+"Escalate through physician advisors and medical leadership."
+]
+}
+],
+[
+"Outpatient CDI",
+"How is outpatient CDI different?",
+"**Why they ask:** expanding scope.\n\n**Answer:**\n\"It focuses on risk adjustment with HCC capture, accurate problem lists and chronic conditions documented each year, often in physician practices and Medicare Advantage settings.\"\n\nTip: HCC capture.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is an HCC?",
+"Hierarchical Condition Category used for risk-adjusted payments."
+]
+}
+],
+[
+"Technology",
+"How do CDI tools and AI help?",
+"**Why they ask:** technology.\n\n**Answer:**\n\"They prioritize records with likely gaps, suggest queries from clinical indicators and NLP, and track workflow. Specialists still validate and write compliant queries.\"\n\nTip: Prioritization.",
+"B",
+"M",
+null,
+{
+"f": [
+"What's a risk of AI-suggested queries?",
+"Leading or unsupported queries if not reviewed."
+]
+}
+]
+]);
