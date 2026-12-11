@@ -15,3 +15,64 @@ QB["en-aero"] = (QB["en-aero"] || []).concat([
 ["Teamwork", "How do you work across disciplines when they want conflicting things?", "**Why they ask:** aerospace is intensely multidisciplinary and conflicts are constant.\n\n**Answer:**\n\"Conflict between disciplines is the normal state — aero wants a thin wing, structures wants it thick, and both are right from their view. I work it as a systems trade: get everyone's real constraints on the table, quantify the trade-off, and optimize for the vehicle-level objective rather than any one group winning. That means speaking enough of each discipline's language to understand their numbers, and being honest when my own area should give ground for the greater good. The best outcomes come from engineers who own the whole vehicle's success, not just defending their subsystem. Data and shared goals settle arguments that ego never will.\"\n\nTip: Resolve cross-discipline conflict with quantified system-level trades, not turf defense.", "B", "M", null, {"f":["What's a system-level trade study?","A structured comparison weighing options against overall vehicle objectives — weight, cost, performance, risk — so decisions optimize the whole, not one subsystem."]}],
 ["Closing", "Why aerospace engineering?", "**Why they ask:** motivation and whether the field's demands suit you.\n\n**Answer:**\n\"I'm drawn to problems where the physics is unforgiving and the stakes are real — a vehicle either flies safely or it doesn't, and getting there means genuinely understanding the engineering, not hand-waving. I love the multidisciplinary nature, the blend of elegant theory and hard testing, and that the work pushes the edge of what's possible, whether that's a more efficient airliner or reaching orbit. It also demands humility and rigor, which I respect — the field keeps you honest. The combination of deep technical challenge and tangible, ambitious results is exactly where I want to spend my career.\"\n\nTip: Connect the unforgiving physics, multidisciplinary rigor, and ambitious, tangible results to your motivation.", "B", "E", null, {"f":["Which discipline draws you most?","Answer honestly — aerodynamics, structures, propulsion, or controls — and give a brief reason tied to a project or interest."]}]
 ]);
+
+// en-aero — deepen
+QB["en-aero"] = (QB["en-aero"] || []).concat([
+[
+"Aerodynamics",
+"Explain lift and drag in simple terms.",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Lift comes from pressure differences as air flows over a wing, depending on airspeed, air density, wing area and angle of attack. Drag opposes motion and includes parasite drag and induced drag from creating lift.\"\n\nTip: Induced versus parasite drag.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What happens at stall?",
+"Airflow separates from the wing above the critical angle of attack and lift drops."
+]
+}
+],
+[
+"Certification",
+"How does aircraft certification work?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"Designs must show compliance with FAA or EASA regulations like Part 25 through analysis, tests and documentation, leading to a type certificate.\"\n\nTip: Means of compliance.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is DO-178C?",
+"The standard for airborne software certification."
+]
+}
+],
+[
+"Structures",
+"How do you design for fatigue in aircraft structures?",
+"**Why they ask:** structures.\n\n**Answer:**\n\"Use fatigue and damage tolerance analysis, material data, inspection intervals and testing to make sure cracks are found before failure.\"\n\nTip: Damage tolerance.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is a safe-life design?",
+"Parts replaced before a set life regardless of condition."
+]
+}
+],
+[
+"Tools",
+"Which tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"CATIA or NX for CAD, NASTRAN or Abaqus for FEA, CFD tools like ANSYS Fluent, and MATLAB for analysis.\"\n\nTip: Name your stack.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you validate FEA?",
+"With hand calculations and test data."
+]
+}
+]
+]);

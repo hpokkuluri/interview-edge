@@ -15,3 +15,64 @@ QB["en-cad"] = (QB["en-cad"] || []).concat([
 ["Collaboration", "How do you work with engineers, architects, and other disciplines?", "**Why they ask:** drafting is collaborative and coordination failures are a top source of project problems.\n\n**Answer:**\n\"Most of a drafter's errors that reach the field are really coordination failures, so I treat working across disciplines as core, not a side task. With my own engineer I clarify intent early rather than guessing, and I bring back questions and conflicts as I draft. Across disciplines I make sure our drawings actually agree — the structural grid matches the architectural, the mechanical fits the ceiling space, utilities don't collide — using shared base files, xrefs, or a coordinated BIM model so we're all referencing the same geometry. In a BIM workflow that's model sharing and clash detection; in 2D it's disciplined xref management and active checking. I communicate changes that affect others instead of assuming they'll notice. The mindset is that the set is one coordinated document produced by a team, and my piece has to fit the whole, so I'd rather ask or flag than produce a technically-correct sheet that contradicts everyone else's.\"\n\nTip: Treat cross-discipline coordination as core — clarify intent early, keep drawings agreeing via shared base files/xrefs or a coordinated BIM model with clash detection, and communicate changes — the set is one team document and your piece must fit the whole.", "B", "M", null, {"f":["What's the most common coordination mistake you watch for?","Disciplines working off stale or unshared base geometry, so changes in one aren't reflected in another — the fix is a single coordinated source (shared xref or central model) and active checking that everything still agrees."]}],
 ["Closing", "Why CAD design/drafting, and what makes someone good at it?", "**Why they ask:** motivation and fit for a precise, detail-driven technical role.\n\n**Answer:**\n\"I like that it's where design becomes real and buildable — there's a concrete satisfaction in producing a clean, correct set and then seeing it built exactly as drawn. What makes someone good at it is a blend: genuine precision and care, because small errors have real cost in the field; strong spatial and technical understanding so you grasp how things actually go together rather than just drawing shapes; fluency in the tools and the standards; and, underrated, communication and a checker's mindset — the best drafters catch conflicts, ask the right questions, and coordinate, rather than silently drafting whatever's handed to them. It's also a field that keeps evolving toward BIM and model-based work, so staying current matters. Fundamentally it rewards people who take pride in accuracy and clarity and understand that the drawing is a promise to the person who has to build from it.\"\n\nTip: It is where design becomes buildable — rewarding precision, spatial/technical understanding, tool and standards fluency, and a communicating checker's mindset, plus staying current as the field moves to BIM; the drawing is a promise to whoever builds from it.", "B", "E", null, {"f":["What's a sign of an excellent drafter versus an average one?","The excellent one produces coordinated, standards-clean, fully cross-referenced sets and actively catches conflicts and asks questions — so their drawings generate few field errors and RFIs, while an average one just documents exactly what's handed over, errors included."]}]
 ]);
+
+// en-cad — deepen
+QB["en-cad"] = (QB["en-cad"] || []).concat([
+[
+"Standards",
+"How do you make drawings clear and consistent?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Follow company and industry standards for layers, line types, dimensions and title blocks, and check drawings before release.\"\n\nTip: Standards.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a title block?",
+"The area with drawing information like title, number and revision."
+]
+}
+],
+[
+"Revisions",
+"How do you manage drawing revisions?",
+"**Why they ask:** document control.\n\n**Answer:**\n\"Use revision clouds, revision tables and document control systems so everyone works from the latest version.\"\n\nTip: Revision control.",
+"B",
+"E",
+null,
+{
+"f": [
+"What happens if outdated drawings are used?",
+"Construction or manufacturing errors."
+]
+}
+],
+[
+"Tools",
+"Which CAD tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"AutoCAD, Revit, SolidWorks or Civil 3D depending on discipline.\"\n\nTip: Discipline tools.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is the advantage of BIM tools?",
+"Coordinated 3D models and automatic drawing updates."
+]
+}
+],
+[
+"Collaboration",
+"How do you work with engineers?",
+"**Why they ask:** teamwork.\n\n**Answer:**\n\"Understand design intent, ask questions early, and suggest drafting improvements.\"\n\nTip: Ask early.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if markups are unclear?",
+"Clarify with the engineer before drafting."
+]
+}
+]
+]);

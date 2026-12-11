@@ -14,3 +14,64 @@ QB["en-biomed"] = (QB["en-biomed"] || []).concat([
 ["Behavioral", "Tell me about working with clinicians or end users during development.", "**Why they ask:** devices fail when engineers design in isolation from how care actually happens.\n\n**Answer (example):**\n\"On one project we assumed nurses would calibrate a device a certain way, but when I observed them in a simulated setting they did it under time pressure, often interrupted, and skipped a step our design relied on. Rather than blame the user, we redesigned so the step was automatic or impossible to skip. That experience taught me to get engineers in front of real users early — observation beats a requirements document, because people don't do what they say they do. I now treat clinical input as design input, not a courtesy review at the end.\"\n\nTip: Show you observe real use early and treat clinical input as design input, not sign-off theater.", "B", "M", null, {"f":["Why observe users instead of just asking them?","People can't fully articulate their own workflow and omit steps they do automatically; direct observation surfaces the real conditions and use errors a device must tolerate."]}],
 ["Closing", "Why biomedical engineering?", "**Why they ask:** motivation and fit for a demanding, highly regulated field.\n\n**Answer:**\n\"I wanted engineering where the stakes are human and the rigor matches them. I like that a biomedical engineer has to be technically strong and also disciplined about evidence and risk, because a shortcut can hurt a patient — that constraint makes the work meaningful rather than limiting. And there's real impact: a better device can change outcomes for thousands of people who'll never meet me. The combination of hard engineering problems, regulation that forces honesty, and genuine patient benefit is exactly where I want to spend my career.\"\n\nTip: Connect engineering rigor to patient stakes and the discipline that regulation demands.", "B", "E", null, {"f":["What kind of device work interests you most?","Answer honestly — implantables, diagnostics, imaging, or software-driven devices — and give one concrete reason tied to the engineering or the patient impact."]}]
 ]);
+
+// en-biomed — deepen
+QB["en-biomed"] = (QB["en-biomed"] || []).concat([
+[
+"Regulation",
+"How are medical devices regulated in the US?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"FDA classifies devices into Class I, II or III by risk, with pathways like 510(k) clearance, De Novo or PMA approval, under design controls in 21 CFR 820.\"\n\nTip: 510(k).",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a 510(k)?",
+"Clearance showing a device is substantially equivalent to a legally marketed device."
+]
+}
+],
+[
+"Design Controls",
+"What are design controls?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"A framework covering design inputs, outputs, reviews, verification, validation, transfer and the design history file.\"\n\nTip: Verification versus validation.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the difference between verification and validation?",
+"Verification checks you built it right; validation checks you built the right thing."
+]
+}
+],
+[
+"Risk",
+"How do you manage device risk?",
+"**Why they ask:** risk management.\n\n**Answer:**\n\"Follow ISO 14971: identify hazards, estimate and evaluate risks, control them, and monitor after release.\"\n\nTip: ISO 14971.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is an FMEA?",
+"Failure modes and effects analysis to find and rank risks."
+]
+}
+],
+[
+"Biocompatibility",
+"How do you assess biocompatibility?",
+"**Why they ask:** testing.\n\n**Answer:**\n\"Use ISO 10993 tests based on the type and duration of body contact.\"\n\nTip: ISO 10993.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why does contact duration matter?",
+"Longer contact needs more extensive testing."
+]
+}
+]
+]);

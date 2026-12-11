@@ -14,3 +14,64 @@ QB["en-petro"] = (QB["en-petro"] || []).concat([
 ["Energy transition", "How do you see the role of petroleum engineering amid the energy transition?", "**Why they ask:** they want a realistic, thoughtful view, not a defensive or naive one.\n\n**Answer:**\n\"Oil and gas will be part of the energy mix for years, so producing it as safely, efficiently, and cleanly as possible matters — reducing emissions, methane leaks, and flaring, and improving efficiency. At the same time, the skills petroleum engineers have — subsurface modeling, drilling, fluid flow — transfer directly to growing areas like carbon capture and storage, geothermal, and hydrogen storage. I try to stay technically strong and adaptable rather than assume the industry stays static. I think the field is evolving, not disappearing, and engineers who embrace lower-carbon work will have plenty to do.\"\n\nTip: Produce cleaner today; subsurface skills transfer to CCS, geothermal, and hydrogen.", "B", "S", null, {"f":["How do petroleum skills transfer to carbon capture and storage?","Characterizing reservoirs, modeling fluid flow, drilling and well integrity are exactly what's needed to inject and permanently store CO2 underground."]}],
 ["Behavioral", "Tell me about a time you solved a difficult technical problem in the field or on a project.", "**Why they ask:** they want evidence of practical problem-solving, not just theory.\n\n**Answer (example):**\n\"A well's production dropped off sharply and the obvious assumption was reservoir depletion. Rather than accept that, I pulled the production and pressure data and ran the diagnostics, which pointed to scale buildup restricting flow, not the reservoir. We did a targeted chemical treatment and the well recovered most of its rate at a fraction of the cost of a workover. The lesson was to diagnose from the data before jumping to the expensive conclusion — the easy explanation isn't always right, and good engineering saved real money.\"\n\nTip: Show data-driven diagnosis that avoided a costly wrong assumption.", "D", "M", null, {"f":["Why not just assume it was reservoir decline and move on?","Acting on an unverified assumption would have meant either abandoning a good well or an expensive unnecessary workover — the data revealed a cheap fix instead."]}]
 ]);
+
+// en-petro — deepen
+QB["en-petro"] = (QB["en-petro"] || []).concat([
+[
+"Reservoir",
+"What do petroleum engineers do in reservoir management?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Estimate reserves, model fluid flow, design development plans and recovery methods, and monitor production to optimize recovery.\"\n\nTip: Reserves.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is recovery factor?",
+"The share of oil or gas in place that can be produced."
+]
+}
+],
+[
+"Drilling",
+"What are key drilling risks?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Well control and kicks, stuck pipe, lost circulation and wellbore instability, managed with mud weight, blowout preventers and monitoring.\"\n\nTip: Well control.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a kick?",
+"An influx of formation fluid into the wellbore."
+]
+}
+],
+[
+"Production",
+"How do you improve production from a declining well?",
+"**Why they ask:** optimization.\n\n**Answer:**\n\"Analyze decline, consider artificial lift, stimulation like acidizing or fracturing, and fix mechanical issues.\"\n\nTip: Artificial lift.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are artificial lift methods?",
+"Rod pumps, ESPs and gas lift."
+]
+}
+],
+[
+"Energy Transition",
+"How do petroleum engineering skills apply to the energy transition?",
+"**Why they ask:** future.\n\n**Answer:**\n\"Carbon capture and storage, geothermal and hydrogen storage use reservoir and drilling knowledge.\"\n\nTip: CCS.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is CCS?",
+"Capturing CO2 and storing it underground."
+]
+}
+]
+]);

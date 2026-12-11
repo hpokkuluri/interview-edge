@@ -14,3 +14,64 @@ QB["en-robotics"] = (QB["en-robotics"] || []).concat([
 ["Collaboration", "How do you work across mechanical, electrical, and software teams on a robot?", "**Why they ask:** robotics demands tight cross-discipline coordination.\n\n**Answer:**\n\"I work to speak enough of each discipline's language to collaborate well — I don't need to be the best mechanical engineer, but I need to understand constraints like payload, power budget, and thermal limits so my software decisions are realistic. I push for shared interfaces and early conversations, because a decision in one domain, like a motor choice or a mounting constraint, ripples into the others. When trade-offs conflict, I bring the teams together around the system goal rather than optimizing one subsystem. The best robotics engineers are good integrators and communicators, not just deep in one area.\"\n\nTip: Understand each discipline's constraints, align on shared interfaces, and optimize the system, not one part.", "D", "M", null, {"f":["Why does a hardware decision affect your software so much?","Choices like sensor placement, motor torque, or power budget set the limits your control and perception code must live within — ignoring them leads to software that can't actually run on the robot."]}],
 ["Behavioral", "Tell me about a challenging robotics project and how you got it working.", "**Why they ask:** they want proof of real, end-to-end problem-solving.\n\n**Answer (example):**\n\"I worked on a mobile robot that kept losing its position in a warehouse with long, featureless aisles — the SLAM system drifted badly where there were few distinct landmarks. Rather than throw more compute at it, I diagnosed that the environment lacked features for the sensor to lock onto, added a complementary sensing approach and some fixed reference markers in the sparse areas, and tuned the fusion. Localization became reliable. The lesson was that the fix was understanding the real failure cause — the environment, not the algorithm — before changing code.\"\n\nTip: Show you diagnosed the true root cause before reaching for a fix.", "D", "M", null, {"t":1,"f":["Why add fixed markers instead of just improving the algorithm?","The root problem was too few natural features for the sensor to track; giving it reliable references addressed the actual cause more cheaply and robustly than algorithm tweaks."]}]
 ]);
+
+// en-robotics — deepen
+QB["en-robotics"] = (QB["en-robotics"] || []).concat([
+[
+"Kinematics",
+"Explain forward and inverse kinematics.",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Forward kinematics calculates the end-effector position from joint angles; inverse kinematics finds joint angles to reach a desired position, which may have multiple or no solutions.\"\n\nTip: Multiple solutions.",
+"D",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a singularity?",
+"A configuration where the robot loses a degree of freedom."
+]
+}
+],
+[
+"ROS",
+"What experience do you have with ROS?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Building nodes, topics, services, using tools like RViz and Gazebo, and ROS 2 for production systems.\"\n\nTip: ROS 2.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why ROS 2 over ROS 1?",
+"Better real-time support, security and multi-robot communication."
+]
+}
+],
+[
+"Perception",
+"How do robots perceive their environment?",
+"**Why they ask:** perception.\n\n**Answer:**\n\"Cameras, lidar, depth sensors and IMUs, with sensor fusion and algorithms for localization and mapping like SLAM.\"\n\nTip: Sensor fusion.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is SLAM?",
+"Simultaneous localization and mapping."
+]
+}
+],
+[
+"Safety",
+"How do you make robots safe around people?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Risk assessment, safety-rated controllers, speed and separation monitoring, force limiting for cobots, and standards like ISO 10218.\"\n\nTip: ISO 10218.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a cobot?",
+"A collaborative robot designed to work near people."
+]
+}
+]
+]);

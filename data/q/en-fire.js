@@ -16,3 +16,64 @@ QB["en-fire"] = (QB["en-fire"] || []).concat([
 ["Behavioral", "Tell me about a fire protection challenge you solved on a project.", "**Why they ask:** real-world application.\n\n**Answer (example):**\n\"A client wanted a large open atrium that the prescriptive code didn't cleanly allow for smoke and egress. I developed a performance-based approach: defined design fire scenarios, modeled the smoke filling and an atrium exhaust system, and showed with the analysis that tenable conditions held on the egress paths well beyond the time occupants needed to evacuate. I documented it thoroughly and coordinated early with the fire marshal so the basis was agreed before we were deep into design, which avoided a late redesign.\"\n\nTip: Show a real code-vs-design tension and how analysis plus early AHJ coordination resolved it.", "D", "S", null, {"f":["Why coordinate with the AHJ early on a performance design?","Because they must accept the methodology and acceptance criteria; agreeing the basis upfront prevents them rejecting months of analysis at permit review."]}],
 ["Closing", "Why fire protection engineering?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"It's a field where the engineering directly saves lives — the systems I design are the reason people get out of a burning building. I like that it blends several disciplines: hydraulics, structures, human behavior, and fire science, so it's never narrow. And it's a specialized field where good engineers are genuinely needed, so the work feels both meaningful and in demand. The responsibility is real, and that's exactly what draws me to it.\"\n\nTip: Lives saved, multidisciplinary, and in demand — show genuine engagement with the mission.", "B", "M", null, {"f":["What area do you most want to develop?","Name one honestly — say smoke control modeling, performance-based design, or special hazard suppression — with why it interests you."]}]
 ]);
+
+// en-fire — deepen
+QB["en-fire"] = (QB["en-fire"] || []).concat([
+[
+"Codes",
+"Which codes do fire protection engineers use?",
+"**Why they ask:** codes.\n\n**Answer:**\n\"NFPA codes like NFPA 13 for sprinklers, NFPA 72 for alarms, NFPA 101 for life safety, and the IBC and IFC.\"\n\nTip: NFPA 13.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What does NFPA 101 cover?",
+"Life safety requirements like egress."
+]
+}
+],
+[
+"Sprinklers",
+"How do you design a sprinkler system?",
+"**Why they ask:** design.\n\n**Answer:**\n\"Classify hazard, choose system type, lay out heads, and do hydraulic calculations to confirm water supply meets demand.\"\n\nTip: Hydraulic calcs.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a wet versus dry system?",
+"Wet pipes hold water; dry pipes hold air until activation, used in freezing areas."
+]
+}
+],
+[
+"Egress",
+"How do you design safe egress?",
+"**Why they ask:** life safety.\n\n**Answer:**\n\"Provide enough exits and capacity, travel distances within limits, protected paths and emergency lighting.\"\n\nTip: Travel distance.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is occupant load?",
+"The number of people a space is designed to hold."
+]
+}
+],
+[
+"Performance-Based",
+"What is performance-based design?",
+"**Why they ask:** advanced design.\n\n**Answer:**\n\"Using fire modeling and evacuation analysis to show safety goals are met when prescriptive codes don't fit.\"\n\nTip: Fire modeling.",
+"D",
+"S",
+null,
+{
+"f": [
+"Which tools model fire?",
+"FDS and evacuation models like Pathfinder."
+]
+}
+]
+]);
