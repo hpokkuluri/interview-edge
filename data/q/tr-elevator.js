@@ -14,3 +14,50 @@ QB["tr-elevator"] = (QB["tr-elevator"] || []).concat([
 ["Quality", "How do you ensure a smooth, quality ride after service?", "**Why they ask:** ride quality is how the public judges the equipment.\n\n**Answer:**\n\"The public experiences the elevator as the ride — smooth acceleration, accurate leveling at the floor, quiet operation, and doors that open and close reliably. After service I verify all of that, not just that it moves. Leveling matters for safety too; a car stopping an inch off the floor is a trip hazard. I check for vibration or noise that points to rail alignment, worn guide shoes or rollers, or drive tuning, and I address the root cause rather than mask it. Good preventive maintenance — lubrication, adjustments, catching wear early — is what keeps the ride smooth and prevents the callback later. Quality work is quiet, level, and reliable.\"\n\nTip: Verify smooth acceleration, accurate leveling, quiet operation, and reliable doors — and fix root causes of vibration.", "B", "M", null, {"f":["Why is accurate floor leveling a safety issue?","A car stopped above or below the landing creates a trip-and-fall hazard for passengers, so proper leveling is both a comfort and a safety requirement."]}],
 ["Closing", "Why did you choose this trade?", "**Why they ask:** motivation and whether you'll commit to a demanding career.\n\n**Answer:**\n\"I like that it's hands-on and genuinely skilled — it blends heavy mechanical work with electrical and electronic troubleshooting, so no two callbacks are the same and you never stop learning. There's real pride in the safety responsibility; people trust this equipment with their lives every day, and I'm the one who keeps it safe. It's a respected, well-compensated trade that took a serious apprenticeship to earn, and the work is tangible — I can point to a unit running smoothly because of what I did. The mix of problem-solving, craftsmanship, and real responsibility is exactly what I wanted in a career.\"\n\nTip: Connect the hands-on skill mix, the safety responsibility, and the pride of tangible, respected work.", "B", "E", null, {"f":["What part of the work do you find most satisfying?","Answer honestly — e.g. solving a tough callback, the precision of a clean install, or taking an old unit and modernizing it to run like new."]}]
 ]);
+
+// tr-elevator — deepen
+QB["tr-elevator"] = (QB["tr-elevator"] || []).concat([
+[
+"Safety",
+"What are the main hazards in elevator work?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Falls in hoistways, moving equipment, electrical hazards and caught-between risks. Controls include lockout, top-of-car safety procedures, fall protection and communication.\"\n\nTip: Hoistway safety.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a pit stop switch?",
+"A switch that stops the car when working in the pit."
+]
+}
+],
+[
+"Troubleshooting",
+"How do you troubleshoot an elevator that won't level?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Check leveling sensors, brake adjustment, controller settings, rope stretch and hydraulic valves on hydraulic units.\"\n\nTip: Sensors and brakes.",
+"D",
+"M",
+null,
+{
+"f": [
+"What causes hydraulic elevators to drift?",
+"Valve or seal leaks."
+]
+}
+],
+[
+"Code",
+"Which code governs elevators?",
+"**Why they ask:** code.\n\n**Answer:**\n\"ASME A17.1 Safety Code for Elevators and Escalators, plus local requirements.\"\n\nTip: ASME A17.1.",
+"B",
+"E",
+null,
+{
+"f": [
+"Who inspects elevators?",
+"State or local elevator inspectors."
+]
+}
+]
+]);

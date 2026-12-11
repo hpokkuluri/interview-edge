@@ -15,3 +15,50 @@ QB["tr-ironworker"] = (QB["tr-ironworker"] || []).concat([
 ["Scenario", "You're told to erect a piece but the fit looks wrong and the crew wants to force it. What do you do?", "**Why they ask:** forcing structural steel can hide a real error and compromise the frame — judgment matters.\n\n**Answer:**\n\"I'd stop and not force it. When steel doesn't fit — holes won't line up, a dimension is off, a piece seems wrong — that's information, not an obstacle to muscle through. Forcing it with a spud wrench or torching holes bigger can mask a fabrication mistake, a wrong piece mark, or an out-of-plumb frame, and it can leave a connection that's weaker than the engineer designed. So I'd recheck the piece mark against the erection drawings and the orientation, confirm the frame below is plumbed and the previous connections are right, and if it still doesn't fit I flag it to the foreman to get the detailer or engineer's call. Field modifications to structural connections need engineering sign-off. A good crew respects that stopping to get it right beats building in a hidden defect that someone has to live under.\"\n\nTip: 'a bad fit is information' — recheck piece mark/plumb, then escalate rather than reaming or torching — is the disciplined, safety-first answer.", "D", "M", null, {"t":1,"f":["Why can forcing a connection be dangerous later?","It can leave bolts in reamed-oversize or misaligned holes, or steel under locked-in stress, so the connection doesn't perform as the engineer calculated — a hidden weakness in something that carries load for decades."]}],
 ["Reinforcing", "What do reinforcing ironworkers need to get right when placing rebar?", "**Why they ask:** rebar placement directly determines the strength of concrete structures.\n\n**Answer:**\n\"Reinforcing steel only works if it's placed exactly as the drawings and the engineer intend, because concrete is strong in compression and the rebar carries the tension. So I get the bar sizes, spacing, and locations right per the placing drawings, maintain proper concrete cover using chairs and spacers so the steel isn't too close to the surface where it would corrode or too deep to do its job, and provide correct lap splice lengths and development so bars transfer load to each other. I tie the bars securely so nothing shifts during the pour. The position of the steel within the section — top bars versus bottom bars in a beam or slab — is critical because it's placed where the tension actually occurs. Getting cover and placement wrong is a structural defect that's buried in concrete and very costly to fix.\"\n\nTip: concrete cover, correct lap splices, and placing bars where the tension is (top vs bottom) are the reinforcing fundamentals that show you understand why, not just how.", "D", "M", null, {"f":["Why does concrete cover matter?","Cover protects the rebar from corrosion and fire and ensures the bar is positioned to carry load correctly; too little cover lets steel rust and spall the concrete, too much moves it out of its designed structural position."]}]
 ]);
+
+// tr-ironworker — deepen
+QB["tr-ironworker"] = (QB["tr-ironworker"] || []).concat([
+[
+"Safety",
+"What safety rules matter most for ironworkers?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Fall protection at heights, rigging safety, crane signals, and controlled decking zones per OSHA Subpart R.\"\n\nTip: Fall protection.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a controlled decking zone?",
+"An area where trained workers place decking with specific protections."
+]
+}
+],
+[
+"Rigging",
+"How do you rig a load safely?",
+"**Why they ask:** rigging.\n\n**Answer:**\n\"Know the load weight and center of gravity, choose slings and hardware rated for it, inspect gear and use tag lines.\"\n\nTip: Know the weight.",
+"B",
+"M",
+null,
+{
+"f": [
+"What happens to sling capacity at smaller angles?",
+"Tension rises, so capacity drops."
+]
+}
+],
+[
+"Bolting",
+"How do you install high-strength bolts?",
+"**Why they ask:** structural.\n\n**Answer:**\n\"Follow RCSC specifications for snug-tight or pretensioned joints, using turn-of-nut or calibrated methods.\"\n\nTip: RCSC.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is turn-of-nut?",
+"Rotating the nut a set amount after snug to reach tension."
+]
+}
+]
+]);

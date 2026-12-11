@@ -14,3 +14,50 @@ QB["tr-wind"] = (QB["tr-wind"] || []).concat([
 ["Behavioral", "Tell me about a time you stopped work for a safety concern.", "**Why they ask:** stop-work authority only matters if people actually use it.\n\n**Answer (example):**\n\"We were set to climb and service a turbine, but the wind was gusting near the limit and forecast to build. A newer tech wanted to push to stay on schedule. I called it — we don't guess with the wind limit, and gusts near the top of the tower are worse than at ground level. We rescheduled to a calmer window and got the work done safely the next morning. I'd rather explain a delay than an injury. Using stop-work isn't being difficult; it's the whole point of having the authority, and the team respects that more than hitting a number.\"\n\nTip: Show you use stop-work authority without hesitation and value safety over schedule pressure.", "B", "M", null, {"f":["How do you encourage a crew to raise safety concerns?","Respond well every time someone speaks up, never punish a good-faith stop, and model it myself — people only use stop-work if they see it's genuinely welcomed."]}],
 ["Closing", "Why do you want to work as a wind turbine technician?", "**Why they ask:** motivation and whether you'll stick with a demanding trade.\n\n**Answer:**\n\"I like hands-on technical work where I actually solve problems and see the result — a turbine I fixed is spinning and producing by the time I climb down. The mix of mechanical, electrical, hydraulic, and electronic systems means I keep learning, and I like that it's skilled trade work in a growing industry that's doing something I believe in. I'm not afraid of the height or the weather; I find the environment genuinely good to work in. It's a career with a future and real craft, and that's exactly what I want.\"\n\nTip: Connect hands-on multidisciplinary problem-solving to the growing industry and the tangible result.", "B", "E", null, {"f":["What part of the work do you expect to enjoy most?","Answer honestly — the troubleshooting puzzle, the variety of systems, or the environment — and tie it to a concrete reason."]}]
 ]);
+
+// tr-wind — deepen
+QB["tr-wind"] = (QB["tr-wind"] || []).concat([
+[
+"Safety",
+"What are key safety practices for wind techs?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Climbing with fall protection, rescue training, lockout of rotor and electrical systems, weather limits and working in pairs.\"\n\nTip: Rescue training.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why work in pairs?",
+"For rescue and safety at height."
+]
+}
+],
+[
+"Maintenance",
+"What maintenance do turbines need?",
+"**Why they ask:** maintenance.\n\n**Answer:**\n\"Gearbox and bearing lubrication, bolt torque checks, blade inspections, electrical and converter checks, and sensor calibration.\"\n\nTip: Torque checks.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is SCADA used for?",
+"Monitoring turbine performance and faults remotely."
+]
+}
+],
+[
+"Troubleshooting",
+"How do you troubleshoot a turbine fault?",
+"**Why they ask:** diagnostics.\n\n**Answer:**\n\"Review SCADA alarms and data, check related components, follow manufacturer procedures and test before restart.\"\n\nTip: SCADA data.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a common turbine failure?",
+"Gearbox bearing failures."
+]
+}
+]
+]);

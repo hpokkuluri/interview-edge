@@ -16,3 +16,50 @@ QB["tr-roofer"] = (QB["tr-roofer"] || []).concat([
 ["Behavioral", "Tell me about a difficult roofing job and how you handled it.", "**Why they ask:** real problem-solving and reliability.\n\n**Answer (example):**\n\"We had a reroof where tear-off revealed far more rotted decking than the estimate assumed, plus old, improper flashing at a chimney that had been the real source of long-term leaks. Instead of covering it up to stay on schedule, I stopped, documented it with photos, and walked the owner through the added deck replacement and proper chimney flashing and the cost. They appreciated the honesty, we did it right, and the chimney stopped leaking for the first time in years. It meant a harder conversation and a longer job, but roofing over that would have guaranteed a callback and a worse problem later.\"\n\nTip: Show honesty about hidden conditions, documenting and communicating rather than covering up to hit a schedule.", "D", "M", null, {"f":["Why not just finish on schedule and handle the rot later?","Roofing over rot or bad flashing locks the problem in under the new roof, so it keeps spreading and leaking — fixing it during tear-off is far cheaper and is the only honest option."]}],
 ["Closing", "What makes a strong roofer?", "**Why they ask:** self-awareness and fit.\n\n**Answer:**\n\"Meticulous attention to detailing — flashing, nailing, transitions — because that's where roofs succeed or fail. Real knowledge of the systems and the discipline to install to manufacturer spec so the work actually lasts and holds its warranty. Serious safety habits, since it's one of the most dangerous trades and shortcuts get people killed. Stamina and the ability to work hard in heat and cold at height. And integrity: a roof's quality is mostly hidden, so a good roofer does the deck prep and flashing right whether or not the customer will ever see it. Reliability and a clean, respectful jobsite round it out.\"\n\nTip: Detailing + system knowledge + safety discipline + stamina + integrity about hidden work.", "B", "E", null, {"f":["Why does integrity matter so much in roofing?","Because most of the work that determines whether a roof leaks is covered up and invisible to the customer, so doing it right depends on the roofer's own standards, not inspection."]}]
 ]);
+
+// tr-roofer — deepen
+QB["tr-roofer"] = (QB["tr-roofer"] || []).concat([
+[
+"Systems",
+"Which roofing systems have you installed?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Asphalt shingles, TPO, EPDM, modified bitumen and metal roofing.\"\n\nTip: Name systems.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is TPO?",
+"A single-ply membrane common on commercial roofs."
+]
+}
+],
+[
+"Safety",
+"How do you prevent falls on roofs?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Guardrails, personal fall arrest, safety monitors on low-slope roofs and covering skylights and openings.\"\n\nTip: Cover skylights.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why are skylights dangerous?",
+"Workers can fall through them."
+]
+}
+],
+[
+"Leaks",
+"How do you find a roof leak?",
+"**Why they ask:** troubleshooting.\n\n**Answer:**\n\"Inspect flashing, penetrations, seams and drains, trace water paths and use water testing if needed.\"\n\nTip: Flashing.",
+"B",
+"M",
+null,
+{
+"f": [
+"Where do most leaks start?",
+"At flashing and penetrations."
+]
+}
+]
+]);

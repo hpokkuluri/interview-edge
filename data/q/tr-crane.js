@@ -16,3 +16,50 @@ QB["tr-crane"] = (QB["tr-crane"] || []).concat([
 ["Behavioral", "Tell me about a time you prevented an accident or stopped an unsafe lift.", "**Why they ask:** they want proof of safety judgment.\n\n**Answer (example):**\n\"On a job the load weight I was given seemed low for the size of the piece, so before committing I asked them to verify it. It turned out the real weight was significantly higher — close to my chart limit at that radius, where I'd been told I had plenty of margin. We repositioned the crane to shorten the radius and added capacity before making the lift. Trusting a number that didn't feel right would have put me over. I'd rather hold up a lift for ten minutes to confirm the weight than find out the hard way.\"\n\nTip: Show you questioned a number that didn't add up and acted on it — that instinct prevents accidents.", "B", "M", null, {"f":["Why not just trust the load weight you're given?","Weights are sometimes estimated or wrong, and being over at a long radius can tip the crane, so verifying a questionable weight is cheap insurance against a catastrophic lift."]}],
 ["Closing", "Why did you become a crane operator?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like the responsibility and the skill of it — operating a crane well takes real precision and judgment, and I take pride in making tough lifts smoothly and safely. It's a trade where you're trusted with big, expensive, dangerous work, and that trust is earned by never having an incident. The pay reflects the skill and responsibility, and there's always more to master with different cranes and complex lifts. I treat safety as the core of the job, because that's what being a good operator actually means.\"\n\nTip: Skill, responsibility, trust and pride in safe lifts — show safety is central to your identity as an operator.", "B", "E", null, {"f":["What makes a great crane operator versus an average one?","Judgment and discipline — the great ones plan every lift, respect the chart and limits every time, and never get complacent, no matter how routine it seems."]}]
 ]);
+
+// tr-crane — deepen
+QB["tr-crane"] = (QB["tr-crane"] || []).concat([
+[
+"Planning",
+"How do you plan a lift?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Know load weight, radius and boom length, check the load chart, ground conditions, rigging and obstacles, and hold a pre-lift meeting.\"\n\nTip: Load chart.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a critical lift?",
+"A lift near capacity or with special risks needing a detailed plan."
+]
+}
+],
+[
+"Signals",
+"How do you communicate with signal persons?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Use standard hand signals or radios, with one designated signal person, and stop on any unclear signal.\"\n\nTip: Stop when unclear.",
+"B",
+"E",
+null,
+{
+"f": [
+"Who can give a stop signal?",
+"Anyone."
+]
+}
+],
+[
+"Certification",
+"Which certifications do crane operators need?",
+"**Why they ask:** credentials.\n\n**Answer:**\n\"NCCCO or other accredited certification by crane type, plus employer qualification.\"\n\nTip: NCCCO.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why do power lines matter?",
+"Contact can be fatal; keep required clearances."
+]
+}
+]
+]);

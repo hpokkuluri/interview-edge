@@ -15,3 +15,50 @@ QB["tr-lowvolt"] = (QB["tr-lowvolt"] || []).concat([
 ["Safety", "What safety considerations apply to low-voltage work?", "**Why they ask:** 'low voltage' can create a false sense that it's hazard-free.\n\n**Answer:**\n\"Low voltage doesn't mean no hazards. The job puts me on ladders and lifts and in ceilings constantly, so falls are the top risk — proper ladder use, fall protection on lifts, and watching for what's above a ceiling tile. There's real electrical risk despite the name: I work around line-voltage power, and I never assume a conductor is dead; I coordinate with electricians and treat power with respect. In ceilings and risers there are sharp edges, dust, and sometimes asbestos in older buildings, so I stop and get it assessed if I suspect it rather than disturbing it. Fiber has its own hazards — tiny glass shards from cleaving that you can't feel but must contain and never let near eyes or skin, and never looking into a live fiber because the light, especially single-mode laser, can damage your eyes invisibly. Confined spaces, lifting, and lockout coordination round it out. The mindset is that 'low voltage' is a wiring classification, not a promise that the environment is safe.\"\n\nTip: Falls (ladders/lifts/ceilings) are the top risk; respect line-voltage power nearby (never assume dead); watch for asbestos in old ceilings; handle fiber shards carefully and never look into a live fiber (invisible laser eye damage); plus confined spaces and lifting. 'Low voltage' is a wiring class, not a safe-environment guarantee.", "B", "M", null, {"f":["Why is looking into a fiber end dangerous?","Because the infrared light used in fiber — especially high-power single-mode laser sources — is invisible to the eye but can cause permanent retinal damage; you never look into a connector or fiber end that might be live, and use a scope or power meter instead."]}],
 ["Closing", "Why this trade, and what makes someone a strong low-voltage technician?", "**Why they ask:** motivation and fit for a precise, standards-driven technical trade.\n\n**Answer:**\n\"I like that it sits at the intersection of hands-on trade work and technology — you're pulling and terminating cable with your hands, but it feeds networks, security, and systems that run a building, and the field keeps evolving with faster standards, more fiber, and more connected systems, so you keep learning. The best techs are precise and patient, because termination and fiber work reward care and punish shortcuts, and they're disciplined about doing it to standard and certifying it, since the difference between a clean install and a marginal one is invisible until it causes intermittent problems that are brutal to chase. You also need to be organized — labeling, documentation, neat racks — because that's what makes a system maintainable for years. And honest testing: you hand over links that pass clean, not ones that are 'probably fine.' Knowing that the infrastructure I put in is reliable and will still be solid and documented a decade later is what makes the work satisfying.\"\n\nTip: It blends hands-on trade work with evolving technology — rewarding precision and patience (termination and fiber punish shortcuts), discipline to build and certify to standard, organization (labeling, documentation, neat racks for maintainability), and honest testing that hands over only clean-passing links.", "B", "E", null, {"f":["What's the hardest part of the trade to master?","Usually fiber work and consistent high-category termination — the precision of clean cleaves, spotless end faces, and minimal untwist that reliably passes certification — because the tolerances are unforgiving and small sloppiness causes elusive, intermittent faults rather than obvious failures."]}]
 ]);
+
+// tr-lowvolt — deepen
+QB["tr-lowvolt"] = (QB["tr-lowvolt"] || []).concat([
+[
+"Cabling",
+"What cabling standards do you follow?",
+"**Why they ask:** standards.\n\n**Answer:**\n\"TIA-568 for structured cabling, bend radius and pull tension limits, proper labeling and testing.\"\n\nTip: TIA-568.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the maximum Ethernet channel length?",
+"100 meters for copper."
+]
+}
+],
+[
+"Testing",
+"How do you test network cabling?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Certify with testers for wiremap, length, attenuation and crosstalk, and document results.\"\n\nTip: Certification.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is crosstalk?",
+"Signal interference between wire pairs."
+]
+}
+],
+[
+"Systems",
+"Which low-voltage systems have you installed?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"Data networks, security cameras, access control, fire alarm and audio-visual systems.\"\n\nTip: Name systems.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is PoE?",
+"Power over Ethernet supplying power through data cables."
+]
+}
+]
+]);
