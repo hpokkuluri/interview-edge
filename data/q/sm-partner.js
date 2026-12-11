@@ -16,3 +16,64 @@ QB["sm-partner"] = (QB["sm-partner"] || []).concat([
 ["Behavioral", "Tell me about a time you turned around or grew a partnership.", "**Why they ask:** they want evidence you can actually move the needle, not just describe theory.\n\n**Answer:**\n\"I'd describe a real situation concretely: the partner, what was underperforming, what I diagnosed, the specific actions — re-enablement, a co-sell win, fixing an incentive or a conflict issue — and the measurable result in pipeline or revenue over a defined period. I'd be honest about what I'd do differently. The structure I'd use is situation, what I found when I dug in, the actions I took, and the outcome with numbers. What matters is showing I diagnosed the root cause and that my actions, not luck, produced the change — and that I built something durable, not a one-off spike.\"\n\nTip: Use situation–diagnosis–action–result with real numbers, and show the change was durable, not a fluke.", "B", "M", null, {"f":["What would you do differently next time?","Give an honest reflection — e.g. involve the partner's exec sponsor earlier, or qualify fit harder before investing."]}],
 ["Closing", "Why channel and partnerships, and what makes someone good at it?", "**Why they ask:** motivation and fit for a role that blends sales, relationships, and incentive design.\n\n**Answer:**\n\"I like that channel is leverage — a good partnership multiplies your reach far beyond what a direct team could do alone. It suits people who are genuinely good at relationships but also think like a business: you're constantly designing incentives so that another company chooses to invest in you. The best partner managers are patient, because partnerships compound slowly, trustworthy, because reps and leaders bet on you, and analytical enough to know which partners are really producing versus which just look busy. You have to be comfortable influencing without control. I enjoy that mix of relationship-building and commercial strategy, and owning revenue that wouldn't exist without the partnerships I build.\"\n\nTip: Sell it as leverage, incentive design, and influence without control — relationship skills plus commercial rigor.", "B", "M", null, {"f":["What's the single biggest predictor of channel success?","Mindshare — whether partner reps actually choose to lead with you, which you earn through easy, lucrative, well-supported selling."]}]
 ]);
+
+// sm-partner — deepen
+QB["sm-partner"] = (QB["sm-partner"] || []).concat([
+[
+"Programs",
+"How do you build a partner program?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Define partner types, benefits and tiers, enablement, incentives, deal registration and joint marketing.\"\n\nTip: Tiers.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is deal registration?",
+"Partners register deals to get protection and incentives."
+]
+}
+],
+[
+"Recruitment",
+"How do you choose partners?",
+"**Why they ask:** selection.\n\n**Answer:**\n\"Fit with target customers, capabilities, market reach and commitment to invest.\"\n\nTip: Commitment.",
+"B",
+"M",
+null,
+{
+"f": [
+"How many partners should you have?",
+"Fewer, active partners beat many inactive ones."
+]
+}
+],
+[
+"Conflict",
+"How do you manage channel conflict?",
+"**Why they ask:** conflict.\n\n**Answer:**\n\"Clear rules of engagement, deal registration and fair compensation for direct and partner sales.\"\n\nTip: Rules of engagement.",
+"D",
+"M",
+null,
+{
+"f": [
+"What causes channel conflict?",
+"Direct sales and partners chasing the same deals."
+]
+}
+],
+[
+"Metrics",
+"Which partner metrics matter?",
+"**Why they ask:** measurement.\n\n**Answer:**\n\"Partner-sourced and influenced pipeline, revenue, certified staff and customer satisfaction.\"\n\nTip: Sourced pipeline.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is partner-influenced revenue?",
+"Deals partners helped with but didn't originate."
+]
+}
+]
+]);

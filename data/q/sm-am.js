@@ -15,3 +15,64 @@ QB["sm-am"] = (QB["sm-am"] || []).concat([
 ["Behavioral", "Tell me about an account you grew significantly.", "**Why they ask:** they want proof you can drive expansion, not just maintain.\n\n**Answer (example):**\n\"I inherited an account using us in one small team. I invested in understanding their broader business and found two other departments with the same problem we solved. Rather than pitch cold, I delivered strong results with the first team, built a case study with their champion, and used that internal proof to get introductions. Over about a year the account more than doubled as we expanded to those teams. The key was earning it through delivered value first, then letting the customer's own success story open the doors.\"\n\nTip: Show expansion earned through delivered value and internal champions.", "D", "M", null, {"t":1,"f":["What made the expansion work?","Delivering real, visible results with the first team created internal proof and a champion who opened doors to the rest of the organization."]}],
 ["Why", "Why account management rather than a pure sales role?", "**Why they ask:** fit — AM and new-business sales attract different strengths.\n\n**Answer (example):**\n\"I like building long-term relationships and seeing customers actually succeed over time, not just the thrill of the close and moving on. I'm motivated by being someone a customer genuinely relies on, and by the puzzle of growing an account by solving real problems. I still have a commercial edge — I own renewals and expansion numbers — but I'd rather win through trust and value than pressure. That's where I'm at my best and where I create the most durable revenue.\"\n\nTip: Relationship-driven, long-term value, still commercially accountable.", "B", "E", null, {"f":["Don't you still need to be comfortable with quota and commercial pressure?","Yes — AMs carry renewal and expansion targets; the difference is you hit them through sustained value and trust rather than one-off closes."]}]
 ]);
+
+// sm-am — deepen
+QB["sm-am"] = (QB["sm-am"] || []).concat([
+[
+"Account Plans",
+"What goes into a key account plan?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Customer goals and org map, current footprint, whitespace opportunities, risks, relationship plan and action steps with dates.\"\n\nTip: Whitespace.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is whitespace?",
+"Products or areas the customer doesn't yet buy from you."
+]
+}
+],
+[
+"Renewals",
+"How do you protect renewals?",
+"**Why they ask:** retention.\n\n**Answer:**\n\"Track health signals, deliver value reviews, solve issues early and start renewal talks well before expiry.\"\n\nTip: Start early.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are health signals?",
+"Usage, support tickets, executive engagement and satisfaction."
+]
+}
+],
+[
+"Expansion",
+"How do you grow an account?",
+"**Why they ask:** growth.\n\n**Answer:**\n\"Understand new needs, show proven value, build relationships across departments and bring relevant solutions.\"\n\nTip: Proven value.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a QBR?",
+"Quarterly business review with the customer on results and plans."
+]
+}
+],
+[
+"Escalations",
+"How do you handle a major customer escalation?",
+"**Why they ask:** service recovery.\n\n**Answer:**\n\"Own it, gather facts, involve the right internal teams, communicate a plan and follow through.\"\n\nTip: Own it.",
+"B",
+"M",
+null,
+{
+"f": [
+"What do customers want in escalations?",
+"Ownership, transparency and a clear timeline."
+]
+}
+]
+]);

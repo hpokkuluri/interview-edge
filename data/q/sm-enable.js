@@ -15,3 +15,64 @@ QB["sm-enable"] = (QB["sm-enable"] || []).concat([
 ["Cross-Functional", "How do you work with marketing and product as enablement?", "**Why they ask:** enablement sits at a seam and needs influence across functions.\n\n**Answer:**\n\"I think of myself as the voice of the field inside those teams and the translator of their work out to the field. With marketing, I make sure the content and messaging they create is usable in real selling conversations — often raw marketing material needs reshaping into something a rep can actually say on a call — and I bring back what's resonating or falling flat so they refine it. With product, I translate roadmap and releases into sales-ready narratives and feed real customer objections and competitive intel back into the product process. The relationship works when I'm not just a downstream recipient but a partner who closes the loop — field insight flowing upstream is as valuable as content flowing down. Trust comes from being reliable and from making their work land with reps, which makes them want to involve me early.\"\n\nTip: Be the field's voice upstream and the translator downstream — reshape marketing content into sellable language, turn product releases into sales narratives, and feed field/competitive insight back; close the loop so you're a partner, not just a recipient.", "B", "M", null, {"f":["What do you bring back to marketing and product from the field?","What messaging actually resonates or falls flat on calls, the objections and competitive moves reps are hitting, and gaps in content or product — turning frontline reality into input that improves their work."]}],
 ["Closing", "Why sales enablement, and what makes someone good at it?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that enablement is leverage — instead of closing one deal, I make the whole team better at closing, and you can see it in ramp time and win rate moving. It suits someone who understands selling genuinely, ideally from having carried a bag, so reps respect you and you build things that actually work on a call rather than in theory. Beyond that it takes strong program and project skills to run many initiatives, data fluency to prove impact and prioritize, and real cross-functional influence since you have authority over almost nothing and must lead through trust. And a service mindset — the rep is the customer, so I measure myself by whether I made their job easier and their results better, not by how many programs I shipped. That combination of empathy for the field and rigor about outcomes is what makes it work.\"\n\nTip: Enablement is leverage over the whole team's performance — it rewards real selling credibility, program and data skills, cross-functional influence without authority, and a service mindset that measures success by rep results, not programs shipped.", "B", "E", null, {"f":["What's the most common way enablement fails?","Becoming a content and training factory disconnected from outcomes — shipping a lot with no manager reinforcement, no adoption, and no link to win rate or ramp — so it looks busy but doesn't change how the team sells."]}]
 ]);
+
+// sm-enable — deepen
+QB["sm-enable"] = (QB["sm-enable"] || []).concat([
+[
+"Onboarding",
+"How do you design sales onboarding?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"A structured 30-60-90 day plan with product, process and pitch training, shadowing, certifications and early wins.\"\n\nTip: 30-60-90.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you measure onboarding success?",
+"Time to first deal and ramp to quota."
+]
+}
+],
+[
+"Content",
+"How do you manage sales content?",
+"**Why they ask:** content.\n\n**Answer:**\n\"Organize in one platform, keep it current, track usage and link content to deal stages.\"\n\nTip: Track usage.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why track content usage?",
+"To remove unused content and improve what works."
+]
+}
+],
+[
+"Coaching",
+"How do you support sales coaching?",
+"**Why they ask:** coaching.\n\n**Answer:**\n\"Give managers frameworks, call review tools and scorecards, and focus coaching on key skills.\"\n\nTip: Call reviews.",
+"B",
+"M",
+null,
+{
+"f": [
+"What tools help?",
+"Conversation intelligence tools like Gong."
+]
+}
+],
+[
+"Impact",
+"How do you show enablement impact?",
+"**Why they ask:** measurement.\n\n**Answer:**\n\"Connect programs to metrics like win rates, deal size, ramp time and quota attainment.\"\n\nTip: Business metrics.",
+"B",
+"M",
+null,
+{
+"f": [
+"What's hard about measuring enablement?",
+"Isolating its effect from other factors."
+]
+}
+]
+]);

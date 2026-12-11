@@ -16,3 +16,64 @@ QB["sm-mktanalyst"] = (QB["sm-mktanalyst"] || []).concat([
 ["Technical", "How do you forecast a marketing metric?", "**Why they ask:** planning and target-setting.\n\n**Answer:**\n\"It depends on the horizon and data. For something with seasonality and history, I'll use a time-series approach that captures trend and seasonal patterns and validate it by backtesting on past periods. For planning, I'll often build a driver-based model — spend by channel times expected conversion and deal size — so leadership can see assumptions and flex them. I always show a range, not a single number, and I'm clear about which assumptions move the forecast most.\"\n\nTip: Match method to data; backtest; present a range with key assumptions.", "D", "S", null, {"f":["Why present a range instead of a point estimate?","A single number implies false precision; a range with assumptions lets leaders plan for better and worse cases and see the risk."]}],
 ["Closing", "What makes a strong marketing analyst?", "**Why they ask:** self-awareness and role fit.\n\n**Answer:**\n\"Three things: technical skill to get and trust the data, business sense to ask the right question, and communication to turn it into a decision people act on. The trap is being a report factory — technically accurate but ignored. I try to be the person marketers come to before making a bet, because I'll tell them honestly what the data does and doesn't support, including when the answer is 'we don't know yet, let's test.'\"\n\nTip: Technical + business sense + communication, and intellectual honesty.", "B", "E", null, {"f":["What's a weakness you watch for in yourself?","Going too deep into analysis when the team needs a fast, good-enough answer — I try to match the rigor to the stakes of the decision."]}]
 ]);
+
+// sm-mktanalyst — deepen
+QB["sm-mktanalyst"] = (QB["sm-mktanalyst"] || []).concat([
+[
+"Analysis",
+"How do you measure campaign ROI?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Track costs and attributed pipeline and revenue, use control groups where possible and compare to benchmarks.\"\n\nTip: Control groups.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is marketing-sourced pipeline?",
+"Opportunities originating from marketing activity."
+]
+}
+],
+[
+"Dashboards",
+"Which dashboards do marketing leaders need?",
+"**Why they ask:** reporting.\n\n**Answer:**\n\"Funnel metrics, pipeline by channel, CAC, conversion rates and campaign performance.\"\n\nTip: Funnel.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is CAC?",
+"Customer acquisition cost."
+]
+}
+],
+[
+"Tools",
+"Which analytics tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"SQL, Excel, Google Analytics, BI tools and marketing automation reports.\"\n\nTip: SQL.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why learn SQL?",
+"To query data directly and answer questions faster."
+]
+}
+],
+[
+"Forecasting",
+"How do you forecast leads or pipeline?",
+"**Why they ask:** forecasting.\n\n**Answer:**\n\"Use historical conversion rates and planned spend by channel, then track actuals.\"\n\nTip: Conversion rates.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a funnel model?",
+"Working backward from revenue targets to required leads."
+]
+}
+]
+]);
