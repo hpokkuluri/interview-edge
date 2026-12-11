@@ -14,3 +14,78 @@ QB["gv-grants"] = (QB["gv-grants"] || []).concat([
 ["Compliance", "What do you know about single audits and audit readiness?", "**Why they ask:** federal grant oversight.\n\n**Answer:**\n\"Organizations spending above a threshold of federal funds in a year require a Single Audit under the Uniform Guidance, which examines compliance and internal controls over federal programs. I keep us audit-ready year-round — organized documentation, clear cost allocations, policies and controls in place, and reconciled records — rather than scrambling when the auditor arrives. I track findings and corrective actions. Being continuously audit-ready means the audit confirms good practice instead of exposing problems, and clean audits protect eligibility for future federal funding.\"\n\nTip: Single Audit above the federal-spend threshold; stay audit-ready year-round, not last-minute.", "D", "S", null, {"f":["Why stay audit-ready year-round?","Reconstructing documentation and controls at audit time is error-prone and exposes gaps; continuous good practice means the audit simply confirms what's already in order."]}],
 ["Closing", "Why grants management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like that it combines persuasive writing, project and financial management, and mission impact — winning funding directly enables programs that help people, and stewarding it well keeps that funding flowing. There's satisfaction in a well-crafted proposal that wins and a clean audit that shows we handled the public's or funder's money right. It's detail-oriented, accountable work that materially supports an organization's mission, and I take pride in both the wins and the flawless administration.\"\n\nTip: Writing + financial management + mission impact; wins and clean stewardship.", "B", "E", null, {"f":["Where do you want to grow?","Toward director of development/grants, managing a larger portfolio, or leading an organization's whole funding strategy — tailor to your stage."]}]
 ]);
+
+// gv-grants — deepen
+QB["gv-grants"] = (QB["gv-grants"] || []).concat([
+[
+"Writing",
+"How do you write a strong grant proposal?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Follow the funder's guidelines exactly, show a clear need with data, measurable objectives, a realistic plan and budget, evaluation and sustainability.\"\n\nTip: Follow guidelines exactly.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a budget justification?",
+"An explanation of each budget item and why it's needed."
+]
+}
+],
+[
+"Compliance",
+"What is Uniform Guidance?",
+"**Why they ask:** federal grants.\n\n**Answer:**\n\"2 CFR 200 sets rules for federal awards: allowable costs, procurement, financial management, subrecipient monitoring and audits.\"\n\nTip: 2 CFR 200.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a single audit?",
+"An audit required for entities spending over the federal threshold in awards."
+]
+}
+],
+[
+"Reporting",
+"How do you manage grant reporting?",
+"**Why they ask:** post-award.\n\n**Answer:**\n\"Track deadlines, collect performance data and financials, reconcile spending to budgets, and submit on time with explanations of variances.\"\n\nTip: Deadlines calendar.",
+"B",
+"E",
+null,
+{
+"f": [
+"What happens if reports are late?",
+"Funding can be delayed or suspended."
+]
+}
+],
+[
+"Subrecipients",
+"How do you monitor subrecipients?",
+"**Why they ask:** oversight.\n\n**Answer:**\n\"Risk assessments, agreements with clear terms, review of reports and invoices, site visits and follow-up on findings.\"\n\nTip: Risk-based monitoring.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a subrecipient?",
+"An organization receiving part of an award to carry out program work."
+]
+}
+],
+[
+"Prospecting",
+"How do you find funding opportunities?",
+"**Why they ask:** research.\n\n**Answer:**\n\"Grants.gov, foundation databases, agency forecasts and relationships with program officers, matched to organizational priorities.\"\n\nTip: Match to priorities.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why talk to program officers?",
+"They clarify fit and priorities."
+]
+}
+]
+]);
