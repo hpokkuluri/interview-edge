@@ -127,4 +127,106 @@ Tip: Keep humans approving AI suggestions.`, 'D', 'M', null, {f:["What is the ri
 Tip: Link item data to accounting outcomes.`, 'B', 'M', null, {f:["Which item attributes does finance care most about?", "Costing enabled, inventory asset value, cost categories, and tax classification."]}]
 ]);
 
+// Product Hub — part 3
+QB["ora-mod-pim"] = (QB["ora-mod-pim"] || []).concat([
+[
+"UOM",
+"How do units of measure and conversions work for items?",
+"**Why they ask:** basic data.\n\n**Answer:**\n\"Each item has a primary UOM, and conversions define how other UOMs relate, like a box holds 12 each. Conversions can be standard, item-specific or between classes. Wrong conversions cause purchasing and inventory errors, so I validate them during item setup.\"\n\nTip: Item-specific conversions override standard ones.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a UOM class?",
+"A group of related units, like quantity or weight, with a base unit."
+]
+}
+],
+[
+"Lot and Serial",
+"When do you enable lot or serial control on items?",
+"**Why they ask:** traceability.\n\n**Answer:**\n\"Lot control for batches that need traceability, like pharma, food or chemicals, often with expiry dates. Serial control for individual units like equipment or devices. These are set at item creation, because changing them later with on-hand quantities is hard.\"\n\nTip: Decide before transactions exist.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why is changing lot control later hard?",
+"Existing on-hand and transactions don't have lot data, so changes need cleanup."
+]
+}
+],
+[
+"Regulatory",
+"How do you manage regulatory data like hazardous classifications on items?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Use extensible attribute groups for regulatory data, like UN numbers, hazard class and country restrictions, owned by the regulatory team through NIR definition steps. Validation rules ensure required data is complete before items can be shipped or sold.\"\n\nTip: Ownership by regulatory team.",
+"D",
+"M",
+null,
+{
+"f": [
+"How does hazardous data reach shipping?",
+"Through item attributes used by shipping documents and carrier integrations."
+]
+}
+],
+[
+"Packaging",
+"How do you model pack hierarchies like each, case and pallet?",
+"**Why they ask:** logistics data.\n\n**Answer:**\n\"Use pack items or trading partner items with GTINs at each level, plus UOM conversions and dimensions. This supports barcode scanning, warehouse slotting and retail compliance.\"\n\nTip: Mention GTINs.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a GTIN?",
+"A global trade item number used on barcodes for products and packs."
+]
+}
+],
+[
+"Trading Partner Items",
+"What are trading partner items and cross-references?",
+"**Why they ask:** integration data.\n\n**Answer:**\n\"They map your item numbers to customer, supplier or manufacturer part numbers. This lets orders and invoices use partner numbers while Fusion uses internal items, and supports buying the same item from several manufacturers.\"\n\nTip: Useful for EDI.",
+"B",
+"M",
+null,
+{
+"f": [
+"Where are manufacturer part numbers used?",
+"In purchasing and receiving to buy approved manufacturer parts."
+]
+}
+],
+[
+"Item Import",
+"How do you mass load or update items?",
+"**Why they ask:** data operations.\n\n**Answer:**\n\"Use the item import FBDI template or spreadsheet import into an item batch, review errors, then process. For updates, include only changed attributes. Large loads are split into batches and tested in a lower environment first.\"\n\nTip: Batches and testing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What causes most import errors?",
+"Missing required attributes, wrong item class or invalid values."
+]
+}
+],
+[
+"Governance",
+"Who should own the item master in an organization?",
+"**Why they ask:** operating model.\n\n**Answer:**\n\"A central master data team owns standards and approvals, with data owners for each attribute group from engineering, procurement, costing and regulatory. Clear RACI and SLAs keep items created quickly without losing control.\"\n\nTip: Central standards, distributed ownership.",
+"B",
+"S",
+null,
+{
+"f": [
+"What SLA is typical for new item creation?",
+"Often one to three business days, depending on complexity."
+]
+}
+]
+]);
+
 QB['ora-mod-pim'] = (QB['ora-mod-pim'] || []).concat([["Product Hub","How would you architect product master data across PLM, Product Hub and downstream systems?","**Why they ask:** a senior master data architecture question.\n\n**Answer:**\n\"Engineering items and BOMs are authored in PLM, Oracle's or a third party. On release, they flow to Product Hub, the enterprise master, through change orders. Product Hub enriches commercial, planning and costing attributes through NIR workflows and data stewards. Then it publishes to e-commerce, WMS, MES and CPQ through events or OIC. Global numbering, item classes and data quality rules hold it together, and cross-references link legacy, supplier and customer part numbers.\"\n\nTip: State who owns what: PLM owns engineering, Product Hub owns the enterprise record.","D",null,null,{"f":["Who should own BOM changes after release?","Engineering, in PLM. After release, BOM changes go through engineering change orders in PLM and flow to Product Hub and manufacturing, so there's one source of truth and an audit trail. Letting plants edit BOMs directly in ERP creates differences between what was designed and what's built."]}],["Product Hub","How would you architect item master governance with Redwood Product Management and AI?","**Why they ask:** a current architecture question.\n\n**Answer:**\n\"Item classes, templates and rules are the backbone. NIR and change order workflows run in Redwood with team-based steps. AI generates descriptions, enriches attributes from spec sheets and detects duplicates, but everything it proposes is reviewed by a data steward. Released items are published by events to WMS, e-commerce and MES. And data quality KPIs sit on dashboards.\"\n\nTip: Say AI proposes and stewards decide. It's the governance principle.","D",null,null,{"f":["What's AI's role in item governance?","Suggesting attributes and descriptions."]}],["Product Hub","What are item classes and item templates?","**Why they ask:** a basic Product Hub question.\n\n**Answer:**\n\"An item class is a hierarchy that groups items, like Raw Materials, then Chemicals. Classes define numbering, attribute groups, templates, NIR rules and data security, and child classes inherit from parents. An item template is a set of default attribute values, like 'Purchased Item' with purchasable, stockable, transactable and costing enabled, applied when items are created so attributes are consistent. EBS uses templates and categories; Fusion adds item classes on top.\"\n\nTip: Contrast with EBS. It helps clients moving from EBS understand the change.","B",null,null,{"f":["Why use templates?","So new items get consistent default attributes for their type, instead of people setting each one."]}],["Product Hub","What is an item category and how is it used?","**Why they ask:** categories drive many other setups.\n\n**Answer:**\n\"Categories group items for a business purpose, and each catalog serves one function. The purchasing catalog drives buyer assignment, approvals and spend reporting. The inventory catalog is for reporting and planning. The costing or GL catalog drives accounts through SLA rules. An item can be in several catalogs, usually one category per catalog. Because so many setups depend on them, I design the catalogs early in the project.\"\n\nTip: Say \"design catalogs early\". Changing them later breaks approvals and accounting.","B",null,null,{"f":["Why separate catalogs by function?","Purchasing, inventory and planning need different groupings, and one catalog can't serve all well."]}],["Product Hub","What are item status codes and lifecycle phases?","**Why they ask:** status controls what can be done with an item.\n\n**Answer:**\n\"Item status, like Active, Inactive, Prototype or Obsolete, controls key attributes: whether the item can be purchased, stocked, transacted, ordered or used in BOMs. Life-cycle phases, like Design, Prototype, Production and Obsolete, track where the item is in its life, and changing phase can change status. Changing the status is how you stop an item from being ordered without deleting it.\"\n\nTip: Make the point about not deleting items. History needs them.","D",null,null,{"f":["Which status would you use for an item being phased out?","A status that stops purchasing but allows selling existing stock, like a phase-out or end-of-life status."]}],["Product Hub","How do you set up item data governance in Product Hub?","**Why they ask:** governance is what keeps the item master clean.\n\n**Answer:**\n\"I define item classes with required attributes and numbering. New Item Requests have definition steps for each function, engineering, procurement, planning, costing and quality, and an approval step. Validation rules and templates keep things consistent. Change orders handle changes after release. Each class has a data steward, and we track cycle time and data completeness. If there's a PLM system, like Oracle PLM or Agile, it's the source for engineering items. The result is fewer duplicates and complete attributes before anyone transacts.\"\n\nTip: Mention data stewards per class. Governance needs named people.","D",null,null,{"f":["What's the most important governance control?","Required attributes and approval steps in New Item Requests, so an item can't go active without complete data — UOM, category, costing and planning attributes. Bad item data is the root cause of many downstream issues, from wrong costs to MRP errors."]}],["Product Hub","How would you clean and migrate a legacy item master with many duplicates?","**Why they ask:** a common migration challenge.\n\n**Answer:**\n\"First I profile the data: duplicates by description and manufacturer part number, UOM inconsistencies, inactive items. Then agree rules with the business: which items migrate, for example activity in the last 24 months, open transactions or on-hand, and how to pick the golden record. Then standardize descriptions and UOMs and map to the new item classes and categories. Then build a cross-reference from legacy to new items for open orders, BOMs and history. Load through item import in stages, reconcile counts and key attributes, and get business sign-off on each mock.\"\n\nTip: Give the 24-month activity rule. It usually cuts the item count a lot.","D",null,null,{"f":["How do you decide which duplicate survives?","The one with the most open transactions or cleanest data, with cross-references for the others."]}],["Product Hub","How would you design NIR workflows for a regulated company?","**Why they ask:** regulated companies need more control.\n\n**Answer:**\n\"Item classes for regulated items require attributes like lot control, shelf life, quality and storage conditions. Definition steps go to engineering, quality, procurement, planning and costing. Approval steps use electronic signatures where regulations require them. Every later change goes through a change order with an audit trail. And dashboards track NIR cycle time against targets.\"\n\nTip: Mention electronic signatures. It's what validated environments need.","D",null,null,{"f":["What's essential for regulated items?","Quality approval steps."]}],["Product Hub","What is a New Item Request (NIR) and how is it configured?","**Why they ask:** a core Product Hub question.\n\n**Answer:**\n\"A New Item Request is a governed workflow for creating items. Item classes are configured for NIRs: which entities are required, like attributes, structures and the approved manufacturer list, and the workflow steps, definition and approval, with assignees. The requester submits; definition steps route to teams to fill in their attributes, like costing, planning and purchasing; approval steps approve; and then the item is created and released. Validation rules enforce quality and notifications keep everyone informed. The benefit is clean item data and an audit trail instead of anyone creating items freely.\"\n\nTip: Say what it replaces: uncontrolled item creation. That's the business case.","D",null,null,{"f":["How do you keep NIRs moving quickly?","Parallel definition steps, role-based assignment and due dates with reminders."]}],["Product Hub","What are change orders in Product Hub?","**Why they ask:** change control is essential for regulated companies.\n\n**Answer:**\n\"Change orders control changes to existing items or structures: attributes, BOM components and revisions. They list the affected items and proposed changes, and route through review and approval like NIRs. On approval, the changes are implemented, optionally with a new revision and effective date. They keep an audit trail of what changed, who approved and when, which matters a lot in pharma and medical devices.\"\n\nTip: Mention revisions and effective dates. They're what manufacturing relies on.","D",null,null,{"f":["What does effectivity on a change order do?","It sets when the change applies, so production switches to the new version on a planned date."]}],["Product Hub","How do you troubleshoot an NIR stuck in approval?","**Why they ask:** a support question.\n\n**Answer:**\n\"I open the NIR and check the workflow step: who it's assigned to and any errors. Then the participant setup on the item class workflow, looking for inactive users or missing roles. Then whether required attributes weren't completed in a definition step. I reassign or update participants, and if it's a pattern, I fix the item class workflow configuration.\"\n\nTip: Separate the one-off fix from the systemic fix. It shows maturity.","D",null,null,{"f":["How do you prevent stuck NIRs?","Assign by role, with escalation for overdue steps."]}],["Master Data","How would you lead an enterprise item master transformation?","**Why they ask:** a leadership question.\n\n**Answer:**\n\"I'd set a vision: one item master in Product Hub, with a governed life cycle from PLM to retirement. Then assess the current state: duplicates, attribute completeness and classification gaps. Design the data model: item classes, attribute groups, structures and cross-references. Set the process: NIRs and change orders with data stewards and target times. Migrate: cleanse, consolidate and keep history through cross-references. Drive adoption by connecting every consumer, WMS, MES, e-commerce and CPQ, to Product Hub. And track duplicate rate, creation cycle time and completeness.\"\n\nTip: Mention connecting every consumer. A master that systems don't use isn't a master.","D",null,null,{"f":["What's the first quick win in an item master program?","Removing duplicate items and enforcing required attributes for every new item through New Item Requests. Duplicates cause split inventory and wrong planning, so cleaning the top duplicates by value shows fast benefits, while required attributes stop new problems coming in."]}],["Product Hub","How would you use AI to clean a large legacy item master before migration?","**Why they ask:** a current, practical AI question.\n\n**Answer:**\n\"AI matching finds duplicates using descriptions, manufacturer part numbers and attributes. AI classification sorts items into the new item classes. AI extraction pulls attributes out of descriptions and spec sheets. Data stewards review the proposals, sorted by confidence score, so they spend time on the uncertain ones. Then the clean data loads through import, and I track how accurate the AI proposals were.\"\n\nTip: Mention sorting by confidence. It's how you make steward time count.","D",null,null,{"f":["Who confirms AI matches?","Data stewards."]}]]);
