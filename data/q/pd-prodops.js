@@ -15,3 +15,64 @@ QB["pd-prodops"] = (QB["pd-prodops"] || []).concat([
 ["Judgment", "How do you avoid Product Ops becoming a dumping ground for miscellaneous tasks?", "**Why they ask:** the role's fuzzy boundaries are a real career risk.\n\n**Answer:**\n\"I'd anchor to a clear charter tied to the three pillars and to outcomes leadership cares about, and say no — or 'not now' — to requests that don't ladder up. It's easy to become the team that does every orphaned task, which dilutes impact and burns you out. I'd be transparent about my priorities and trade-offs, and push genuinely unowned work back to a clear owner. Focus on a few high-leverage things beats being everyone's catch-all.\"\n\nTip: Show you'd protect focus with a charter and the discipline to say no.", "D", "S", null, {"f":["How do you say no gracefully?","I tie it to priorities — 'I can take that, but it would push X; which matters more?' — so the trade-off is explicit, not a flat refusal."]}],
 ["Closing", "Why Product Operations?", "**Why they ask:** motivation and fit for a behind-the-scenes role.\n\n**Answer:**\n\"I like being the force multiplier. I get energy from seeing a messy process become smooth, from PMs saying they can finally focus on strategy instead of wrangling spreadsheets, from launches that don't melt down. I'm equally comfortable with data, tooling and people, and Product Ops is where those meet. I don't need to own the product vision to feel impact — making the whole product org run better is genuinely satisfying to me.\"\n\nTip: Embrace the enabler identity — it's the right fit signal for this role.", "B", "M", null, {"f":["What's your strongest Product Ops skill?","Pick one — process design, data/analytics, or tooling — and back it with a concrete example of impact."]}]
 ]);
+
+// pd-prodops — deepen
+QB["pd-prodops"] = (QB["pd-prodops"] || []).concat([
+[
+"Role",
+"What does product operations do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Builds the systems that help product teams work well: planning processes, tools, data and insights, launch processes and feedback loops.\"\n\nTip: Enable product teams.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How is it different from a PMO?",
+"Product ops focuses on product insights and processes, not just project tracking."
+]
+}
+],
+[
+"Launches",
+"How do you run a product launch process?",
+"**Why they ask:** process.\n\n**Answer:**\n\"Readiness checklists, cross-team coordination with marketing, sales and support, launch tiers by impact, and post-launch reviews.\"\n\nTip: Launch tiers.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are launch tiers?",
+"Levels of launch effort based on feature impact."
+]
+}
+],
+[
+"Feedback",
+"How do you manage customer feedback at scale?",
+"**Why they ask:** insights.\n\n**Answer:**\n\"Centralize feedback from sales, support and users, tag and quantify themes, and share insights with product teams.\"\n\nTip: Quantify themes.",
+"B",
+"M",
+null,
+{
+"f": [
+"Which tools help?",
+"Feedback tools like Productboard or tagging in support systems."
+]
+}
+],
+[
+"Tools",
+"How do you choose product tools?",
+"**Why they ask:** tooling.\n\n**Answer:**\n\"Understand team needs, standardize where it helps, integrate tools and avoid tool sprawl.\"\n\nTip: Avoid sprawl.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why standardize tools?",
+"Shared data and less overhead."
+]
+}
+]
+]);

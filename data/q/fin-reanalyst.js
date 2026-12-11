@@ -16,3 +16,64 @@ QB["fin-reanalyst"] = (QB["fin-reanalyst"] || []).concat([
 ["Risk", "What are the biggest risks in a real estate investment?", "**Why they ask:** risk awareness separates strong analysts.\n\n**Answer:**\n\"Market risk — rents and occupancy falling with the economy or oversupply. Interest-rate and refinancing risk, which has hit hard when loans matured into higher rates. Leverage risk if DSCR gets tight. Tenant and credit risk, especially in office and single-tenant deals. Execution risk on value-add business plans. And liquidity — real estate can't be sold quickly in a downturn. I underwrite these explicitly rather than assuming the good times continue.\"\n\nTip: Market, rate/refinancing, leverage, tenant, execution and liquidity risk.", "D", "M", null, {"f":["Why has refinancing risk been so prominent recently?","Loans underwritten at low rates maturing into higher-rate environments can face higher payments and lower proceeds, squeezing equity."]}],
 ["Closing", "Why real estate investing, and what makes a good analyst?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I like that real estate combines finance, markets and tangible assets — you can model a building but also walk it and understand its story. A good analyst is rigorous with the numbers, skeptical of rosy assumptions, strong on the local market, and clear in communicating risk and return to decision-makers. Precision plus honesty — building models people can trust and surfacing the risks rather than hiding them.\"\n\nTip: Combine rigorous modeling with market insight and honest risk communication.", "B", "E", null, {"f":["What's an analytical weakness you've worked on?","Pick a real one — e.g., tightening model documentation or being more disciplined about stress-testing — with how you improved."]}]
 ]);
+
+// fin-reanalyst — deepen
+QB["fin-reanalyst"] = (QB["fin-reanalyst"] || []).concat([
+[
+"Valuation",
+"How do you value a commercial property?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Income approach with NOI and cap rates or DCF, sales comparison and cost approach, reconciled into a value.\"\n\nTip: NOI over cap rate.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is NOI?",
+"Net operating income: revenue minus operating expenses, before debt service."
+]
+}
+],
+[
+"Underwriting",
+"What do you look at when underwriting a deal?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Rent roll and leases, market rents and vacancy, expenses, capex, financing terms, exit assumptions and returns like IRR and cash-on-cash.\"\n\nTip: Rent roll.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is cash-on-cash return?",
+"Annual pre-tax cash flow divided by cash invested."
+]
+}
+],
+[
+"Debt",
+"What debt metrics do lenders use?",
+"**Why they ask:** financing.\n\n**Answer:**\n\"Loan-to-value, debt service coverage ratio and debt yield.\"\n\nTip: DSCR.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a typical minimum DSCR?",
+"Often around 1.25x."
+]
+}
+],
+[
+"Markets",
+"How do interest rates affect real estate values?",
+"**Why they ask:** macro.\n\n**Answer:**\n\"Higher rates raise borrowing costs and cap rates, usually lowering values unless rents grow.\"\n\nTip: Cap rates follow rates.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is cap rate compression?",
+"Falling cap rates that raise property values."
+]
+}
+]
+]);

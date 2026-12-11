@@ -15,3 +15,64 @@ QB["fs-quant"] = (QB["fs-quant"] || []).concat([
 ["Probability", "A classic one: expected number of coin flips to get two heads in a row?", "**Why they ask:** quant interviews test clean probabilistic reasoning under pressure, not memorized formulas.\n\n**Answer:**\n\"I'd set it up with states and solve by expectation. Let E0 be the expected flips from no progress, E1 from having just seen one head. From E0: one flip, then with probability one-half I get a head and move to E1, with one-half a tail and I'm back at E0. So E0 = 1 + half times E1 + half times E0. From E1: one flip, half the time it's a head and I'm done, half the time a tail and I'm back to E0. So E1 = 1 + half times E0. Substituting, you solve and get E1 = 4 and E0 = 6. So the answer is 6 flips. The method — define states and write expectation equations — generalizes to lots of these problems, which is really what they're testing.\"\n\nTip: Use state-based expectation equations; answer is 6, and show the setup clearly since that's what's graded.", "D", "M", null, {"t":0,"f":["What's the expected number for a single head?","Two — it's a geometric distribution with success probability one-half, and the mean of a geometric is one over p, so 1/(1/2) = 2."]}],
 ["Why", "Why do you want to be a quant here rather than a pure researcher or a software role?", "**Why they ask:** they want authentic motivation and to gauge whether you'll thrive in markets.\n\n**Answer:**\n\"I like that quant work sits exactly where rigorous math meets immediate, measurable consequences. In pure research your result might matter in a decade; here a model I build affects a price or a risk number today, and the market gives you fast, honest feedback on whether you were right — I find that accountability motivating rather than stressful. I enjoy the engineering too, but I want to own the modeling and the reasoning, not only implement someone else's spec. For this firm specifically, I'm drawn to [the asset class / systematic approach / research culture], because that's where my strengths fit. I'm realistic that markets are humbling and models fail, and I actually want that pressure to keep me sharp and intellectually honest.\"\n\nTip: Connect math-meets-consequences and fast feedback to a specific aspect of the firm; show you respect market humility.", "B", "M", null, {"t":0,"f":["What part of quant work do you find hardest?","Staying disciplined against overfitting and my own confirmation bias — the math is tractable, but resisting a beautiful backtest that's really just noise takes real honesty."]}]
 ]);
+
+// fs-quant — deepen
+QB["fs-quant"] = (QB["fs-quant"] || []).concat([
+[
+"Statistics",
+"How do you avoid overfitting a trading model?",
+"**Why they ask:** rigor.\n\n**Answer:**\n\"Use out-of-sample and walk-forward testing, limit parameters, account for transaction costs, correct for multiple testing and prefer economically sensible signals.\"\n\nTip: Out-of-sample.",
+"D",
+"S",
+null,
+{
+"t": 1,
+"f": [
+"What is look-ahead bias?",
+"Using information in a backtest that wasn't available at the time."
+]
+}
+],
+[
+"Risk",
+"How do you measure portfolio risk beyond VaR?",
+"**Why they ask:** risk.\n\n**Answer:**\n\"Expected shortfall, stress tests, scenario analysis, factor exposures and drawdown analysis.\"\n\nTip: Expected shortfall.",
+"D",
+"S",
+null,
+{
+"f": [
+"Why is expected shortfall preferred?",
+"It captures losses beyond the VaR threshold."
+]
+}
+],
+[
+"Time Series",
+"What is stationarity and why does it matter?",
+"**Why they ask:** statistics.\n\n**Answer:**\n\"A stationary series has stable mean and variance over time. Many models assume it, so non-stationary prices are often turned into returns.\"\n\nTip: Use returns.",
+"D",
+"M",
+null,
+{
+"f": [
+"How do you test stationarity?",
+"With tests like Augmented Dickey-Fuller."
+]
+}
+],
+[
+"Coding",
+"How do you write production-quality quant code?",
+"**Why they ask:** engineering.\n\n**Answer:**\n\"Version control, tests, clear structure, vectorized operations, code reviews and reproducible research.\"\n\nTip: Tests and reviews.",
+"B",
+"M",
+null,
+{
+"f": [
+"Which languages do quants use?",
+"Python for research, C++ for low-latency systems."
+]
+}
+]
+]);
