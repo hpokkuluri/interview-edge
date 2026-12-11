@@ -14,3 +14,78 @@ QB["hs-realestate"] = (QB["hs-realestate"] || []).concat([
 ["Business", "How do you stay knowledgeable about your local market?", "**Why they ask:** market expertise is the agent's value.\n\n**Answer:**\n\"I track the local market constantly — inventory, days on market, price trends, what's selling and what's sitting, neighborhood specifics, schools, and developments — because clients rely on me to know value and trends better than they can from a portal. I review MLS data, tour properties, and stay current on rates and conditions that affect buyers and sellers. Deep, current local knowledge is what lets me price accurately, advise credibly, and negotiate from strength. In a world where buyers have lots of online data, being the genuine local expert is a big part of an agent's real value.\"\n\nTip: Constant tracking of inventory, trends, and neighborhoods — be the genuine local expert.", "D", "M", null, {"f":["Why does local expertise matter when buyers have online data?","Portals give data but not judgment — clients need an expert who knows true value, neighborhood nuances, and negotiation context that raw listings can't provide."]}],
 ["Closing", "Why real estate?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like helping people through one of the biggest decisions of their lives and the mix of relationships, sales, negotiation, and market knowledge. It's entrepreneurial — my results depend on how well I serve clients and build my business — and I find satisfaction in a happy client at the closing table and the referrals that follow. No two deals or clients are the same, I'm my own boss in many ways, and doing it with genuine service and integrity builds a career I can be proud of.\"\n\nTip: Helping people, entrepreneurial, relationship-driven, satisfaction at closing.", "B", "E", null, {"f":["Where do you want to grow?","Toward a larger client base, a team or brokerage, broker licensure, or a specialty like luxury or commercial — tailor to your stage."]}]
 ]);
+
+// hs-realestate — deepen
+QB["hs-realestate"] = (QB["hs-realestate"] || []).concat([
+[
+"Valuation",
+"How do you price a home?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Comparative market analysis of recent sales, active and pending listings, adjusting for size, condition, location and features, then discussing pricing strategy with the seller.\"\n\nTip: CMA.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why not overprice?",
+"Homes sit longer and often sell for less."
+]
+}
+],
+[
+"Negotiation",
+"How do you handle multiple offers?",
+"**Why they ask:** negotiation.\n\n**Answer:**\n\"Present all offers clearly with terms beyond price, like financing, contingencies and closing dates, and advise the seller on options like counteroffers or highest-and-best.\"\n\nTip: Terms beyond price.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is an escalation clause?",
+"An offer that increases automatically to beat other offers up to a cap."
+]
+}
+],
+[
+"Leads",
+"How do you generate clients?",
+"**Why they ask:** business development.\n\n**Answer:**\n\"Referrals, sphere of influence, open houses, online presence and consistent follow-up with a CRM.\"\n\nTip: CRM follow-up.",
+"B",
+"E",
+null,
+{
+"f": [
+"What percent of business comes from referrals for top agents?",
+"Often a large share, built from past client relationships."
+]
+}
+],
+[
+"Ethics",
+"What ethical duties do agents have?",
+"**Why they ask:** professional standards.\n\n**Answer:**\n\"Fiduciary duties to clients, honesty with all parties, disclosure of known defects and fair housing compliance.\"\n\nTip: Fair housing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is dual agency?",
+"Representing both buyer and seller, allowed only with disclosure and consent in some states."
+]
+}
+],
+[
+"Closing",
+"What happens between contract and closing?",
+"**Why they ask:** process.\n\n**Answer:**\n\"Inspections, appraisal, financing, title search, negotiating repairs, final walkthrough and closing documents.\"\n\nTip: Coordinate deadlines.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if the appraisal is low?",
+"Renegotiate price, buyer pays the gap, or challenge the appraisal."
+]
+}
+]
+]);

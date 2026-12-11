@@ -16,3 +16,78 @@ QB["en-structural"] = (QB["en-structural"] || []).concat([
 ["Behavioral", "Tell me about a challenging structural problem you solved.", "**Why they ask:** real problem-solving.\n\n**Answer (example):**\n\"On a renovation we found an existing transfer beam was overloaded once new loads were added, but there was no room for a deeper member and the space had to stay open. I evaluated options, ran the numbers on each, and went with a steel plate reinforcement scheme that boosted capacity within the existing depth, detailing the connection to the existing beam so the new load actually engaged the reinforcement. I coordinated closely with the contractor on sequencing so the beam was never overstressed during installation.\"\n\nTip: Pick a real constraint, show the options you weighed and how you checked the fix.", "D", "S", null, {"f":["How do you handle unknowns in existing structures?","Field investigation, exposing conditions where you can, conservative assumptions where you can't, and sometimes material testing — never assume the original was built as drawn."]}],
 ["Closing", "Why structural engineering?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that it combines physics and math with something physical and lasting — the buildings and bridges I work on are real and people rely on them being safe. There's a real weight of responsibility that I find motivating rather than daunting. And there's always a puzzle: every site, load and architecture is a little different, so the fundamentals stay the same but the problem is never quite the same twice.\"\n\nTip: Tangible, responsible, and intellectually varied — show genuine engagement.", "B", "M", null, {"f":["What area do you want to grow in?","Name one honestly — say seismic design, bridges, or forensic/existing-structure work — with why it interests you."]}]
 ]);
+
+// en-structural — deepen
+QB["en-structural"] = (QB["en-structural"] || []).concat([
+[
+"Loads",
+"What loads do you consider in structural design?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Dead loads, live loads, snow, wind, seismic, and special loads like equipment or impact, combined per code using load combinations like ASCE 7 with LRFD or ASD.\"\n\nTip: Load combinations.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What's the difference between LRFD and ASD?",
+"LRFD uses factored loads and resistance factors; ASD uses allowable stresses with safety factors."
+]
+}
+],
+[
+"Materials",
+"When would you choose steel versus concrete?",
+"**Why they ask:** design judgment.\n\n**Answer:**\n\"Steel for long spans, speed and lighter weight; concrete for fire resistance, mass, durability and cost in some markets. Often hybrid systems are used.\"\n\nTip: Trade-offs.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is post-tensioned concrete?",
+"Concrete with tendons tensioned after curing to reduce cracking and allow thinner slabs."
+]
+}
+],
+[
+"Software",
+"Which structural software have you used?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"ETABS, SAP2000, RAM, RISA and Revit for coordination, with hand calculations to check results.\"\n\nTip: Hand-check software.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why check software results by hand?",
+"Input errors can produce wrong designs that look right."
+]
+}
+],
+[
+"Inspections",
+"What do you look for during site inspections?",
+"**Why they ask:** construction phase.\n\n**Answer:**\n\"Rebar size, spacing and cover, connections, bolts and welds, formwork, and compliance with drawings and specs. Document deviations and issue corrective instructions.\"\n\nTip: Rebar cover.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is an RFI?",
+"A request for information to clarify design documents."
+]
+}
+],
+[
+"Licensing",
+"Why is the PE license important?",
+"**Why they ask:** career.\n\n**Answer:**\n\"It allows signing and sealing drawings and taking legal responsibility. Many states require an SE license for significant structures.\"\n\nTip: PE then SE.",
+"B",
+"E",
+null,
+{
+"f": [
+"What exams lead to a PE?",
+"The FE exam, then the PE exam after experience."
+]
+}
+]
+]);
