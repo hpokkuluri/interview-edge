@@ -14,3 +14,50 @@ QB["md-artdir"] = (QB["md-artdir"] || []).concat([
 ["Leadership", "How do you give effective creative critique?", "**Why they ask:** critique is how an AD elevates work.\n\n**Answer:**\n\"I critique the work against its goals and the brief, not the person — I'm specific about what's working and what isn't and why, ask about the designer's intent before judging, and frame feedback as making the work stronger toward the objective. I balance honesty (weak work needs to be said) with respect and encouragement, and I give direction, not just criticism — a path forward. I create a safe culture where critique is normal and not personal, so the team improves rather than gets defensive. Good critique is one of the most important things an art director does — it's how you elevate the work and develop people — so I do it constructively, specifically, and with care.\"\n\nTip: Critique the work against the goal (not the person), be specific, ask intent, give a path forward, stay respectful.", "D", "M", null, {"f":["Why ask the designer's intent before critiquing?","Understanding what they were going for lets you give relevant, fair feedback and catch cases where they solved a problem you didn't see — rather than imposing your assumption and missing the point."]}],
 ["Closing", "Why art direction?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love shaping creative vision and leading talented people to make work that's both beautiful and effective — the mix of big-picture concept, craft judgment, and developing a team suits me. It's satisfying to take a brief and lead it to a strong, cohesive creative result, to elevate a team's work, and to see the impact in the world. I enjoy the creative leadership, the collaboration, and the craft, and I find real reward in both the work itself and in growing the creatives I lead. Leading creative that connects and performs is what draws me.\"\n\nTip: Creative vision + leadership + craft; making work that's beautiful and effective, growing a team.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior art director, creative director, or leading a larger creative organization — tailor to your stage and ambitions."]}]
 ]);
+
+// md-artdir — deepen
+QB["md-artdir"] = (QB["md-artdir"] || []).concat([
+[
+"Concepts",
+"How do you develop a campaign concept?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Start from the brief and insight, brainstorm many ideas with the copywriter, choose strong concepts, develop visual directions and present with rationale.\"\n\nTip: Insight first.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a creative insight?",
+"A truth about the audience that the idea is built on."
+]
+}
+],
+[
+"Feedback",
+"How do you give feedback to designers?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Tie feedback to the objective, be specific, balance positives and changes, and let them solve the problem.\"\n\nTip: Specific and objective-based.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if the client hates the concept?",
+"Understand why and adjust while protecting the core idea."
+]
+}
+],
+[
+"Consistency",
+"How do you keep work on-brand across channels?",
+"**Why they ask:** brand.\n\n**Answer:**\n\"Use guidelines, templates and reviews, and adapt rather than copy across formats.\"\n\nTip: Adapt, don't copy.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a design system?",
+"Reusable components and rules for consistent design."
+]
+}
+]
+]);

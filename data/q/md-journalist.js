@@ -14,3 +14,50 @@ QB["md-journalist"] = (QB["md-journalist"] || []).concat([
 ["Skills", "How do you handle deadline pressure without sacrificing accuracy?", "**Why they ask:** the constant tension in journalism.\n\n**Answer:**\n\"I work efficiently and stay organized — knowing my sources, structuring the reporting, and drafting as I go — so I can turn stories around fast. But accuracy is the line I don't cross for speed: I verify the core facts before publishing, and if something critical can't be confirmed in time, I either hold that element or the story rather than publish something I can't stand behind. I'd rather be right and a little later than first and wrong, because an error damages far more than a delay. Balancing the real pressure to be fast and competitive with the non-negotiable duty to be accurate is daily work, and I resolve it by working efficiently while never publishing unverified claims.\"\n\nTip: Work efficiently, but verify core facts before publishing; hold rather than publish unconfirmed — accuracy over speed.", "D", "M", null, {"f":["What do you do if you can't verify a key fact by deadline?","Hold that element or the whole story rather than publish it unconfirmed — a delayed accurate story beats a fast wrong one that misinforms and damages credibility."]}],
 ["Closing", "Why journalism?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I believe in journalism's role in a free society — informing the public, providing context, and holding power accountable — and I find that mission genuinely motivating. I love the mix of investigation, writing, and meeting people, the challenge of getting a complex story right under deadline, and the satisfaction of reporting that matters and informs. It's demanding and the industry is challenging, but doing honest, rigorous work that the public relies on to understand the world is deeply worthwhile to me. The combination of truth-seeking, craft, and public purpose is what draws me to the work.\"\n\nTip: The public-service mission, investigation + writing, getting important stories right.", "B", "E", null, {"f":["Where do you want to grow?","Toward a beat you're passionate about, investigative or long-form work, or an editor role — tailor to your stage and interests."]}]
 ]);
+
+// md-journalist — deepen
+QB["md-journalist"] = (QB["md-journalist"] || []).concat([
+[
+"Sourcing",
+"How do you verify information before publishing?",
+"**Why they ask:** ethics.\n\n**Answer:**\n\"Confirm with multiple independent sources, check documents, verify identities and give subjects a chance to respond.\"\n\nTip: Multiple sources.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you verify social media content?",
+"Check the original source, metadata and reverse image search."
+]
+}
+],
+[
+"Interviews",
+"How do you prepare for an interview?",
+"**Why they ask:** reporting.\n\n**Answer:**\n\"Research the subject, prepare key questions, listen and follow up, and record accurately.\"\n\nTip: Listen and follow up.",
+"B",
+"E",
+null,
+{
+"f": [
+"On the record versus background?",
+"On the record can be quoted by name; background can be used without naming the source."
+]
+}
+],
+[
+"Deadlines",
+"How do you balance speed and accuracy?",
+"**Why they ask:** judgment.\n\n**Answer:**\n\"Accuracy first; publish what's confirmed and update as more is verified.\"\n\nTip: Accuracy first.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you handle corrections?",
+"Correct promptly and transparently."
+]
+}
+]
+]);

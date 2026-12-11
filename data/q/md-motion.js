@@ -15,3 +15,50 @@ QB["md-motion"] = (QB["md-motion"] || []).concat([
 ["Scenario", "You're asked to produce a complex 60-second animated explainer in a tight timeline. How do you approach it?", "**Why they ask:** tests planning and realistic scoping.\n\n**Answer:**\n\"I'd scope it honestly and protect the critical path. I lock the script and storyboard fast because that's where changes are cheap, define a style that's achievable in the time rather than over-ambitious, and reuse components and templates where I can. I'd flag if the timeline forces trade-offs and agree on priorities with the client up front. If needed I'd simplify the animation approach — clean, well-timed motion beats an over-complex style left half-finished. Clear scoping and early sign-off are what make a tight deadline survivable.\"\n\nTip: Lock script and board early, choose an achievable style, reuse assets, and agree trade-offs up front.", "D", "S", null, {"t":1,"f":["What do you cut first under time pressure?","Over-elaborate flourishes — keep clean timing and clear communication; polish that doesn't aid the message goes first."]}],
 ["Closing", "Why motion design, and what makes someone good at it?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I love that motion design sits between design, animation and storytelling — making static ideas move and communicate with rhythm and emotion. A strong motion designer has solid design fundamentals, a feel for timing and the animation principles, technical command of the tools, and the discipline to plan and take feedback. It's equal parts artist and craftsperson, and I enjoy both the creative problem-solving and the polish that makes a piece feel alive.\"\n\nTip: Blend design fundamentals, timing instinct, tool command and storytelling.", "B", "E", null, {"f":["What's an area you're actively improving?","Give a real one — e.g., strengthening 3D skills or tightening your sound design collaboration."]}]
 ]);
+
+// md-motion — deepen
+QB["md-motion"] = (QB["md-motion"] || []).concat([
+[
+"Process",
+"Walk me through creating a motion piece.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Understand the brief, write or receive the script, create style frames and storyboards, animate, add sound, review and deliver.\"\n\nTip: Style frames.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are style frames?",
+"Key still images showing the look before animation."
+]
+}
+],
+[
+"Principles",
+"Which animation principles matter most?",
+"**Why they ask:** craft.\n\n**Answer:**\n\"Timing, easing, anticipation, follow-through and squash and stretch make motion feel natural.\"\n\nTip: Easing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is easing?",
+"Gradual acceleration and deceleration of motion."
+]
+}
+],
+[
+"Tools",
+"Which tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"After Effects, Cinema 4D, Blender and sometimes Lottie for web and app animations.\"\n\nTip: Lottie.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is Lottie?",
+"A format for lightweight animations in apps and web."
+]
+}
+]
+]);

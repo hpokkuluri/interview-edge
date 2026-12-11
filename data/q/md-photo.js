@@ -14,3 +14,50 @@ QB["md-photo"] = (QB["md-photo"] || []).concat([
 ["Workflow", "How do you handle file management, backups, and deliverables?", "**Why they ask:** losing a client's images is catastrophic.\n\n**Answer:**\n\"I treat image management seriously — organized, backed-up storage with redundancy (multiple copies, ideally off-site or cloud), because losing a client's photos, especially from a one-time event, is a disaster you can't undo. I cull and catalog so I can find images, keep RAW originals and edited versions, and deliver in the formats and resolutions the client needs (web vs print) through a professional delivery method. I keep files for a reasonable retention period in case clients come back. Reliable file management and backup is unglamorous but essential professionalism — a brilliant shoot means nothing if the files are lost, so I never cut corners on redundancy and organization.\"\n\nTip: Redundant backups (multiple/off-site), organized cataloging, deliver proper formats — never risk losing client images.", "D", "M", null, {"t":1,"f":["Why is redundant backup non-negotiable?","Images from a one-time event or paid shoot can't be recreated; a single drive failure without backup loses them permanently — redundancy (multiple, off-site copies) is essential insurance against disaster."]}],
 ["Closing", "Why photography?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love the blend of art and technical craft and the way a photograph can capture a moment, tell a story, or make something look compelling — there's deep satisfaction in creating a great image. I enjoy the variety of subjects and challenges, working with people and light, and the continuous growth of the craft. For client work, I find reward in achieving what the client needs and seeing my images used and appreciated. Combining creative vision with technical skill to make images that resonate, and the constant challenge of getting it right, is what makes photography genuinely fulfilling for me.\"\n\nTip: Art + technical craft, capturing moments, variety, creating images that resonate.", "B", "E", null, {"f":["Where do you want to grow?","Toward a defined specialty, a stronger client base or studio, or higher-end/editorial work — tailor to your stage and interests."]}]
 ]);
+
+// md-photo — deepen
+QB["md-photo"] = (QB["md-photo"] || []).concat([
+[
+"Lighting",
+"How do you approach lighting a portrait?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Choose a key light direction and quality, add fill or reflectors to control shadows, use a rim light for separation, and adjust for mood.\"\n\nTip: Key, fill, rim.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is Rembrandt lighting?",
+"Lighting creating a small triangle of light on the shadow-side cheek."
+]
+}
+],
+[
+"Workflow",
+"What is your editing workflow?",
+"**Why they ask:** post-production.\n\n**Answer:**\n\"Import and back up, cull, apply consistent edits in Lightroom, retouch selected images in Photoshop, and deliver in required formats.\"\n\nTip: Back up first.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you back up files?",
+"At least two copies, one offsite or cloud."
+]
+}
+],
+[
+"Clients",
+"How do you manage client expectations?",
+"**Why they ask:** business.\n\n**Answer:**\n\"Clear contracts with deliverables, usage rights and timelines, a shot list and regular communication.\"\n\nTip: Usage rights.",
+"B",
+"E",
+null,
+{
+"f": [
+"What are usage rights?",
+"Terms defining how the client can use the images."
+]
+}
+]
+]);

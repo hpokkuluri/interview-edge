@@ -14,3 +14,50 @@ QB["md-podcast"] = (QB["md-podcast"] || []).concat([
 ["Growth", "How do you handle sponsorship, monetization, or working with brands?", "**Why they ask:** many podcasts monetize.\n\n**Answer:**\n\"I'd pursue monetization that fits the show and audience — sponsorships, ads, memberships, or premium content — in a way that doesn't undermine listener trust, since audiences tolerate ads but resent feeling sold out. I favor relevant sponsors and authentic, well-integrated reads (host-read ads that fit the show perform better and feel less jarring), am transparent, and protect the content's integrity. I'd also build other revenue like memberships for a loyal audience. Monetization has to balance revenue with the listener relationship that makes the show valuable in the first place — so I keep it relevant, authentic, and not so intrusive that it drives listeners away, because the audience is the real asset.\"\n\nTip: Monetize in ways that fit the audience and keep trust — relevant sponsors, authentic integrated reads, transparency.", "D", "M", null, {"f":["Why do host-read, well-integrated ads work better?","They fit the show's voice and feel less like an intrusion, so listeners tolerate and even trust them more than jarring generic ads — preserving the listener relationship while monetizing."]}],
 ["Closing", "Why audio / podcast production?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love the intimacy and craft of audio storytelling — the mix of content, conversation, and the technical and creative work of shaping sound into something people connect with. I enjoy drawing out great conversations, the satisfaction of a tightly edited episode that flows, and building a show and an audience over time. Audio is a powerful, personal medium, and producing something listeners genuinely look forward to and connect with is deeply rewarding. The blend of storytelling, people, and audio craft, and the direct connection with an audience, are what draw me to the work.\"\n\nTip: Audio storytelling craft, great conversations, the intimate connection with listeners.", "B", "E", null, {"f":["Where do you want to grow?","Toward producing bigger or more shows, narrative/documentary audio, or audio leadership roles — tailor to your stage and interests."]}]
 ]);
+
+// md-podcast — deepen
+QB["md-podcast"] = (QB["md-podcast"] || []).concat([
+[
+"Production",
+"Walk me through producing a podcast episode.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Plan topic and guests, research and outline, record with good audio, edit for pacing, add music and mix, then publish with show notes and promotion.\"\n\nTip: Good audio.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What makes audio sound professional?",
+"Good microphones, quiet rooms and proper levels."
+]
+}
+],
+[
+"Growth",
+"How do you grow a podcast audience?",
+"**Why they ask:** marketing.\n\n**Answer:**\n\"Consistent schedule, strong titles, guest cross-promotion, clips on social and listener engagement.\"\n\nTip: Consistency.",
+"B",
+"E",
+null,
+{
+"f": [
+"Which metrics matter?",
+"Downloads per episode, completion rates and subscriber growth."
+]
+}
+],
+[
+"Tools",
+"Which tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Audition, Pro Tools or Descript for editing, hosting platforms and remote recording tools.\"\n\nTip: Name tools.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is loudness normalization?",
+"Matching overall loudness to platform standards."
+]
+}
+]
+]);

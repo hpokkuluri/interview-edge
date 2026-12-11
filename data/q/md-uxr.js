@@ -15,3 +15,50 @@ QB["md-uxr"] = (QB["md-uxr"] || []).concat([
 ["Behavioral", "Tell me about a research project that changed a product decision.", "**Why they ask:** they want concrete evidence of impact, not just process knowledge.\n\n**Answer (example):**\n\"Structure a real example: the decision at stake, what you did, what you found, and crucially what changed because of it. The strongest version shows the arc from a question to an action — for instance, research that revealed users misunderstood a core flow, which led the team to redesign it rather than ship the planned version, and ideally some outcome afterward. Emphasize how you got the finding adopted, not just that you found it. If a project's findings were ignored, you can even tell that story honestly and what you learned about driving impact. What interviewers want to see is that you connect research to real outcomes and that you understand your value is measured by decisions influenced, not studies completed.\"\n\nTip: Tell a real story with the arc from question to finding to decision changed, emphasizing how you drove adoption.", "B", "M", null, {"f":["What if my research got ignored — can I use that?","Yes, honestly — describing why it was ignored and what you'd do differently to drive impact shows maturity and self-awareness, which interviewers often value more than a tidy success story."]}],
 ["Closing", "Why do you want to be a UX researcher?", "**Why they ask:** motivation and fit for a role that blends curiosity, rigor, and influence.\n\n**Answer:**\n\"I'm genuinely curious about why people do what they do, and I like the discipline of answering that with evidence instead of opinion. UX research sits right at the intersection of that curiosity and real impact — I get to understand people deeply and then use what I learn to make products actually work better for them. I enjoy the craft of it: picking the right method, running a clean study, and the synthesis puzzle of turning messy observations into a clear, true insight. And I like that it's fundamentally in service of users — being their advocate in rooms where decisions get made. The combination of human curiosity, methodological rigor, and tangible influence on what gets built is exactly the kind of work I want to do.\"\n\nTip: Tie genuine curiosity about people to methodological rigor and real influence on what gets built.", "B", "E", null, {"f":["What kind of research do you most enjoy?","Answer honestly — generative discovery, evaluative usability, or mixed-methods — and give a real reason, like enjoying the open-ended detective work of discovery or the concrete problem-finding of usability testing."]}]
 ]);
+
+// md-uxr — deepen
+QB["md-uxr"] = (QB["md-uxr"] || []).concat([
+[
+"Methods",
+"How do you choose research methods?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Based on the question: interviews and observation to explore why, usability tests to evaluate designs, surveys and analytics to measure how many.\"\n\nTip: Match method to question.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the difference between qualitative and quantitative research?",
+"Qualitative explores why; quantitative measures how many or how much."
+]
+}
+],
+[
+"Recruiting",
+"How do you recruit participants?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Define criteria, use panels, customer lists or recruiters, screen carefully and offer fair incentives.\"\n\nTip: Screeners.",
+"B",
+"E",
+null,
+{
+"f": [
+"How many users for a usability test?",
+"Often five per segment to find most major issues."
+]
+}
+],
+[
+"Impact",
+"How do you make research influence decisions?",
+"**Why they ask:** impact.\n\n**Answer:**\n\"Involve stakeholders early, share findings quickly with clear recommendations and track what changed.\"\n\nTip: Involve early.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a research repository?",
+"A shared library of research findings."
+]
+}
+]
+]);

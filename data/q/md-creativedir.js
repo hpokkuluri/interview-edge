@@ -14,3 +14,50 @@ QB["md-creativedir"] = (QB["md-creativedir"] || []).concat([
 ["Growth", "How do you stay creatively sharp and keep the team's work fresh?", "**Why they ask:** creative leaders can calcify into their own past successes.\n\n**Answer:**\n\"I guard against repeating my own hits, which is the real danger once you've had success — you keep solving the last problem. I deliberately take in work outside my lane, bring in diverse voices who'll challenge me, and pay attention to how audiences and culture are actually shifting rather than assuming what worked three years ago still lands. On the team, I rotate people onto unfamiliar problems and invite junior folks to challenge the direction, because they often see what I've gone blind to. Staying fresh is a discipline, not a talent you keep automatically.\"\n\nTip: Fight your own greatest-hits reflex, seek outside and junior input, and track real cultural shifts.", "B", "M", null, {"f":["Why is past success a risk for a creative director?","It tempts you to reapply a formula that worked before, even as audiences and context change, so yesterday's bold idea becomes today's safe cliché."]}],
 ["Closing", "Why do you want to be a creative director?", "**Why they ask:** motivation and whether you want leadership or just a bigger title.\n\n**Answer:**\n\"I love the craft, but what pulls me to directing is multiplying it — turning a vision into work a whole team is proud of, and seeing people grow into creatives better than I am at their specialty. I'm energized by the mix of strategic problem-solving, taste, and leadership the role demands, and by the responsibility of protecting quality when there's pressure to cut corners. I want the seat where I can make the creative genuinely good and genuinely useful to the business at the same time. That intersection is where I do my best work.\"\n\nTip: Show you want to lead and multiply, not just hold a senior title, and name the strategy-plus-craft draw.", "B", "M", null, {"f":["What kind of creative culture do you want to build?","Answer honestly — e.g., high standards with psychological safety, where people take real risks because the bar is clear and failure in service of ambition is respected."]}]
 ]);
+
+// md-creativedir — deepen
+QB["md-creativedir"] = (QB["md-creativedir"] || []).concat([
+[
+"Vision",
+"How do you set a creative vision for a brand?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Understand the business strategy and audience, define the brand's creative voice, and guide teams with clear principles and examples.\"\n\nTip: Principles and examples.",
+"B",
+"X",
+null,
+{
+"t": 1,
+"f": [
+"How do you keep teams aligned?",
+"Regular reviews and shared reference work."
+]
+}
+],
+[
+"Pitching",
+"How do you win a pitch?",
+"**Why they ask:** new business.\n\n**Answer:**\n\"Understand the client's problem deeply, bring a sharp insight and idea, show how it works across channels and present with confidence.\"\n\nTip: Sharp insight.",
+"B",
+"X",
+null,
+{
+"f": [
+"What loses pitches?",
+"Generic work that ignores the client's real problem."
+]
+}
+],
+[
+"Team",
+"How do you build a strong creative team?",
+"**Why they ask:** team building.\n\n**Answer:**\n\"Hire diverse talent, give ownership, protect time for ideas, and give honest, kind feedback.\"\n\nTip: Ownership.",
+"B",
+"X",
+null,
+{
+"f": [
+"How do you handle burnout?",
+"Manage workloads and push back on unrealistic timelines."
+]
+}
+]
+]);
