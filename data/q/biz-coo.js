@@ -14,3 +14,78 @@ QB["biz-coo"] = (QB["biz-coo"] || []).concat([
 ["Behavioral", "Tell me about a time you turned around an underperforming operation or team.", "**Why they ask:** they want concrete evidence of operational turnaround ability, not theory.\n\n**Answer:**\n\"I'd walk through a real situation using a clear arc: the state I inherited and how I measured the problem, the root-cause diagnosis, the actions, and the results in numbers. The themes I'd highlight are the ones that actually drive turnarounds: getting honest about the real problem instead of the comfortable story, setting a few clear priorities and metrics, fixing accountability and often some talent or structure, and installing an operating rhythm that surfaced issues weekly so we could correct fast. I'd be candid about what was hard — tough people decisions, resistance — and how I handled them. And I'd credit the team, because a COO turns things around through people, not personally. The point I want to land is that I diagnose rigorously, act decisively on root causes, and hold the course until the metrics actually move, not just until things feel better.\"\n\nTip: Use a concrete arc — baseline, diagnosis, actions, measured results — and credit the team; show rigor and decisiveness.", "D", "S", null, {"t":0,"f":["What's the most common reason operational turnarounds fail?","Treating symptoms instead of root causes, or losing nerve before the changes take hold — declaring victory early or reverting under pressure means the old patterns reassert themselves."]}],
 ["Why", "Why do you want to be COO, and why this company specifically?", "**Why they ask:** they want authentic motivation and evidence you've thought about fit and the CEO partnership.\n\n**Answer:**\n\"I'm energized by being the person accountable for making an organization actually deliver — translating a vision into a running, scaling, well-executing business, and building the teams and systems that get it there. That's the work I'm best at and enjoy most: the operating craft, the cross-functional problem-solving, and developing leaders. For this company specifically, I'd point to what's genuinely compelling about its stage and mission and where I think the operational challenge is — scaling, integrating, or sharpening execution — and how my experience maps to it. I'd also want to understand the mandate and the partnership with the CEO, because I've seen that clarity is what makes this role succeed. I'm not looking for a title; I want a mandate where I can make a real, measurable difference in how the business performs and grows.\"\n\nTip: Connect the execution/scaling craft to your strengths, cite specific fit with their stage and challenge, and reference the CEO mandate.", "B", "S", null, {"t":0,"f":["What would you want to understand before accepting a COO role?","The exact mandate and decision rights, the real state of the business and its problems, the dynamic with the CEO and board, and what success looks like in the first year — so I'm set up to deliver, not guessing at the job."]}]
 ]);
+
+// biz-coo — deepen
+QB["biz-coo"] = (QB["biz-coo"] || []).concat([
+[
+"Role",
+"What does a COO do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Runs day-to-day operations, translates strategy into execution, improves processes and performance, and often leads functions like operations, supply chain or customer service.\"\n\nTip: Execution.",
+"B",
+"X",
+null,
+{
+"t": 1,
+"f": [
+"How does the COO work with the CEO?",
+"As a partner who drives execution while the CEO focuses on vision and external roles."
+]
+}
+],
+[
+"Operating Rhythm",
+"How do you set an operating rhythm?",
+"**Why they ask:** management.\n\n**Answer:**\n\"Weekly team reviews, monthly business reviews with KPIs, quarterly planning and annual strategy, with clear owners.\"\n\nTip: Cadence.",
+"B",
+"X",
+null,
+{
+"f": [
+"What are OKRs?",
+"Objectives and key results for aligning goals."
+]
+}
+],
+[
+"Scaling",
+"How do you scale operations?",
+"**Why they ask:** growth.\n\n**Answer:**\n\"Standardize processes, invest in systems and automation, build strong managers, and measure capacity and quality.\"\n\nTip: Standardize first.",
+"D",
+"X",
+null,
+{
+"f": [
+"What breaks first when scaling?",
+"Processes and communication."
+]
+}
+],
+[
+"Cost",
+"How do you reduce costs without hurting growth?",
+"**Why they ask:** efficiency.\n\n**Answer:**\n\"Analyze spend, cut low-value activities, renegotiate vendors, automate, and protect investments in growth and customers.\"\n\nTip: Protect growth.",
+"D",
+"X",
+null,
+{
+"f": [
+"What is zero-based budgeting?",
+"Justifying every expense from zero each period."
+]
+}
+],
+[
+"Culture",
+"How do you build an accountable culture?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Clear goals and ownership, transparent metrics, regular reviews, recognition and addressing underperformance fairly.\"\n\nTip: Transparent metrics.",
+"B",
+"X",
+null,
+{
+"f": [
+"How do you handle a missed target?",
+"Understand causes, agree actions and follow up."
+]
+}
+]
+]);

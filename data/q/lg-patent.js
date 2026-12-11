@@ -14,3 +14,78 @@ QB["lg-patent"] = (QB["lg-patent"] || []).concat([
 ["Behavioral", "Tell me about a time you had to explain complex technology or law to a non-expert.", "**Why they ask:** translating between inventors, examiners, clients, and courts is a constant demand.\n\n**Answer:**\n\"I'd describe working with an inventor or client who was deep in their technology but not in patent law, or a business stakeholder who needed to decide on filing without understanding the legal nuance. My approach is to translate in both directions. With a technical inventor, I pull out the legally significant details — what's actually new and why — by asking targeted questions, because they often don't know which features matter for claims. With a business client, I strip the jargon and frame it as risk and value: here's what this protects, here's what it doesn't, here's the cost and the odds. I use analogies — claims as the fence line of a property is one I lean on. The skill is meeting each audience where they are without losing accuracy, since a decision made on a misunderstanding helps no one.\"\n\nTip: Translate both ways — extract legally significant detail from inventors, frame risk/value for business; use analogies without losing accuracy.", "D", "M", null, {"t":0,"f":["How do you get the right technical detail out of a reluctant or busy inventor?","Targeted questions about what's different from existing solutions and why it works, walking through the invention step by step, and showing them how the detail affects the strength of their protection."]}],
 ["Why", "Why patent law, and why this role?", "**Why they ask:** they want authentic motivation for a career blending deep technical and legal work.\n\n**Answer:**\n\"Patent law is where I get to use my technical background and my legal training together — I'd miss either one alone. I like that the work is intellectually demanding in two directions at once: I have to genuinely understand cutting-edge technology and then do precise, consequential legal drafting and reasoning around it. It's also tangible — I'm helping real inventors and companies protect what they built, which matters to their business. For this role specifically, I'm drawn to [the technology area / the mix of prosecution and litigation / the client base], because that's exactly where my technical expertise fits and where I can build depth. I know the work rewards precision and patience, and that a single word in a claim can decide a case — that level of consequence is part of what makes it worth doing well.\"\n\nTip: Tie the technical-plus-legal appeal and the consequence of precision to the specific technology area or practice mix of the role.", "B", "E", null, {"t":0,"f":["What technology area do you most want to work in and why?","I'd point to the field matching my degree and interests — say [software/biotech/electronics] — because I can understand those inventions deeply, which directly makes me better at claiming and defending them."]}]
 ]);
+
+// lg-patent — deepen
+QB["lg-patent"] = (QB["lg-patent"] || []).concat([
+[
+"Patentability",
+"What are the requirements for a patent?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Patentable subject matter, novelty, non-obviousness, utility, and adequate written description and enablement.\"\n\nTip: Novelty and non-obviousness.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is prior art?",
+"Earlier public information that can defeat novelty or show obviousness."
+]
+}
+],
+[
+"Claims",
+"How do you draft strong claims?",
+"**Why they ask:** drafting.\n\n**Answer:**\n\"Start broad with independent claims covering the core invention, add dependent claims for fallback positions, use clear terms supported by the specification.\"\n\nTip: Fallback positions.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why include dependent claims?",
+"They may survive if broad claims are invalidated."
+]
+}
+],
+[
+"Prosecution",
+"How do you respond to an office action?",
+"**Why they ask:** prosecution.\n\n**Answer:**\n\"Analyze rejections, review cited art, decide to amend claims or argue, possibly interview the examiner, and respond by the deadline.\"\n\nTip: Examiner interviews.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a final rejection?",
+"A rejection limiting further amendments, often leading to RCE or appeal."
+]
+}
+],
+[
+"Software",
+"Can software be patented in the US?",
+"**Why they ask:** subject matter.\n\n**Answer:**\n\"Yes if claims aren't directed to an abstract idea or add significantly more, under the Alice test.\"\n\nTip: Alice test.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is the Alice test?",
+"A two-step test for patent eligibility of abstract ideas."
+]
+}
+],
+[
+"International",
+"How do you file internationally?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Use the PCT to file one international application and delay national phase entry up to 30 months, then file in chosen countries.\"\n\nTip: PCT.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the Paris Convention priority period?",
+"12 months to file abroad claiming the first filing date."
+]
+}
+]
+]);

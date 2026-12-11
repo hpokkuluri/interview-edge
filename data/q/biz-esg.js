@@ -16,3 +16,78 @@ QB["biz-esg"] = (QB["biz-esg"] || []).concat([
 ["Scenario", "A customer's RFP requires a detailed ESG questionnaire and you have gaps. What do you do?", "**Why they ask:** tests honesty and practical handling of real commercial pressure.\n\n**Answer:**\n\"I answer truthfully — fabricating data to win a deal is a serious risk. For areas where we have programs, I provide evidence; where we have gaps, I describe our roadmap and timeline honestly. I loop in sales so expectations are managed, and I use the RFP as leverage internally to prioritize closing the most commonly requested gaps. Many customers accept a credible improvement plan over inflated claims, and honesty protects us from later audit or reputational problems.\"\n\nTip: Never fabricate; show evidence where you have it and a credible roadmap where you don't.", "D", "M", null, {"f":["Why not just give optimistic answers to win the deal?","False ESG claims can trigger contract, audit and reputational consequences, and customers increasingly verify responses."]}],
 ["Closing", "Why do you want to work in sustainability, and how do you measure success?", "**Why they ask:** motivation and whether you define success rigorously.\n\n**Answer:**\n\"I'm drawn to work that sits at the intersection of business value and real-world impact. I measure success by outcomes, not activity: actual emissions reduced against the baseline, risks mitigated, targets met on schedule, improved data quality and assurance readiness, and credible disclosure that withstands scrutiny. A good year is one where we moved real metrics and strengthened the program's rigor — not just published a glossier report.\"\n\nTip: Define success by measured outcomes and rigor, not reports produced.", "B", "M", null, {"f":["What's one metric you'd watch closely?","Absolute Scope 1 and 2 emissions against the baseline, plus progress on the biggest Scope 3 categories."]}]
 ]);
+
+// biz-esg — deepen
+QB["biz-esg"] = (QB["biz-esg"] || []).concat([
+[
+"Frameworks",
+"Which ESG reporting frameworks do you know?",
+"**Why they ask:** reporting.\n\n**Answer:**\n\"GRI, SASB (now part of ISSB standards), TCFD climate recommendations, ISSB IFRS S1 and S2, and the EU CSRD.\"\n\nTip: ISSB and CSRD.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is double materiality?",
+"Considering both impacts on the company and the company's impacts on society and environment."
+]
+}
+],
+[
+"Emissions",
+"Explain Scope 1, 2 and 3 emissions.",
+"**Why they ask:** climate basics.\n\n**Answer:**\n\"Scope 1 are direct emissions from owned sources, Scope 2 from purchased energy, and Scope 3 are all other value chain emissions, often the largest.\"\n\nTip: Scope 3 is largest.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you estimate Scope 3?",
+"Spend-based or activity-based methods with supplier data."
+]
+}
+],
+[
+"Data",
+"How do you manage ESG data quality?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Define metrics, owners and sources, use systems instead of spreadsheets, add controls and prepare for assurance.\"\n\nTip: Assurance-ready.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is limited assurance?",
+"A lower level of independent review than reasonable assurance."
+]
+}
+],
+[
+"Strategy",
+"How do you make ESG part of business strategy?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Link material topics to business risks and opportunities, set targets, assign owners and tie progress to incentives.\"\n\nTip: Link to incentives.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is a science-based target?",
+"An emissions reduction target aligned with climate science."
+]
+}
+],
+[
+"Stakeholders",
+"How do you handle stakeholder concerns?",
+"**Why they ask:** engagement.\n\n**Answer:**\n\"Listen to investors, customers, employees and communities, prioritize material issues, and report progress transparently.\"\n\nTip: Materiality.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a materiality assessment?",
+"A process to identify the most important ESG issues."
+]
+}
+]
+]);

@@ -14,3 +14,78 @@ QB["lg-immig"] = (QB["lg-immig"] || []).concat([
 ["Judgment", "How do you stay current given how fast immigration law and policy change?", "**Why they ask:** competence in this field depends on tracking frequent legal and policy shifts.\n\n**Answer:**\n\"I treat staying current as a non-negotiable part of competence, because this area moves constantly — new regulations, policy memos, fee and form changes, court decisions, and executive actions can shift overnight. I follow authoritative sources: the agency's own updates, practitioner organizations like AILA, and the actual regulations and case law rather than secondhand summaries. Before I rely on a rule, especially on something like a fee, a form edition, or processing eligibility, I verify it's still current, because using a superseded requirement can get a case rejected. I also talk through novel issues with colleagues, since the field rewards shared knowledge. The honest answer is that any immigration lawyer who stops actively updating quickly becomes dangerous to clients, so I build that checking into my workflow rather than trusting memory.\"\n\nTip: Track regulations, agency updates, case law, and AILA; verify currency before relying on any rule, form, or fee.", "B", "M", null, {"t":0,"f":["What's a practical example of relying on outdated information causing harm?","Filing on a superseded form edition or with a wrong fee can get a case outright rejected, and a rejection can cause a status gap or missed window — real harm from a knowable, avoidable error."]}],
 ["Why", "Why immigration law, and what makes someone effective in this practice?", "**Why they ask:** they want genuine motivation and the attributes the work demands.\n\n**Answer:**\n\"I'm drawn to immigration because the work is directly, concretely human — it's about people's ability to build a life, work, stay with family, or reach safety — and the legal craft is genuinely challenging, blending detailed rules with real counseling. What makes someone effective is a rare mix: meticulous attention to fact and deadline, deep and constantly updated knowledge, the judgment to spot the issue a client didn't flag, and the integrity to be honest even when the news is hard or the client wants a shortcut. You also need empathy, because clients are often frightened. I want to do this work rigorously and ethically, keep building my substantive expertise across case types, and be the kind of advocate clients can trust with something this important.\"\n\nTip: Connect the human stakes and legal craft to your strengths: precision, current knowledge, judgment, integrity, and empathy.", "B", "E", null, {"t":0,"f":["What do you think is the hardest part of this work?","Carrying the weight of high-stakes outcomes you don't fully control — doing everything right and still facing uncertainty — while staying honest with clients and not burning out on cases that matter deeply."]}]
 ]);
+
+// lg-immig — deepen
+QB["lg-immig"] = (QB["lg-immig"] || []).concat([
+[
+"Visas",
+"Explain the H-1B process.",
+"**Why they ask:** core knowledge.\n\n**Answer:**\n\"Employer registers in the lottery, files a petition after selection with an LCA certifying wages, USCIS adjudicates, and the worker starts by October 1 or later.\"\n\nTip: LCA.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an LCA?",
+"Labor Condition Application certifying wage and working conditions."
+]
+}
+],
+[
+"Green Cards",
+"Walk me through employment-based green cards.",
+"**Why they ask:** process.\n\n**Answer:**\n\"PERM labor certification, I-140 petition, then I-485 adjustment or consular processing when the priority date is current.\"\n\nTip: Priority dates.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the visa bulletin?",
+"A monthly chart showing which priority dates can proceed."
+]
+}
+],
+[
+"Compliance",
+"What are I-9 obligations?",
+"**Why they ask:** employer compliance.\n\n**Answer:**\n\"Verify identity and work authorization within three business days of hire, keep forms, reverify when needed, and avoid discrimination.\"\n\nTip: Three business days.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is E-Verify?",
+"An online system checking employment eligibility."
+]
+}
+],
+[
+"Client Care",
+"How do you manage anxious clients waiting on cases?",
+"**Why they ask:** client service.\n\n**Answer:**\n\"Set realistic timelines, give updates, explain each step and respond promptly.\"\n\nTip: Realistic timelines.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you handle delays?",
+"Check status, consider inquiries or expedite requests when justified."
+]
+}
+],
+[
+"Ethics",
+"What ethical issues come up in immigration practice?",
+"**Why they ask:** ethics.\n\n**Answer:**\n\"Representing employer and employee jointly, confidentiality, avoiding fraud and ensuring accurate filings.\"\n\nTip: Dual representation.",
+"D",
+"M",
+null,
+{
+"f": [
+"Who is the client in employer-sponsored cases?",
+"Often both, with clear disclosure of joint representation."
+]
+}
+]
+]);
