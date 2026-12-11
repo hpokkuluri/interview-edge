@@ -15,3 +15,50 @@ QB["sm-abm"] = (QB["sm-abm"] || []).concat([
 ["Pitfalls", "What are the most common reasons ABM programs fail?", "**Why they ask:** knowing the failure modes shows real experience, not textbook theory.\n\n**Answer:**\n\"The biggest is weak sales alignment — marketing runs plays sales ignores, so nothing converts. Second is a bad account list: targeting accounts that don't fit or are too many to serve properly. Third is treating ABM as just account-targeted ads rather than true orchestration across channels and teams. Fourth is impatience — ABM compounds over quarters, and judging it on short-term lead volume kills it before it works. And finally, under-personalization at scale so the 'tailored' outreach feels generic. I'd mitigate all of these with tight alignment, a disciplined focused list, realistic timelines and genuine relevance.\"\n\nTip: Watch for weak sales alignment, a sloppy list, ads-only execution, impatience, and generic personalization.", "D", "S", null, {"f":["Why does judging ABM on short-term lead volume backfire?","Because ABM compounds over long B2B cycles — measuring it like demand gen makes it look like a failure before the deals mature."]}],
 ["Closing", "Why ABM, and what makes someone good at it?", "**Why they ask:** motivation and fit for a role blending strategy, relationships and analytics.\n\n**Answer:**\n\"I like that ABM is accountable and strategic — you commit to winning specific valuable accounts and orchestrate a real plan to do it, working hand in glove with sales rather than throwing leads over the wall. A good ABM manager is strategic about account selection, genuinely collaborative with sales, creative in personalization, and analytical enough to read account-level signals and prove impact. You need patience for long cycles and the discipline to focus. It's where marketing gets closest to revenue, and I enjoy owning that outcome end to end.\"\n\nTip: Strategic account selection, deep sales collaboration, creative personalization and analytical rigor — with patience.", "B", "M", null, {"f":["What's the skill that separates great ABM managers?","The ability to truly partner with sales — ABM is a team sport, and alignment is what turns the strategy into revenue."]}]
 ]);
+
+// sm-abm — deepen
+QB["sm-abm"] = (QB["sm-abm"] || []).concat([
+[
+"Account Selection",
+"How do you choose target accounts for ABM?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Use an ideal customer profile with firmographics, intent data and fit, agree the list with sales, and tier accounts by value.\"\n\nTip: Agree with sales.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are ABM tiers?",
+"One-to-one, one-to-few and one-to-many programs."
+]
+}
+],
+[
+"Personalization",
+"How do you personalize ABM campaigns?",
+"**Why they ask:** execution.\n\n**Answer:**\n\"Research account priorities, tailor messages and content by role, use personalized ads, events and direct mail, coordinated with sales outreach.\"\n\nTip: Coordinate with sales.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is intent data?",
+"Signals showing which companies are researching topics."
+]
+}
+],
+[
+"Measurement",
+"How do you measure ABM success?",
+"**Why they ask:** metrics.\n\n**Answer:**\n\"Account engagement, pipeline created and influenced in target accounts, win rate and deal size, not just leads.\"\n\nTip: Pipeline, not leads.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why not count leads?",
+"ABM targets accounts and buying groups, not individual leads."
+]
+}
+]
+]);

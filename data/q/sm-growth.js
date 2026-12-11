@@ -16,3 +16,64 @@ QB["sm-growth"] = (QB["sm-growth"] || []).concat([
 ["Ethics", "Where's the line between persuasive growth tactics and dark patterns?", "**Why they ask:** growth tactics can cross into manipulation and backfire.\n\n**Answer:**\n\"I'll optimize onboarding, nudges and clear value propositions, but I won't use dark patterns — hidden cancellation, forced continuity, misleading urgency, or tricking people into purchases. Besides the ethics, they damage trust and retention, draw regulatory attention, and inflate metrics that later collapse. Sustainable growth comes from genuine value and a good experience. If a tactic only works because it deceives the user, it's not a win I want.\"\n\nTip: Persuade with real value and clarity; avoid dark patterns that erode trust and invite regulation.", "D", "M", null, {"f":["Give an example of a dark pattern to avoid.","Making subscription cancellation deliberately hard, or pre-checking add-ons the user didn't ask for."]}],
 ["Closing", "Why growth marketing, and what makes someone good at it?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I like that growth is measurable and intellectually honest — you form a hypothesis, test it, and the data tells you if you're right. A good growth marketer is curious and analytical, comfortable with experimentation and statistics, creative about where to find leverage, and disciplined about unit economics and real value over vanity metrics. It's a blend of marketing instinct, data rigor and product sense, and I enjoy operating across all three.\"\n\nTip: Curiosity, analytical rigor, experimentation and a focus on real value over vanity metrics.", "B", "M", null, {"f":["What's a vanity metric you'd push a team to stop celebrating?","Raw pageviews or signups with no connection to activation, retention or revenue."]}]
 ]);
+
+// sm-growth — deepen
+QB["sm-growth"] = (QB["sm-growth"] || []).concat([
+[
+"Experiments",
+"How do you run growth experiments?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Form a hypothesis tied to a metric, prioritize with a framework like ICE, design an A/B test with enough sample size, run it, analyze and roll out winners.\"\n\nTip: ICE scoring.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is ICE?",
+"Impact, confidence and ease — a prioritization score."
+]
+}
+],
+[
+"Funnel",
+"How do you find the biggest growth opportunity?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Map the funnel from acquisition to retention, find the biggest drop-offs and opportunities by segment, and focus there first.\"\n\nTip: Biggest drop-off.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the AARRR framework?",
+"Acquisition, activation, retention, referral and revenue."
+]
+}
+],
+[
+"Retention",
+"Why is retention key to growth?",
+"**Why they ask:** economics.\n\n**Answer:**\n\"Retained users compound growth and lower acquisition cost per active user. Cohort analysis shows if retention improves.\"\n\nTip: Cohorts.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a cohort analysis?",
+"Tracking groups of users who started at the same time."
+]
+}
+],
+[
+"Channels",
+"How do you choose acquisition channels?",
+"**Why they ask:** channel strategy.\n\n**Answer:**\n\"Test channels with small budgets, measure CAC and payback by channel, scale what works and keep testing new ones.\"\n\nTip: Payback period.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is CAC payback?",
+"Months to recover acquisition cost from gross margin."
+]
+}
+]
+]);

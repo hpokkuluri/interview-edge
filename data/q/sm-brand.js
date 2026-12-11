@@ -14,3 +14,64 @@ QB["sm-brand"] = (QB["sm-brand"] || []).concat([
 ["Long-short", "How do you balance long-term brand building against short-term sales pressure?", "**Why they ask:** this tension is central and tests strategic maturity.\n\n**Answer:**\n\"This is one of the defining tensions of the job, and I try to hold both rather than collapse into either. Short-term activation — promotions, performance marketing, sales drivers — delivers measurable near-term results and is easy to justify, which is exactly why there's constant pressure to over-rotate to it. But there's strong evidence that brand building drives the majority of long-term growth by building the memory structures and preference that make all that activation more effective and sustain demand over time. Starve brand building to hit quarterly numbers and you borrow from the future — sales look fine for a while, then the brand weakens and growth stalls. So I protect a meaningful share of investment for brand building even under pressure, and I argue for it with evidence and brand-health trends, not just faith. At the same time I don't ignore the short term — the business has real targets — so I aim for the balance, often described as roughly favoring brand building over activation for sustained growth, adjusted to the brand's situation. And I push to measure brand's longer-term contribution, through tracking and mix modeling, so it isn't dismissed just because it's harder to attribute than a click. The maturity is resisting the easy short-term default while still delivering results.\"\n\nTip: Hold both — protect brand-building investment that drives long-term growth even under short-term pressure, back it with evidence and brand-health data, and still deliver near-term results.", "D", "S", null, {"t":0,"f":["Why is it tempting to over-invest in short-term activation?","Because its results are immediate and easy to measure and justify, while brand building pays off slowly and is hard to attribute — so under quarterly pressure the measurable short-term lever always feels safer, which is exactly the trap that quietly erodes long-term brand strength and growth."]}],
 ["Why", "Why brand management, and what makes someone good at it?", "**Why they ask:** they want authentic motivation and a realistic view of the discipline.\n\n**Answer:**\n\"I'm drawn to brand management because it's a rare blend of strategy, creativity, and business ownership — I get to think deeply about customers and positioning, help shape work that moves people, and be accountable for real business results, all at once. I like that a brand is a living thing you build over years, and that the role sits at the center connecting strategy, creative, product, and the P&L. What makes someone good at it is that same breadth: strategic and analytical ability to read markets and data and make sound decisions, plus genuine customer empathy and creative judgment to recognize and champion great work, plus business and financial acumen to own results. You need to be a strong communicator and influencer, because you orchestrate across many functions and agencies without controlling them all, and you need the discipline to stay focused and consistent and to protect the long-term brand against short-term pressure. And you need to balance passion for the brand with objectivity about what's actually working. I enjoy being the person responsible for both what a brand stands for and how it performs — that combination of meaning and accountability is why the role appeals to me.\"\n\nTip: Blend of strategy, creativity, and P&L ownership; good brand managers pair analytical and business acumen with customer empathy, creative judgment, cross-functional influence, and long-term discipline.", "B", "E", null, {"t":0,"f":["What's the hardest part of the role?","Balancing the competing demands — long-term brand equity against short-term sales, creative boldness against business rigor — while driving all of it through functions and agencies you influence rather than control; the orchestration and the long-short tension are what make it demanding as well as rewarding."]}]
 ]);
+
+// sm-brand — deepen
+QB["sm-brand"] = (QB["sm-brand"] || []).concat([
+[
+"Positioning",
+"How do you define a brand's positioning?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Identify the target audience, their needs, the competitive frame, and the brand's unique benefit and reasons to believe, captured in a positioning statement that guides all marketing.\"\n\nTip: Reasons to believe.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a positioning statement?",
+"For [target], [brand] is the [category] that [benefit] because [reason to believe]."
+]
+}
+],
+[
+"Brand Health",
+"How do you measure brand health?",
+"**Why they ask:** metrics.\n\n**Answer:**\n\"Awareness, consideration, preference, net promoter score, share of voice and brand equity studies over time.\"\n\nTip: Track over time.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is share of voice?",
+"A brand's share of advertising or conversation in its category."
+]
+}
+],
+[
+"Campaigns",
+"How do you plan an integrated campaign?",
+"**Why they ask:** execution.\n\n**Answer:**\n\"Set objectives and audience, develop a core idea, plan channels and timing, set budgets and KPIs, launch, measure and optimize.\"\n\nTip: One core idea.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you measure a brand campaign?",
+"Lift in awareness and consideration plus engagement and sales indicators."
+]
+}
+],
+[
+"Consistency",
+"How do you keep a brand consistent across teams?",
+"**Why they ask:** governance.\n\n**Answer:**\n\"Brand guidelines, templates, training, approval for key materials and a central asset library.\"\n\nTip: Templates.",
+"B",
+"E",
+null,
+{
+"f": [
+"What's in brand guidelines?",
+"Logo use, colors, typography, voice and examples."
+]
+}
+]
+]);
