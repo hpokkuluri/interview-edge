@@ -15,3 +15,78 @@ QB["hw-rf"] = (QB["hw-rf"] || []).concat([
 ["Troubleshooting", "A wireless product has good range on some units but poor range on others from the same production run. How do you investigate?", "**Why they ask:** unit-to-unit RF variation is a real, costly production problem.\n\n**Answer (example):**\n\"Range variation across supposedly identical units points at something varying in manufacturing or the physical build rather than the design concept. I'd first quantify it — measure transmit power and receiver sensitivity, and the antenna match with a VNA, on good and bad units so I'm working from data, not anecdote. A common culprit is antenna detuning from assembly variation: a slightly different gasket, shield can, battery position, or a hand-soldered matching component value, which shifts the resonance and tanks the match. I'd also check for inconsistent grounding or shield contact, solder issues on the RF section, and component tolerance on the matching network. Then I'd confirm the fix addresses the root cause and tighten whatever manufacturing variable drove it — a controlled matching-component value, a fixtured assembly step, or an added tuning/screening step on the line. The theme is that RF is sensitive to physical variation the digital world ignores.\"\n\nTip: Measure Tx power, sensitivity and antenna match on good vs. bad units; suspect assembly-driven antenna detuning, grounding and tolerances; then control the offending manufacturing variable.", "D", "S", null, {"t":1,"f":["Why does assembly variation hit RF harder than digital circuits?","RF performance depends on precise impedances and the physical environment, so small mechanical and component variations detune matching and antennas — variations a robust digital signal would simply ignore."]}],
 ["Behavioral", "Tell me about a difficult RF problem you solved and how you approached it.", "**Why they ask:** RF debugging demands disciplined, physics-based reasoning, and they want evidence of it.\n\n**Answer (example):**\n\"A product was failing a spurious-emission limit at a specific harmonic late in the program, which threatened the ship date. Rather than guess, I used a spectrum analyzer and near-field probes to localize it, and traced it to a switching-converter harmonic coupling into the antenna through an inadequately filtered and poorly grounded section. I confirmed the mechanism by seeing the spur move when I changed the converter, then fixed it with added filtering, a layout change to break the coupling path, and better grounding, and verified in pre-compliance before the formal retest. The lesson that stuck is that RF problems reward patient, instrument-driven root-causing over trial-and-error — every spur has a physical source and a coupling path, and if you find both you fix it cleanly instead of randomly adding components and hoping.\"\n\nTip: Show you localized the emission with instruments, proved the mechanism, fixed the source and the coupling path, and verified — physics-based root-causing over trial and error.", "B", "M", null, {"f":["Why prefer instrument-driven root-causing over just trying fixes?","Because every RF problem has a specific source and coupling path; finding them gives a clean, verifiable fix, whereas randomly adding components can mask a symptom while leaving the real cause to resurface later."]}]
 ]);
+
+// hw-rf — deepen
+QB["hw-rf"] = (QB["hw-rf"] || []).concat([
+[
+"Link Budget",
+"How do you calculate a link budget?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Transmit power plus antenna gains minus path loss and other losses gives received power, compared against receiver sensitivity to find margin.\"\n\nTip: Margin.",
+"D",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is free-space path loss?",
+"Signal loss over distance in free space, increasing with frequency and distance."
+]
+}
+],
+[
+"Impedance",
+"Why is impedance matching important?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"It maximizes power transfer and reduces reflections, measured with return loss or VSWR, using matching networks.\"\n\nTip: VSWR.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a Smith chart?",
+"A tool to design and visualize impedance matching."
+]
+}
+],
+[
+"Testing",
+"Which RF test equipment do you use?",
+"**Why they ask:** lab skills.\n\n**Answer:**\n\"Spectrum analyzers, vector network analyzers, signal generators and power meters.\"\n\nTip: VNA.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does a VNA measure?",
+"S-parameters like reflection and transmission."
+]
+}
+],
+[
+"Noise",
+"What is noise figure?",
+"**Why they ask:** receiver design.\n\n**Answer:**\n\"How much a component degrades signal-to-noise ratio. The first stages dominate total noise figure, so a low-noise amplifier goes first.\"\n\nTip: LNA first.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the Friis formula?",
+"A formula for total noise figure of cascaded stages."
+]
+}
+],
+[
+"Compliance",
+"How do you handle EMC and regulatory testing?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Design with good grounding and shielding, pre-scan in the lab, and test for FCC or CE requirements.\"\n\nTip: Pre-scan.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is FCC Part 15?",
+"US rules for unintentional and intentional radio emissions."
+]
+}
+]
+]);

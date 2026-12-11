@@ -14,3 +14,78 @@ QB["hw-mech"] = (QB["hw-mech"] || []).concat([
 ["Troubleshooting", "An automated mechanism intermittently misses its target position. How do you diagnose it?", "**Why they ask:** cross-domain debugging is the signature skill of the role.\n\n**Answer (example):**\n\"Intermittent means I have to think across all the domains, because the cause could be in any of them. I'd log the commanded versus actual position and the error over time to characterize when and how it fails — is it under high load, after it's warmed up, at high speed, random? Mechanically I'd check for backlash, a slipping coupling, or binding. Electrically I'd look for a noisy or dropping encoder signal, often an EMI or grounding issue, or missed steps if it's a stepper under load. In control, I'd check whether it's a tuning or windup issue, or the sample timing. In software, a race condition or a buffer issue in the motion queue. The method is to divide and conquer with data — isolate which domain the symptom lives in rather than guessing, because in mechatronics the instinct to blame 'the software' or 'the motor' is often wrong.\"\n\nTip: Log command vs. actual to characterize the failure, then divide-and-conquer across mechanical, electrical, control and software with data — don't guess the domain.", "D", "S", null, {"t":1,"f":["Why is 'it must be the software' often the wrong first instinct?","Because intermittent position errors frequently come from physical causes — backlash, a slipping coupling, EMI on the encoder, missed steps — that only look like a logic bug; the data tells you which domain it's really in."]}],
 ["Behavioral", "Tell me about a time a design failed at the integration stage and how you handled it.", "**Why they ask:** mechatronics projects live or die at integration, and they want evidence you navigate it well.\n\n**Answer (example):**\n\"On a motorized device, every subsystem passed on its own, but integrated it vibrated and overshot. The root cause was an interaction nobody owned: the mechanism had more compliance than assumed, which created a resonance the control bandwidth was exciting, and the encoder cable was picking up motor EMI. I didn't want a blame spiral between the mechanical and electrical folks, so I reframed it as a shared system problem, got everyone looking at the same logged data, and we fixed it on three fronts — stiffened a coupling, re-routed and shielded the encoder cable and fixed the grounding, and added a notch filter and retuned. The lesson I carry is that in mechatronics the hardest bugs live in the interactions, so I now define and test the interfaces between domains deliberately instead of assuming each verified subsystem will just compose.\"\n\nTip: Show you treated integration failure as a shared system problem, used data over blame, and now test cross-domain interfaces deliberately.", "B", "M", null, {"f":["How do you prevent these integration surprises on the next project?","Define the inter-domain interfaces and assumptions explicitly up front, prototype the risky interactions early, and test integration incrementally rather than big-bang at the end."]}]
 ]);
+
+// hw-mech — deepen
+QB["hw-mech"] = (QB["hw-mech"] || []).concat([
+[
+"Design",
+"Walk me through a mechanical design process.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Requirements, concepts, analysis and calculations, CAD models, design reviews, prototypes, testing and release with drawings and tolerances.\"\n\nTip: Requirements first.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What do design reviews check?",
+"Requirements, manufacturability, cost, risks and test plans."
+]
+}
+],
+[
+"Tolerances",
+"How do you perform a tolerance stack-up?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Identify the dimension chain, add worst-case or statistical tolerances, and check fit and function at the limits.\"\n\nTip: Worst-case versus RSS.",
+"D",
+"M",
+null,
+{
+"f": [
+"When use statistical stack-up?",
+"For high-volume parts where worst case is too conservative."
+]
+}
+],
+[
+"Materials",
+"How do you choose materials?",
+"**Why they ask:** selection.\n\n**Answer:**\n\"Consider strength, stiffness, weight, thermal properties, corrosion, cost and manufacturability.\"\n\nTip: Trade-offs.",
+"B",
+"M",
+null,
+{
+"f": [
+"When choose aluminum over steel?",
+"When weight matters more than strength per size and cost."
+]
+}
+],
+[
+"Thermal",
+"How do you handle thermal design for electronics enclosures?",
+"**Why they ask:** thermal.\n\n**Answer:**\n\"Estimate heat loads, use conduction, convection and heat sinks or fans, simulate with CFD and test temperatures.\"\n\nTip: Simulate and test.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is thermal resistance?",
+"How much temperature rises per watt through a path."
+]
+}
+],
+[
+"DFM",
+"What is design for manufacturing?",
+"**Why they ask:** manufacturability.\n\n**Answer:**\n\"Designing parts to be easy and cheap to make: simple geometry, standard features, reasonable tolerances and fewer parts.\"\n\nTip: Fewer parts.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who do you involve for DFM?",
+"Manufacturing engineers and suppliers early."
+]
+}
+]
+]);

@@ -15,3 +15,78 @@ QB["hw-controls"] = (QB["hw-controls"] || []).concat([
 ["Troubleshooting", "A control loop that worked in simulation is oscillating on the real hardware. How do you debug it?", "**Why they ask:** the sim-to-reality gap is the everyday reality of the job.\n\n**Answer (example):**\n\"Oscillation that appears only on hardware usually means something real that the model missed. I'd systematically check the usual suspects: unmodeled delay — including computational and communication latency — eating phase margin; sensor noise being amplified by the derivative term; actuator nonlinearity, backlash or saturation; a sample rate that's too slow; or simply a plant whose real dynamics differ from the model, like more compliance or friction than assumed. I'd look at logged signals to see the oscillation frequency, which often points at the cause, and check whether reducing gains stabilizes it, confirming a margin issue. Then I'd update the model with what I learned so it reflects reality, and retune. The discipline is to reason from the physics and the data rather than randomly twiddling gains until it stops.\"\n\nTip: Suspect unmodeled delay, noise, actuator nonlinearity or too-slow sampling; use logged data and the oscillation frequency, then update the model and retune.", "D", "S", null, {"t":1,"f":["What does the oscillation frequency tell you?","It often fingers the cause — a frequency near a known delay or resonance points at that mechanism, and comparing it to your crossover frequency tells you whether it's a stability-margin problem."]}],
 ["Behavioral", "Tell me about a controls project where the real system behaved differently than your model.", "**Why they ask:** humility about model limits and the ability to close the sim-to-reality gap are what make a mature controls engineer.\n\n**Answer (example):**\n\"On a motion-control project my loop was crisp in simulation but overshot and buzzed on the rig. Digging in, the real mechanism had meaningful friction and a bit of backlash I'd idealized away, plus more computational delay than I'd budgeted. Rather than just detune blindly, I measured the actual plant response, added the friction and delay to my model so it finally matched the hardware behavior, and redesigned with proper margin and a small amount of filtering on the derivative term. The relevant lesson was that a model is a tool, not the truth — I now build in margin for the things models routinely miss, like friction, delay and noise, and I plan hardware time to close that gap rather than assuming simulation success means I'm done.\"\n\nTip: Show you measured reality, reconciled the model to it, and now design with margin for what models miss.", "B", "M", null, {"f":["How do you budget for the sim-to-reality gap on a new project?","I plan explicit hardware bring-up and tuning time, design with conservative margins, and treat the first model as a hypothesis to be corrected with measured data, not a finished answer."]}]
 ]);
+
+// hw-controls — deepen
+QB["hw-controls"] = (QB["hw-controls"] || []).concat([
+[
+"PID",
+"Explain PID control and how you tune it.",
+"**Why they ask:** core concept.\n\n**Answer:**\n\"Proportional responds to current error, integral removes steady-state error, derivative dampens changes. I tune by starting with P, adding I to remove offset, then D if overshoot is a problem, using methods like Ziegler-Nichols or model-based tuning, then testing on the real system.\"\n\nTip: P, then I, then D.",
+"D",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What causes integral windup?",
+"The integral term growing when the actuator is saturated; anti-windup limits it."
+]
+}
+],
+[
+"Stability",
+"How do you check a control system is stable?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Using Bode plots for gain and phase margins, root locus, or step response tests, with enough margin for model uncertainty.\"\n\nTip: Gain and phase margin.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is a good phase margin?",
+"Often 45 to 60 degrees."
+]
+}
+],
+[
+"PLC",
+"What PLC experience do you have?",
+"**Why they ask:** industrial controls.\n\n**Answer:**\n\"Ladder logic and structured text on platforms like Allen-Bradley and Siemens, I/O configuration, HMI integration and safety interlocks.\"\n\nTip: Name platforms.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a safety PLC?",
+"A PLC designed for safety functions with redundancy and certification."
+]
+}
+],
+[
+"Modeling",
+"How do you model a system for control design?",
+"**Why they ask:** modeling.\n\n**Answer:**\n\"Derive physics-based equations or identify models from test data, validate with measurements, and simulate in tools like MATLAB/Simulink.\"\n\nTip: Validate the model.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is system identification?",
+"Building models from measured input-output data."
+]
+}
+],
+[
+"Testing",
+"How do you test controls safely?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Simulation and hardware-in-the-loop first, then staged testing on hardware with limits and emergency stops.\"\n\nTip: HIL.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is HIL testing?",
+"Testing real controllers against simulated plants."
+]
+}
+]
+]);

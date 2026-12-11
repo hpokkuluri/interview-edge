@@ -15,3 +15,78 @@ QB["eng-svp"] = (QB["eng-svp"] || []).concat([
 ["Strategy", "How do you set and communicate an engineering strategy across many teams?", "**Why they ask:** alignment at scale is impossible without a clear, repeatable strategy narrative.\n\n**Answer:**\n\"A strategy at this level has to be simple enough that thousands of people can make aligned decisions without me in the room. So I boil it to a few clear priorities and the reasoning behind them, tie them explicitly to the company's business strategy, and then repeat them relentlessly — far past the point where I'm bored of saying it, because that's usually when the org is just starting to hear it. I make the trade-offs explicit: what we're deliberately not doing matters as much as what we are. I translate it into each org's context with my VPs so it's concrete, not abstract, and I close the loop by showing progress. Strategy that lives in a deck changes nothing; strategy people can repeat back and act on is the whole point.\"\n\nTip: A few clear, business-linked priorities with explicit trade-offs, repeated relentlessly and made concrete per org.", "D", "X", null, {"t":1,"f":["How do you know your strategy has actually landed?","When teams make decisions aligned with it without asking me, and people down the org can explain the 'why' in their own words — that's real alignment, not a memo."]}],
 ["Behavioral", "Tell me about the hardest leadership decision you've made at scale.", "**Why they ask:** senior roles demand hard, high-stakes judgment, and they want evidence of it.\n\n**Answer (example):**\n\"The hardest decisions I've faced involve people — restructuring an organization, or moving on a senior leader who was well-liked but no longer right for where we were going. In one case I had to replace a long-tenured leader whose team's results and talent retention had quietly eroded. It was hard because he was a good person and it affected real people, but holding on to him was unfair to the strong people leaving under him. I made the change respectfully and directly, supported his transition, and was honest with the org about the 'why' within the bounds of discretion. What I've learned is that delaying a hard people decision almost never makes it easier — it just spreads the cost to more people.\"\n\nTip: Show you make hard people decisions with directness and humanity, and that you've learned delay just spreads the cost.", "B", "X", null, {"f":["How do you balance candor with compassion in a hard people decision?","Be direct and honest about the decision and the why, but handle the person's dignity and transition with real care — candor and kindness aren't opposites, and duck either one and you fail people."]}]
 ]);
+
+// eng-svp — deepen
+QB["eng-svp"] = (QB["eng-svp"] || []).concat([
+[
+"Org Scale",
+"How do you scale an engineering organization from 100 to 500 people?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Clear org structure around products, strong directors and managers, consistent hiring and performance processes, platform teams to reduce duplication, and communication cadence.\"\n\nTip: Strong managers.",
+"D",
+"X",
+null,
+{
+"t": 1,
+"f": [
+"What breaks first at scale?",
+"Communication and decision-making speed."
+]
+}
+],
+[
+"Strategy",
+"How do you align engineering with business strategy?",
+"**Why they ask:** alignment.\n\n**Answer:**\n\"Translate company goals into technology investments, balance features, platform and reliability work, and report outcomes to executives.\"\n\nTip: Balance investment.",
+"D",
+"X",
+null,
+{
+"f": [
+"How do you split capacity?",
+"For example 60% features, 20% platform, 20% reliability, adjusted to needs."
+]
+}
+],
+[
+"Metrics",
+"Which engineering metrics do you report to the board?",
+"**Why they ask:** measurement.\n\n**Answer:**\n\"Delivery against roadmap, reliability and incidents, DORA metrics, engineering cost and headcount efficiency, and talent health.\"\n\nTip: Outcomes, not lines of code.",
+"D",
+"X",
+null,
+{
+"f": [
+"What is a bad engineering metric?",
+"Lines of code or story points alone."
+]
+}
+],
+[
+"Culture",
+"How do you build engineering culture?",
+"**Why they ask:** culture.\n\n**Answer:**\n\"Clear values, ownership, blameless learning, recognition and leaders who model behaviors.\"\n\nTip: Blameless learning.",
+"B",
+"X",
+null,
+{
+"f": [
+"How do you handle a toxic high performer?",
+"Address behavior directly; culture matters more than individual output."
+]
+}
+],
+[
+"Budget",
+"How do you manage engineering budgets?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Plan headcount and cloud costs, track spend against value, and make trade-offs openly with finance.\"\n\nTip: Cloud cost.",
+"B",
+"X",
+null,
+{
+"f": [
+"How do you control cloud spend?",
+"Ownership by teams, tagging, budgets and optimization reviews."
+]
+}
+]
+]);

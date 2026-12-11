@@ -16,3 +16,78 @@ QB["tc-devrel"] = (QB["tc-devrel"] || []).concat([
 ["Growth", "A new SDK launched but adoption is flat. How do you diagnose and fix it?", "**Why they ask:** a realistic adoption problem tests end-to-end DevRel thinking.\n\n**Answer:**\n\"I'd map the adoption funnel: are developers discovering it, starting it, and succeeding? I'd instrument or review where they drop — if lots start the quickstart but few finish, the onboarding is broken, so I fix the docs and sample. If few even start, it's an awareness or positioning problem, so I invest in content and getting it in front of the right audience. I'd talk to a handful of developers who tried and bailed, because five honest conversations often reveal the blocker faster than dashboards. Then I attack the biggest leak first and measure whether the fix moves activation.\"\n\nTip: Map the funnel, find whether it's awareness or activation that's broken, and fix the biggest leak first.", "D", "S", null, {"t":1,"f":["Quickstart completion is low — first move?","Do the quickstart yourself as a newcomer and fix the specific friction points before spending on more awareness."]}],
 ["Closing", "Why DevRel, and what makes someone great at it?", "**Why they ask:** motivation and self-awareness for a role that blends many skills.\n\n**Answer:**\n\"I like being at the intersection of building, teaching and community — helping a developer go from stuck to shipping is genuinely satisfying, and carrying their voice back to make the product better feels like real leverage. Great advocates are technically credible, genuinely empathetic to developer pain, strong communicators across writing, speaking and code, and honest to a fault because the audience rewards authenticity and punishes hype. It's part engineer, part teacher, part community builder, and I enjoy operating across all three.\"\n\nTip: Technical credibility, empathy, strong communication, and relentless authenticity.", "B", "M", null, {"f":["What's a red flag in a developer advocate?","Overclaiming or treating DevRel as pure marketing — developers detect it fast and trust evaporates."]}]
 ]);
+
+// tc-devrel — deepen
+QB["tc-devrel"] = (QB["tc-devrel"] || []).concat([
+[
+"Role",
+"What does a developer advocate do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Helps developers succeed with the product through content, samples, talks and community, and brings developer feedback to product teams.\"\n\nTip: Two-way bridge.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How is success measured?",
+"Developer adoption, activation, community engagement and feedback impact."
+]
+}
+],
+[
+"Content",
+"What makes great developer content?",
+"**Why they ask:** content.\n\n**Answer:**\n\"Accurate, practical examples, working code, clear steps, and solving real problems developers have.\"\n\nTip: Working code.",
+"B",
+"M",
+null,
+{
+"f": [
+"Which content formats work best?",
+"Tutorials, sample apps, videos and docs."
+]
+}
+],
+[
+"Community",
+"How do you build a developer community?",
+"**Why they ask:** community.\n\n**Answer:**\n\"Provide forums and events, recognize contributors, respond quickly and create opportunities for developers to share.\"\n\nTip: Recognize contributors.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a champions program?",
+"A program rewarding active community members."
+]
+}
+],
+[
+"Feedback",
+"How do you turn developer feedback into product changes?",
+"**Why they ask:** influence.\n\n**Answer:**\n\"Collect and categorize feedback, quantify impact, and present prioritized requests to product teams.\"\n\nTip: Quantify.",
+"B",
+"M",
+null,
+{
+"f": [
+"What feedback matters most?",
+"Friction in onboarding and common errors."
+]
+}
+],
+[
+"Talks",
+"How do you prepare a conference talk?",
+"**Why they ask:** speaking.\n\n**Answer:**\n\"Know the audience, focus on one clear idea, use live demos with backups, and practice.\"\n\nTip: Demo backups.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if a live demo fails?",
+"Switch to a recorded backup and keep going."
+]
+}
+]
+]);
