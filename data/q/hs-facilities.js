@@ -14,3 +14,64 @@ QB["hs-facilities"] = (QB["hs-facilities"] || []).concat([
 ["Operations", "How do you prioritize competing work orders and requests?", "**Why they ask:** facilities is a constant triage of demands.\n\n**Answer:**\n\"I triage by urgency and impact — safety and life-safety issues first, then things that stop people working or threaten the asset (a leak, no power to a department), then comfort and routine requests. I use the CMMS to track and prioritize, set realistic expectations with requestors, and balance the flood of reactive requests against the scheduled preventive work that prevents future problems. I communicate status so people aren't left wondering. Clear, consistent prioritization keeps the important things from being crowded out by the merely loud, and protects time for the proactive work that reduces the request volume over time.\"\n\nTip: Triage by safety and impact, use the CMMS, set expectations, protect preventive work.", "D", "M", null, {"f":["Why protect time for preventive work amid reactive demands?","If reactive requests consume everything, preventive maintenance slips and failures multiply — guarding PM time is what reduces the future flood of emergencies."]}],
 ["Closing", "Why facilities management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like being responsible for the environment people depend on every day and the variety — no two days are the same, spanning technical systems, budgets, vendors, safety, and people. There's satisfaction in a building that just works, in solving the problems that keep operations running, and in the behind-the-scenes impact on everyone's comfort, safety, and productivity. I enjoy the mix of hands-on problem-solving and management, and knowing that when facilities is done well, the whole organization runs better on top of it.\"\n\nTip: Responsibility for the environment people rely on, variety, behind-the-scenes impact.", "B", "E", null, {"f":["Where do you want to grow?","Toward director of facilities, managing a larger portfolio or campus, or a specialization like sustainability or corporate real estate — tailor to your stage."]}]
 ]);
+
+// hs-facilities — deepen
+QB["hs-facilities"] = (QB["hs-facilities"] || []).concat([
+[
+"Maintenance",
+"How do you plan building maintenance?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Preventive maintenance schedules in a CMMS, condition assessments and capital planning for major systems.\"\n\nTip: Capital planning.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is deferred maintenance?",
+"Maintenance postponed, which increases future costs."
+]
+}
+],
+[
+"Vendors",
+"How do you manage service vendors?",
+"**Why they ask:** vendor management.\n\n**Answer:**\n\"Clear scopes, SLAs, performance reviews and competitive bidding.\"\n\nTip: SLAs.",
+"B",
+"M",
+null,
+{
+"f": [
+"Which services are usually outsourced?",
+"Cleaning, security, HVAC service and landscaping."
+]
+}
+],
+[
+"Energy",
+"How do you reduce building energy use?",
+"**Why they ask:** sustainability.\n\n**Answer:**\n\"LED lighting, building automation scheduling, HVAC upgrades and monitoring usage.\"\n\nTip: Building automation.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a BAS?",
+"Building automation system controlling HVAC and lighting."
+]
+}
+],
+[
+"Safety",
+"What safety responsibilities do facilities managers have?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Fire systems, emergency plans, OSHA compliance and accessible, safe spaces.\"\n\nTip: Emergency plans.",
+"B",
+"E",
+null,
+{
+"f": [
+"How often are fire systems inspected?",
+"According to NFPA schedules, often annually."
+]
+}
+]
+]);

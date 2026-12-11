@@ -16,3 +16,64 @@ QB["hs-revmgr"] = (QB["hs-revmgr"] || []).concat([
 ["Collaboration", "How do you work with sales and the GM?", "**Why they ask:** revenue management fails if it operates in a silo.\n\n**Answer:**\n\"Revenue management and sales can clash — sales wants to book group business and hit volume goals, I want to protect high-rate transient dates — so alignment is key. I bring data to the group evaluation process: displacement analysis, forecasts, and which dates we should discount for versus hold firm. With the GM, I translate the numbers into strategy and trade-offs, and I own the revenue forecast the whole leadership team plans against. I lead or contribute to regular revenue strategy meetings where we agree on pricing, mix, and targets together. My influence is through credible data and clear recommendations, not just saying no.\"\n\nTip: Align with sales via displacement data, own the forecast for the GM, and lead revenue strategy meetings — influence with data, not vetoes.", "D", "M", null, {"f":["How do you handle sales wanting to accept a low-rate group on peak dates?","Show the displacement analysis: if forecasted higher-rate transient demand would fill those nights, the group costs more than it brings. If the dates are soft, the certain group revenue may be the right call. Let the data decide."]}],
 ["Closing", "Why revenue management, and what makes someone good at it?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the mix of analysis and real-time decision-making — it's like a strategy game where the data updates every day and good calls show up directly in RevPAR and profit. A strong revenue manager is analytical and detail-oriented but also commercially minded and persuasive, because the best pricing strategy fails if you can't align sales, operations, and the GM behind it. You need discipline to not chase occupancy for its own sake, curiosity about why the market is moving, and the judgment to know when to override the system. It's a role where being right is measurable, which I like.\"\n\nTip: Analysis + real-time decisions + persuasion; disciplined about profit over occupancy, with measurable results.", "B", "M", null, {"f":["What's a common mistake in revenue management?","Chasing occupancy or ADR in isolation instead of total profit, and setting rates reactively or too slowly. Also blindly following the system or dropping rate in a panic — both leave money on the table."]}]
 ]);
+
+// hs-revmgr — deepen
+QB["hs-revmgr"] = (QB["hs-revmgr"] || []).concat([
+[
+"Pricing",
+"How do you set hotel room rates?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Use demand forecasts, competitor rates, events and booking pace, adjusting daily through the revenue system.\"\n\nTip: Booking pace.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is ADR?",
+"Average daily rate."
+]
+}
+],
+[
+"Channels",
+"How do you manage distribution channels?",
+"**Why they ask:** distribution.\n\n**Answer:**\n\"Balance OTAs, brand website and groups to maximize net revenue after commissions.\"\n\nTip: Net revenue.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why push direct bookings?",
+"Lower commissions and better guest data."
+]
+}
+],
+[
+"Overbooking",
+"When do you overbook?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Based on no-show and cancellation history, with careful limits and plans to relocate guests if needed.\"\n\nTip: History-based.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is walking a guest?",
+"Relocating a guest to another hotel when overbooked."
+]
+}
+],
+[
+"Metrics",
+"Which revenue metrics do you track?",
+"**Why they ask:** metrics.\n\n**Answer:**\n\"RevPAR, ADR, occupancy, GOPPAR and market share indexes.\"\n\nTip: Market share.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is RGI?",
+"Revenue generation index comparing RevPAR to competitors."
+]
+}
+]
+]);

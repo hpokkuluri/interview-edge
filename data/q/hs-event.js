@@ -14,3 +14,64 @@ QB["hs-event"] = (QB["hs-event"] || []).concat([
 ["Client", "How do you win business and handle the sales side of events?", "**Why they ask:** events are often a sales-and-service role.\n\n**Answer:**\n\"I build relationships and a reputation for flawless execution, because referrals and repeat clients are the strongest pipeline in this business. On the sales side, I listen to a prospect's vision, propose creative ideas within their budget, present proposals and pricing clearly, and convey confidence that we'll deliver — people book the planner they trust with something important. I follow up diligently and convert inquiries with genuine attentiveness. Then I deliver so well they refer me. Balancing the sales/business-development side with flawless delivery is key: you have to both win the work and execute it so clients come back and send others.\"\n\nTip: Relationships and reputation drive referrals; listen, propose within budget, convey trust, then deliver.", "D", "M", null, {"f":["Why do clients book the planner they trust most?","Events are high-stakes and personal; clients choose confidence and rapport over the lowest bid, because they're trusting someone with a milestone that can't be redone."]}],
 ["Closing", "Why event and catering management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love bringing a vision to life and the thrill of a perfectly executed event — the mix of creativity, logistics, and high-pressure execution suits me. There's huge satisfaction in a happy client and guests enjoying something I orchestrated down to the detail, and I enjoy the fast pace and the problem-solving. Every event is different, which keeps it exciting. Pulling together countless moving parts into one seamless experience, and seeing people's joy at the result, is genuinely rewarding work.\"\n\nTip: Creativity + logistics + execution; the thrill of a seamless event and happy clients.", "B", "E", null, {"f":["Where do you want to grow?","Toward larger or higher-profile events, running an events/catering operation, or a specialty like weddings or corporate — tailor to your stage."]}]
 ]);
+
+// hs-event — deepen
+QB["hs-event"] = (QB["hs-event"] || []).concat([
+[
+"Planning",
+"How do you plan a large event?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Define goals, budget and audience, choose venue and vendors, create timelines, manage logistics and run-of-show, and review after.\"\n\nTip: Run-of-show.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a BEO?",
+"Banquet event order detailing food, setup and timing."
+]
+}
+],
+[
+"Budget",
+"How do you control event budgets?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Itemize costs, get quotes, track spend, include contingency and negotiate packages.\"\n\nTip: Contingency.",
+"B",
+"E",
+null,
+{
+"f": [
+"How much contingency?",
+"Often around 10%."
+]
+}
+],
+[
+"Problems",
+"What do you do when something goes wrong on event day?",
+"**Why they ask:** problem solving.\n\n**Answer:**\n\"Stay calm, use backup plans, communicate with the client and fix it quickly.\"\n\nTip: Backup plans.",
+"B",
+"E",
+null,
+{
+"f": [
+"Give an example.",
+"A vendor no-show handled by calling a backup vendor."
+]
+}
+],
+[
+"Clients",
+"How do you manage client expectations?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Clear contracts, timelines, regular updates and honest advice.\"\n\nTip: Clear contracts.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if the client changes plans late?",
+"Explain costs and options before agreeing."
+]
+}
+]
+]);

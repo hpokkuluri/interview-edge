@@ -14,3 +14,64 @@ QB["hs-chef"] = (QB["hs-chef"] || []).concat([
 ["Creativity", "How do you balance creativity with what sells and what the kitchen can execute?", "**Why they ask:** chefs who only cook for themselves go out of business.\n\n**Answer:**\n\"I love creating, but a menu isn't my art gallery — it has to please guests, make money, and be executable at volume by my team. So I channel creativity within those guardrails: a dish can be inventive and still cost out, hold up during a rush, and appeal beyond a few adventurous diners. I'll test specials to see what resonates before committing to the menu, and I'll let a brilliant idea go if it can't be executed consistently on a busy night. The best chefs make food that's both exciting and commercially smart. Ego-driven menus that ignore the guest and the P&L are how talented chefs fail.\"\n\nTip: Keep creativity inside the guardrails of guest appeal, cost, and consistent execution — test with specials.", "B", "M", null, {"f":["How do you use specials strategically?","To test new dishes with real guests, use up inventory, and keep regulars interested — a low-risk way to trial creativity before menu commitment."]}],
 ["Closing", "Why do you want to lead a kitchen?", "**Why they ask:** motivation and whether you'll endure the demands.\n\n**Answer:**\n\"I love the craft of food, but what pulls me to leading is building something bigger than my own two hands — a team and a kitchen that delivers excellence night after night, and guests who leave happy. There's a real rush to running a tight service under pressure and nailing it, and deep satisfaction in developing cooks into chefs. I also respect the business side; I want to run a kitchen that's both great and sustainable, not one that burns out its people or loses money. The combination of craft, leadership, and hospitality is exactly the work I want to pour myself into.\"\n\nTip: Combine love of the craft with leading a team and running a sustainable, excellent kitchen.", "B", "E", null, {"f":["What kind of kitchen culture do you want to build?","Answer honestly — e.g. disciplined but respectful, high standards without abuse, where cooks grow — and tie it to how you lead."]}]
 ]);
+
+// hs-chef — deepen
+QB["hs-chef"] = (QB["hs-chef"] || []).concat([
+[
+"Menu",
+"How do you design a menu?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Balance concept, guest preferences, seasonality, kitchen capabilities and food cost, then test dishes and price them.\"\n\nTip: Food cost.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is menu engineering?",
+"Analyzing dishes by popularity and profit to adjust the menu."
+]
+}
+],
+[
+"Kitchen",
+"How do you run a kitchen during a busy service?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Strong prep, clear stations, good communication on the line and calm leadership.\"\n\nTip: Prep.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is mise en place?",
+"Having everything prepared and in place before service."
+]
+}
+],
+[
+"Training",
+"How do you train cooks?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Demonstrate, use recipes and plating guides, give feedback and check consistency.\"\n\nTip: Consistency.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you keep quality consistent?",
+"Recipes, tastings and line checks."
+]
+}
+],
+[
+"Safety",
+"How do you handle allergies?",
+"**Why they ask:** guest safety.\n\n**Answer:**\n\"Clear menus, staff training, separate prep and communication from servers to the kitchen.\"\n\nTip: Communication.",
+"B",
+"E",
+null,
+{
+"f": [
+"What are major allergens?",
+"Including milk, eggs, peanuts, tree nuts, fish, shellfish, wheat, soy and sesame."
+]
+}
+]
+]);

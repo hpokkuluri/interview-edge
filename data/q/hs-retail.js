@@ -14,3 +14,64 @@ QB["hs-retail"] = (QB["hs-retail"] || []).concat([
 ["Operations", "How do you ensure a safe store and handle loss prevention ethically?", "**Why they ask:** safety and ethics matter.\n\n**Answer:**\n\"Safety first — clear aisles, proper lifting and ladder use, spill and hazard response, and emergency procedures so staff and customers aren't hurt. For loss prevention, I use deterrence (service, visibility, secure merchandise, controls) and follow policy and the law precisely on any apprehension — never accusing or detaining improperly, which creates legal liability and harms innocent people. I treat suspected theft carefully and by the book, and I watch internal controls too. Protecting people's safety and handling loss prevention lawfully and ethically protects the company from far costlier problems than the theft itself.\"\n\nTip: Store safety, deter loss through service/controls, follow LP policy and law precisely.", "D", "M", null, {"f":["Why follow LP procedures exactly on a suspected shoplifter?","Improper accusation or detention creates serious legal liability and can harm an innocent person — the recovered merchandise is never worth a wrongful-detention lawsuit or injury."]}],
 ["Closing", "Why retail management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like running a real business with clear results, leading a team, and the energy of the sales floor and customer interaction. It blends people leadership, operations, merchandising, and the numbers, and you see the impact of your decisions quickly in the sales and the team. I enjoy developing people, the problem-solving of hitting goals, and creating a store where customers love to shop and staff love to work. The tangible accountability and the mix of people and business are what draw me.\"\n\nTip: Real P&L ownership, team leadership, fast tangible results, floor energy.", "B", "E", null, {"f":["Where do you want to grow?","Toward a larger/flagship store, multi-store district management, or a corporate retail-operations role — tailor to your stage."]}]
 ]);
+
+// hs-retail — deepen
+QB["hs-retail"] = (QB["hs-retail"] || []).concat([
+[
+"Sales",
+"How do you drive store sales?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Know the numbers daily, coach staff on selling and conversion, keep shelves full and attractive, run promotions well and give great service.\"\n\nTip: Conversion rate.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is store conversion rate?",
+"Transactions divided by store visitors."
+]
+}
+],
+[
+"Inventory",
+"How do you manage inventory and shrink?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Accurate receiving, cycle counts, replenishment, loss prevention practices and quick action on discrepancies.\"\n\nTip: Cycle counts.",
+"B",
+"M",
+null,
+{
+"f": [
+"What causes shrink?",
+"Theft, damage, vendor fraud and admin errors."
+]
+}
+],
+[
+"Staffing",
+"How do you schedule staff?",
+"**Why they ask:** labor.\n\n**Answer:**\n\"Schedule to traffic patterns, keep coverage at peaks, control labor percentage and respect availability.\"\n\nTip: Traffic patterns.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a labor budget?",
+"Planned labor hours or cost tied to sales."
+]
+}
+],
+[
+"Team",
+"How do you motivate a retail team?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Clear goals, recognition, coaching, contests and listening to their ideas.\"\n\nTip: Recognition.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you handle a struggling employee?",
+"Coach, set clear expectations and follow up."
+]
+}
+]
+]);

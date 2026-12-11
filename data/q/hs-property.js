@@ -14,3 +14,64 @@ QB["hs-property"] = (QB["hs-property"] || []).concat([
 ["Operations", "How do you use property management software and technology?", "**Why they ask:** modern property management runs on systems.\n\n**Answer:**\n\"I use property management platforms for the core workflows — online rent collection, lease and tenant records, maintenance work-order tracking, accounting and owner reporting, and marketing/application processing. Online payments improve on-time collection and convenience; digital work orders keep maintenance tracked and accountable; and good reporting gives owners transparency. Technology also supports tenant communication portals and screening. Using these systems well makes the operation more efficient, accurate, and professional than paper-and-spreadsheet management, and tenants increasingly expect the convenience. I stay current on the tools because they directly improve collection, maintenance response, and the owner and tenant experience.\"\n\nTip: PM platforms for payments, maintenance, accounting, reporting — efficiency and transparency.", "D", "M", null, {"f":["Why does online rent payment help?","It's convenient for tenants and improves on-time payment and tracking versus checks — reducing late payments, manual handling, and collection friction for everyone."]}],
 ["Closing", "Why property management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like the variety and the mix of business, people, and hands-on problem-solving — no two days are the same, and I'm managing finances, tenants, maintenance, and an owner relationship all at once. There's satisfaction in running a property well: happy tenants, strong occupancy, a protected and profitable asset. I enjoy the responsibility of being trusted with someone's significant investment and the daily problem-solving. It's real, tangible work where good management visibly improves the property and the returns.\"\n\nTip: Variety, business + people + hands-on, trusted with a real asset.", "B", "E", null, {"f":["Where do you want to grow?","Toward managing a larger portfolio, regional/multi-property management, or a specialization like commercial or community management — tailor to your stage."]}]
 ]);
+
+// hs-property — deepen
+QB["hs-property"] = (QB["hs-property"] || []).concat([
+[
+"Leasing",
+"How do you reduce vacancy?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Competitive pricing, strong marketing, quick turnovers, good curb appeal and resident retention.\"\n\nTip: Retention.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a lease renewal strategy?",
+"Reaching out early with fair offers to keep good residents."
+]
+}
+],
+[
+"Maintenance",
+"How do you manage maintenance requests?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"A ticket system, prioritizing emergencies, preventive maintenance and tracking response times.\"\n\nTip: Prioritize emergencies.",
+"B",
+"E",
+null,
+{
+"f": [
+"What counts as an emergency?",
+"Water leaks, no heat in winter, gas or electrical hazards."
+]
+}
+],
+[
+"Fair Housing",
+"How do you comply with fair housing laws?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Treat applicants equally, use consistent criteria, train staff and document decisions.\"\n\nTip: Consistent criteria.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a reasonable accommodation?",
+"A change in rules or policies for a person with a disability."
+]
+}
+],
+[
+"Financials",
+"Which property metrics matter?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Occupancy, rent collections, delinquency, NOI and expense control.\"\n\nTip: NOI.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you reduce delinquency?",
+"Clear policies, reminders and payment plans."
+]
+}
+]
+]);
