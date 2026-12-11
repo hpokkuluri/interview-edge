@@ -15,3 +15,78 @@ QB["hc-sono"] = (QB["hc-sono"] || []).concat([
 ["Role", "Why sonography, and where do you see your skills growing?", "**Why they ask:** they want genuine motivation and a sense you'll keep developing a specialty.\n\n**Answer:**\n\"I'm drawn to sonography because it combines real-time problem-solving, anatomy and physics, and direct patient contact — I'm actively hunting for the answer during the exam, not just running a machine. It's also immediate: I often see the finding that changes someone's care. For growth, I'd want to deepen in a specialty — abdominal, vascular, OB/GYN, echocardiography, or musculoskeletal — and pursue the credential for it, because specialization both improves patient care and reflects the depth the field rewards. Longer term I'm interested in mentoring students and contributing to quality and protocol work. I like that the field keeps evolving with new techniques, so there's always more to learn.\"\n\nTip: name a specialty and the idea of specialty credentialing — it shows direction, not just enthusiasm.", "B", "E", null, {"f":["Which specialties interest you most?","Common paths include abdominal, OB/GYN, vascular, echocardiography (cardiac), breast and musculoskeletal — each has its own focused credential and skill set."]}],
 ["Infection control", "What's your approach to transducer cleaning and infection control?", "**Why they ask:** improper probe reprocessing is a known infection risk, especially for internal exams.\n\n**Answer:**\n\"Reprocessing depends on how the probe is used. For routine surface scanning on intact skin, low-level disinfection and cleaning between patients is standard. For a probe used internally or on broken skin or mucous membranes — like transvaginal or transrectal — high-level disinfection is required, with a cover used during the exam that doesn't replace the disinfection step afterward. I follow the manufacturer's instructions and facility policy for the specific agent and contact time, document reprocessing where required, and I use hand hygiene and PPE. Cutting corners here is how equipment transmits infection, so I treat it as non-negotiable even when I'm busy.\"\n\nTip: knowing that internal probes need high-level disinfection — and that a probe cover doesn't replace it — is the critical safety point.", "B", "M", null, {"f":["Does using a probe cover mean you can skip disinfection?","No — covers can fail or leak, so high-level disinfection is still required after internal exams regardless of whether a cover was used."]}]
 ]);
+
+// hc-sono — deepen
+QB["hc-sono"] = (QB["hc-sono"] || []).concat([
+[
+"Protocols",
+"How do you follow scanning protocols?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Follow department protocols for each exam, capture required images and measurements, and add images when you find abnormalities.\"\n\nTip: Complete protocols.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What if you see something unexpected?",
+"Document it with images and notify the radiologist."
+]
+}
+],
+[
+"Ergonomics",
+"How do you prevent work-related injuries?",
+"**Why they ask:** self-care.\n\n**Answer:**\n\"Adjust the bed and chair, keep arms close, vary positions, take breaks and stretch.\"\n\nTip: Arm position.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why do sonographers get injuries?",
+"Repetitive strain from scanning positions."
+]
+}
+],
+[
+"Patient Care",
+"How do you comfort an anxious patient?",
+"**Why they ask:** patient care.\n\n**Answer:**\n\"Explain the exam, keep them informed, respect privacy and avoid giving results beyond your scope.\"\n\nTip: Don't give diagnoses.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why not tell patients results?",
+"Diagnosis is the radiologist's or physician's role."
+]
+}
+],
+[
+"Image Quality",
+"How do you optimize image quality?",
+"**Why they ask:** technical.\n\n**Answer:**\n\"Adjust depth, gain, focus, frequency and use proper transducer and patient positioning.\"\n\nTip: Knobology.",
+"B",
+"M",
+null,
+{
+"f": [
+"When do you use a lower frequency transducer?",
+"For deeper structures, trading resolution for penetration."
+]
+}
+],
+[
+"Credentials",
+"Which credentials do sonographers hold?",
+"**Why they ask:** credentials.\n\n**Answer:**\n\"ARDMS credentials like RDMS, RDCS or RVT, by specialty.\"\n\nTip: ARDMS.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is RVT?",
+"Registered Vascular Technologist."
+]
+}
+]
+]);

@@ -15,3 +15,78 @@ QB["hc-pa"] = (QB["hc-pa"] || []).concat([
 ["Behavioral", "Tell me about a time you caught or prevented a potential error.", "**Why they ask:** they want concrete evidence of vigilance and good judgment.\n\n**Answer (example):**\n\"Use a real example and structure it. Good ones involve noticing something that didn't fit — a medication dose that seemed off, an allergy that would have been missed, a lab result that didn't match the clinical picture — and the actions you took: pausing, verifying, questioning an order, or speaking up to a colleague or physician. Emphasize that you trusted the instinct that something was wrong and acted on it rather than assuming someone else had it handled, and the outcome of catching it. If you're newer and your example comes from training or a clinical rotation, that's completely fine. The traits to convey are vigilance, willingness to question even when it's awkward, and putting patient safety ahead of not making waves.\"\n\nTip: Use a real STAR example of noticing something that didn't fit and acting on it — vigilance plus the willingness to speak up.", "B", "M", null, {"f":["What if my example is from a rotation rather than practice?","That's fine — training examples are expected for newer PAs; what matters is demonstrating the vigilance and the courage to question an order or raise a concern, regardless of where it happened."]}],
 ["Closing", "Why did you choose to become a physician assistant?", "**Why they ask:** motivation and fit for a demanding, collaborative clinical career.\n\n**Answer:**\n\"I wanted to practice medicine and care for patients directly, and the PA path fit both how I want to work and the kind of life I want. I'm drawn to the collaborative team model — practicing real medicine with the support of physicians and the ability to consult, rather than in isolation — and to the flexibility to work across specialties over a career. I like the mix of science, problem-solving, and genuine human connection; diagnosing and managing care is intellectually demanding, but it's the patient relationships that make it meaningful. I went in clear-eyed about the demands and the responsibility, and I'm committed to it. For me it's the right balance of clinical depth, teamwork, and lifelong learning in a profession that's growing and genuinely needed.\"\n\nTip: Tie the collaborative team model and specialty flexibility to a genuine draw toward patient care and lifelong learning.", "B", "E", null, {"f":["What specialty are you most interested in and why?","Answer honestly — primary care, emergency, surgery, a subspecialty — and give a real reason, while showing openness, since PA flexibility means your interests may evolve with experience."]}]
 ]);
+
+// hc-pa — deepen
+QB["hc-pa"] = (QB["hc-pa"] || []).concat([
+[
+"Role",
+"How do physician assistants work with physicians?",
+"**Why they ask:** role.\n\n**Answer:**\n\"PAs diagnose, treat and prescribe within their scope and state rules, collaborating with physicians and the care team.\"\n\nTip: Collaboration.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"How is a PA different from an NP?",
+"Training models differ: PAs train in a medical model; NPs in a nursing model."
+]
+}
+],
+[
+"Clinical",
+"How do you approach a patient with abdominal pain?",
+"**Why they ask:** clinical reasoning.\n\n**Answer:**\n\"History, location and character of pain, vital signs, exam, red flags like peritonitis, then targeted labs and imaging and a differential diagnosis.\"\n\nTip: Red flags.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are abdominal red flags?",
+"Rigid abdomen, fever with severe pain, GI bleeding or unstable vitals."
+]
+}
+],
+[
+"Documentation",
+"Why is documentation important for PAs?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"It supports continuity of care, billing and legal protection, and shows medical decision making.\"\n\nTip: Medical decision making.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is incident-to billing?",
+"Billing under a physician's number when rules are met."
+]
+}
+],
+[
+"Specialty",
+"How do you adapt to a new specialty?",
+"**Why they ask:** flexibility.\n\n**Answer:**\n\"Study key conditions and guidelines, learn from supervising physicians, and seek feedback early.\"\n\nTip: Seek feedback.",
+"B",
+"E",
+null,
+{
+"f": [
+"Can PAs change specialties?",
+"Yes, PAs can move across specialties more easily than physicians."
+]
+}
+],
+[
+"Patient Communication",
+"How do you deliver bad news?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Use a structured approach like SPIKES: prepare, check understanding, share clearly with empathy, and plan next steps.\"\n\nTip: SPIKES.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does SPIKES stand for?",
+"Setting, Perception, Invitation, Knowledge, Emotions and Strategy."
+]
+}
+]
+]);
