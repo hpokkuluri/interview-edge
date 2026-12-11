@@ -18,4 +18,128 @@ QB["ora-mod-cm"] = (QB["ora-mod-cm"] || []).concat([
 ["Interview", "What metrics show a healthy Cash Management process?", "**Why they ask:** to see if you measure the process, not just run it.\n\n**Answer:**\n\"I track five: auto-reconciliation rate, where above 90% is healthy; the number and age of unreconciled items; how many days after month-end the bank reconciliations are done; the payment rejection rate; and how close the cash forecast was to actual cash. If the auto-match rate drops suddenly, it usually means a bank changed its file format, so that one gets a weekly look.\"\n\nTip: Give a target for at least one metric. Numbers make it believable.", "B", null, null, {"t":1,"f":["Your auto-reconciliation rate is 70%. What do you look at first?","The unmatched lines by type. Usually a few patterns, like fees, truncated references or batch deposits, cause most misses, and a new parse or matching rule fixes them."]}]
 ]);
 
+// Cash Management & Treasury — part 2: deeper setup, reconciliation, controls, integrations, scenarios.
+QB['ora-mod-cm'] = (QB['ora-mod-cm'] || []).concat([
+['Bank Accounts', 'What do you set on a bank account in Fusion, and which settings matter most for Finance?', `**Why they ask:** bank account setup drives payments, receipts and reconciliation.
+
+**Answer:**
+"The legal entity owner, currency, account use (Payables, Receivables, Payroll), GL cash and cash clearing accounts, reconciliation differences account, the rule set for autoreconciliation, statement parse rules, multi-currency allowed, and payment documents for checks. Account use controls which modules can see the account; the cash and clearing accounts drive accounting; and the rule set decides auto-match behavior."
+
+Tip: Mention account use — a common reason an account is missing in AP or AR.`, 'B', 'M', null, {t:1, f:['Why can\'t AP see a new bank account?', 'Usually the account use for Payables isn\'t enabled or the business unit access isn\'t granted.']}],
+['Bank Accounts', 'How do you secure who can see and use bank accounts?', `**Why they ask:** bank data is sensitive.
+
+**Answer:**
+"Bank account security in Fusion controls which users can view or use accounts, by granting access to specific accounts or by business unit. I combine it with segregation of duties: people who maintain bank accounts can't create payments or approve them, and changes to bank details are audited and reviewed."
+
+Tip: Treat bank detail changes as a fraud risk.`, 'D', 'S', null, {f:['What report would you review monthly?', 'An audit report of bank account and supplier bank detail changes.']}],
+['Statements', 'What is the difference between a previous-day and a current-day statement?', `**Why they ask:** shows treasury awareness.
+
+**Answer:**
+"A previous-day statement is the final statement of yesterday's activity, used for reconciliation. A current-day or intraday statement shows today's activity so far, used for cash positioning and liquidity decisions, not reconciliation. Fusion can load both, and keeps intraday data separate from reconciled statements."
+
+Tip: Reconcile previous-day; manage liquidity with current-day.`, 'B', 'M', null, {f:['Which formats carry intraday data?', 'BAI2 intraday files and MT942 messages; previous-day usually comes as BAI2, MT940 or CAMT.053.']}],
+['Statements', 'What are BAI2, MT940 and CAMT.053?', `**Why they ask:** bank format knowledge.
+
+**Answer:**
+"They're bank statement formats. BAI2 is common in the US, with type codes for each transaction. MT940 is the SWIFT statement format used widely outside the US. CAMT.053 is the ISO 20022 XML statement, richer in remittance data and becoming the global standard. Fusion supports all three, and the format affects how much detail parse rules can use."
+
+Tip: Mention ISO 20022 as the direction of travel.`, 'B', 'M', null, {f:['Why does CAMT.053 help reconciliation?', 'It carries richer, structured references and remittance details, which improves auto-matching.']}],
+['Statements', 'How do transaction codes map bank lines in Fusion?', `**Why they ask:** mapping drives matching and external transactions.
+
+**Answer:**
+"Each bank line has a code, like a BAI2 type code. In Fusion you map codes to a transaction type, such as ACH, check, wire, fee or interest, and a direction. Matching rules and transaction creation rules use those types. Unmapped codes cause lines to sit unreconciled, so I review new codes from banks after go-live."
+
+Tip: New bank codes after go-live are a common surprise.`, 'D', 'M', null, {f:['What happens to a line with an unmapped code?', 'It loads but won\'t match rules that filter by transaction type, so it stays for manual reconciliation.']}],
+['Reconciliation', 'Explain one-to-one, one-to-many, many-to-one and many-to-many matching.', `**Why they ask:** match types drive auto-reconciliation design.
+
+**Answer:**
+"One-to-one matches one statement line to one transaction, like a single check. One-to-many matches one bank line to several transactions, like a deposit made of many receipts. Many-to-one matches several lines to one transaction, like a wire split by the bank. Many-to-many matches groups on both sides, used carefully for things like card settlements. I put the most precise rules first in the rule set."
+
+Tip: Order rules from most precise to most flexible.`, 'D', 'S', null, {t:1, f:['Why put precise rules first?', 'So exact matches are made confidently before looser rules could pair the wrong items.']}],
+['Reconciliation', 'How do tolerance rules work, and what risk do they carry?', `**Why they ask:** tolerances can hide errors.
+
+**Answer:**
+"Tolerance rules let a match succeed with small date or amount differences, like a deposit a day late or a bank fee taken from a wire. Amount differences can be written off to a reconciliation differences account. The risk is hiding real errors, so I keep amount tolerances small, review the differences account monthly and exclude high-risk account types."
+
+Tip: Review the reconciliation differences account every close.`, 'D', 'M', null, {f:['What is a typical date tolerance?', 'A few days, depending on bank posting behavior.']}],
+['Reconciliation', 'How do you unreconcile and fix a wrong match?', `**Why they ask:** practical support skill.
+
+**Answer:**
+"In the reconciliation workspace I find the reconciled group and unreconcile it. The statement line and transactions return to unreconciled, and if accounting was created at reconciliation, like cash clearing, it's reversed. Then I match correctly and review why the rule matched wrongly, adjusting the rule if needed."
+
+Tip: Always fix the rule, not just the match.`, 'B', 'M', null, {f:['Can you unreconcile in a closed period?', 'Accounting impacts land in an open period; coordinate with GL if the original period is closed.']}],
+['Accounting', 'When does Cash Management create its own accounting?', `**Why they ask:** tests what CM posts versus AP and AR.
+
+**Answer:**
+"CM accounts external cash transactions like bank fees and interest, bank account transfers, and reconciliation of payments or receipts when cash clearing is used — moving amounts from clearing to cash at reconciliation. Payments and receipts themselves are accounted in Payables and Receivables. Accounting runs through SLA with Cash Management as the subledger."
+
+Tip: Separate what CM posts from what AP and AR post.`, 'D', 'M', null, {t:1, f:['Why use a cash clearing account?', 'So GL cash only reflects what has actually cleared the bank.']}],
+['External Transactions', 'How would you automate bank fees and interest postings?', `**Why they ask:** a common auto-reconciliation win.
+
+**Answer:**
+"Define transaction creation rules that match statement lines by transaction code and description, like 'SERVICE CHARGE', and create external cash transactions with the right account and description. Autoreconciliation then reconciles the line to the new transaction automatically. This removes manual journals for routine fees."
+
+Tip: Give the auto-match rate you achieved.`, 'B', 'M', null, {f:['Where does the external transaction account come from?', 'The transaction creation rule specifies the offset account, often by bank account.']}],
+['Cash Positioning', 'How would you set up daily cash positioning for treasury?', `**Why they ask:** treasury value.
+
+**Answer:**
+"Load intraday and previous-day statements, include expected flows from AP payments due, AR receipts expected, payroll and debt, and present balances by bank, currency and entity in the cash position. Treasury uses it each morning to decide transfers, investments or borrowing. I agree which sources count as forecast versus actual."
+
+Tip: Mention morning cash meeting use.`, 'D', 'S', null, {f:['What sources feed a cash forecast?', 'AP payments, AR receipts, payroll, purchase orders, sales orders, and manual items like debt or tax.']}],
+['Payments', 'How do payment files reach the bank, and how do you get status back?', `**Why they ask:** end-to-end payment flow.
+
+**Answer:**
+"Payments creates a payment file, often ISO 20022 pain.001, transmitted securely by host-to-host connection, SFTP or a bank connectivity partner. The bank returns acknowledgments like pain.002 for file and payment status, which Fusion can process to update payment status. Exceptions, like rejected payments, are investigated and voided or reissued."
+
+Tip: Mention pain.001 and pain.002.`, 'D', 'S', null, {f:['What do you do with a rejected payment?', 'Find the reason, correct supplier bank data if needed, void and reissue, and confirm the invoice is open again.']}],
+['Treasury', 'What is in-house banking or a payment factory, and how does Fusion support it?', `**Why they ask:** enterprise treasury design.
+
+**Answer:**
+"A payment factory centralizes payments for many entities through one hub and fewer bank connections. Fusion supports paying on behalf of other business units through shared service setups and payment process profiles, with intercompany settlement between entities. Full in-house banking with internal accounts and interest usually needs a treasury system."
+
+Tip: Be honest about what needs a separate treasury system.`, 'D', 'X', null, {f:['What is the main benefit of a payment factory?', 'Fewer bank connections, standard controls, and better visibility and pricing.']}],
+['Fraud', 'How do you protect against business email compromise and payment fraud?', `**Why they ask:** a top finance risk.
+
+**Answer:**
+"Verify any supplier bank change by calling a known number, not the one in the email; require approval for bank detail changes; hold first payments to new bank accounts for review; segregate who changes bank details from who pays; use positive pay; and monitor audit reports. Staff training is key, since most attacks are social engineering."
+
+Tip: Call-back verification is the single best control.`, 'B', 'M', null, {t:1, f:['What is positive pay?', 'Sending the bank a list of issued checks so it rejects checks that don\'t match.']}],
+['Period Close', 'What does a Cash Management period close look like?', `**Why they ask:** close discipline.
+
+**Answer:**
+"Load all statements for the period, run autoreconciliation, work the manual exceptions, create and account external transactions, run create accounting for CM, review the bank statement reconciliation report and the cash-to-GL reconciliation, then close the CM period."
+
+Tip: Mention the cash to GL reconciliation report.`, 'B', 'M', null, {f:['What do you check in the reconciliation report?', 'Statement balance, unreconciled items, and GL cash balance reconciling with explanations.']}],
+['Reporting', 'Which reports reconcile bank to GL cash?', `**Why they ask:** auditors want this.
+
+**Answer:**
+"The Bank Statement Reconciliation report shows statement balance, reconciled and unreconciled items. The Cash to General Ledger Reconciliation report compares CM and GL cash by account. OTBI cash management subject areas help analysis. I keep monthly reconciliations signed off with explanations for every open item."
+
+Tip: Explain every open item older than a month.`, 'B', 'M', null, {f:['What are common reconciling items?', 'Outstanding checks, deposits in transit, bank errors and unposted fees.']}],
+['Scenario', 'Auto-match rates dropped from 90% to 60% after a bank changed formats. What do you do?', `**Why they ask:** real troubleshooting.
+
+**Answer:**
+"Compare old and new statement files: new transaction codes, changed reference positions or descriptions. Update code mappings and parse rules, test with the new files, and reload or rerun autoreconciliation for affected days. Then add a step to the bank change process: test new formats before cutover."
+
+Tip: Parse rules usually break when references move.`, 'D', 'S', null, {f:['How do you test a new bank format safely?', 'Load sample files in test, run autoreconciliation and compare results to production.']}],
+['Scenario', 'A statement failed to load. How do you troubleshoot?', `**Why they ask:** daily support.
+
+**Answer:**
+"Check the import process output for the error, confirm the file format and bank account number match setup, check for duplicate statements already loaded, check transaction codes and the balance validation between opening and closing balances. Fix setup or ask the bank for a corrected file, then reload."
+
+Tip: Duplicate statements are a common cause.`, 'B', 'M', null, {f:['What does balance validation check?', 'That opening balance plus lines equals the closing balance.']}],
+['Implementation', 'What do you test for Cash Management in SIT and UAT?', `**Why they ask:** test coverage.
+
+**Answer:**
+"Statement load for every bank and format, parse rules, each matching rule, tolerances, external transaction creation, transfers, payment files and acknowledgments end to end with the bank, cash positioning, accounting and reconciliation reports. Bank testing needs early scheduling because banks have lead times."
+
+Tip: Book bank test windows early.`, 'B', 'M', null, {f:['Why do banks slow projects down?', 'They need test file exchanges, certificates and onboarding that can take weeks.']}],
+['Why CM', 'What would you say to a client who wants to reconcile banks in Excel instead of Fusion?', `**Why they ask:** value articulation.
+
+**Answer:**
+"Excel works but doesn't scale, has no audit trail and depends on individuals. Fusion autoreconciliation can match most lines automatically, creates fee and interest entries, gives a reconciliation report for auditors and frees staff for exceptions. I'd show the auto-match rate in a pilot to prove it."
+
+Tip: Offer a pilot with real statements.`, 'B', 'M', null, {f:['What auto-match rate is realistic?', 'Often 80–95% with good references and rules, depending on bank data quality.']}]
+]);
+
 QB['ora-mod-cm'] = (QB['ora-mod-cm'] || []).concat([["Banking","Design the bank integration architecture for a multinational using Oracle Fusion.","**Why they ask:** an architect question. They want options, standards, security and monitoring.\n\n**Answer:**\n\"There are three ways to connect: host-to-host with each bank, SWIFT through Alliance Lite2 or a service bureau, or a bank connectivity hub. For 15 or more banks I'd lean toward a hub, because each new bank is then a configuration, not a project. I'd standardize on ISO 20022: pain.001 for payments, pain.002 for status, and CAMT.053 and CAMT.052 for statements. Security is PGP encryption and signing, managed SFTP keys, and separation of who releases payments. The flow is: payment process requests create files, the hub sends them to banks, and acknowledgments and statements come back into Cash Management. If treasury needs an in-house bank or netting, that lives in a TMS integrated with Fusion. And I'd monitor every transmission and acknowledgment, with alerts when a file doesn't arrive.\"\n\nTip: Recommend one option and say why. Architects are expected to choose.","D",null,null,{"f":["When is a bank hub better than host-to-host?","When you have many banks; one connection to the hub reduces integration and maintenance."]}],["Banking","How do you design payment controls to prevent fraud?","**Why they ask:** payment fraud costs companies millions, and controls are part of the ERP design.\n\n**Answer:**\n\"I start with segregation of duties: the person who changes supplier bank details can't enter invoices or release payments. Every bank account change is verified with a callback to a known contact and approved. Payment process requests above a threshold, or all of them, need approval before files are sent. Checks use positive pay, and where available a payee name check. Payment files are encrypted and signed, transmitted automatically, and nobody can edit them by hand. Then monitoring: a report of first payments to new bank accounts and payments outside normal patterns, reviewed before release.\"\n\nTip: Lead with bank account changes. That's where most real fraud happens.","D",null,null,{"f":["What's the most important control?","Verification of bank detail changes by a separate person through a known contact."]}],["Cash Management","How does bank statement reconciliation work in Oracle Cash Management?","**Why they ask:** the core Cash Management question.\n\n**Answer:**\n\"Statements are loaded from bank files like BAI2, MT940 or CAMT.053, or entered by hand. Autoreconciliation then matches statement lines to AP payments, AR receipts and journals using the reconciliation rule set, on reference, amount and date within tolerances. Whatever doesn't match, I reconcile manually. For lines that are just bank fees or interest, transaction creation rules create external transactions automatically. When a payment is reconciled, Fusion books Dr Cash Clearing, Cr Cash, and that goes to GL.\"\n\nTip: Mention the clearing entry at the end. It shows you know reconciliation drives accounting.","B",null,null,{"f":["What's a good autoreconciliation rate to aim for?","Above 90%. Below that, I look for patterns like bank fees or batch deposits to fix with rules."]}],["Cash Management","What is the difference between a bank, a branch and a bank account in Oracle?","**Why they ask:** a basic setup question.\n\n**Answer:**\n\"The bank is the institution, like JPMorgan Chase. The branch is a specific branch with its routing number or BIC. The bank account is our company's account at that branch, with the account number, currency, cash and cash clearing GL accounts, and its uses, like Payables, Receivables or Payroll. A bank account is owned by a legal entity and can be used by the business units that are given access to it.\"\n\nTip: Mention legal entity ownership. It's the part that drives intercompany questions later.","B",null,null,{"f":["Who owns the bank account in Fusion?","A legal entity, and business units are then granted access to use it for payables or receivables."]}],["Cash Management","How do you implement bank statement reconciliation in Cash Management?","**Why they ask:** CM is in the JD and touches treasury and close.\n\n**Answer:**\n\"I set up banks, branches and accounts, then statement load via BAI2, CAMT.053 or MT940 with transaction codes. Reconciliation rules sets do matching one-to-one and one-to-many using reference, amount and date tolerances. Unmatched lines go to manual reconciliation or create external transactions for bank fees. I measure the auto-reconciliation rate and keep a clear exception process for treasury.\"\n\nTip: Give an auto-recon percentage if you have one.","D","S",null,{"f":["How do you raise the auto-reconciliation rate?","Better references from payments and receipts, more matching rules, tolerances, and external transaction rules for recurring fees."]}],["Cash Management","How would you design bank statement processing for 200 bank accounts across 15 banks?","**Why they ask:** a scale question. They want standards and automation.\n\n**Answer:**\n\"At that scale I'd standardize first: CAMT.053 or BAI2 from every bank, and no custom parsers unless there's no choice. Statements are retrieved automatically over SFTP or a connectivity hub, and Load and Import Bank Statement runs on a schedule every morning. I'd create rule sets by account type, disbursement, collection, payroll and zero balance, rather than 200 individual ones. Transaction creation rules handle fees and interest. An exception dashboard shows unreconciled items by age and account. Prior-day statements drive reconciliation and intraday ones feed cash positioning. And I'd agree ownership: shared services works exceptions, treasury owns the setup.\"\n\nTip: \"Rule sets by account type, not by account\" is the key scaling idea. Say it.","D",null,null,{"f":["What's the biggest risk at that scale?","One bank changing format and breaking imports, so monitoring and alerts matter."]}],["Cash Management","How do you design reconciliation rule sets for high auto-match rates?","**Why they ask:** a hands-on design question with a measurable result.\n\n**Answer:**\n\"I start by reading real bank statements to see which references each bank actually returns: check number, payment reference, invoice number. Then I build rules from strict to loose: exact reference and amount first, then amount with a date tolerance, then one-to-many and many-to-one for batches. I add tolerance rules for small differences like fees, and transaction creation rules for recurring charges. Then I make sure our outgoing payment files carry a reference the bank sends back, like the ISO 20022 end-to-end ID. After go-live I measure the auto-match rate monthly and adjust. Going from 70% to above 90% is normal with that approach.\"\n\nTip: Start with \"I read the statements first\". It shows you design from data.","D",null,null,{"f":["What auto-match rate do you aim for?","Over 90% auto-matched. I start with exact matches on amount, date and reference, then add tolerance rules — like a two-day date window or bank fees within $25 — and review the unmatched items each month to find patterns that deserve a new rule."]}],["Cash Management","What is cash positioning and forecasting in Fusion?","**Why they ask:** to see if you can talk to treasury.\n\n**Answer:**\n\"Cash positioning shows today's position by bank account and currency: the opening balance from the bank statement, plus expected inflows like AR receipts, minus outflows like AP payments and payroll. Cash forecasting projects that into future periods, using AP, AR, purchase orders, sales orders, payroll and outside sources. Treasury uses both to decide funding, investments and intercompany transfers. Many large companies also run a dedicated treasury system like Kyriba, with Fusion feeding it the data.\"\n\nTip: Say what treasury decides with it. That's what makes the answer useful.","D",null,null,{"f":["Where does forecast data come from?","AP scheduled payments, AR expected receipts, payroll and manual entries."]}],["Cash Management","How do you handle bank charges and interest in reconciliation?","**Why they ask:** a practical question about removing manual work.\n\n**Answer:**\n\"I use transaction creation rules. When a statement line matches a pattern, like the bank's fee code or 'INTEREST' in the description, Fusion creates an external cash transaction with the correct expense or income account, and autoreconciliation then clears it. Before close, someone reviews what was created, because a bank can change a code and a rule can start catching the wrong lines.\"\n\nTip: Add the review step. It shows you think about controls even on automation.","D",null,null,{"f":["What accounting does a transaction creation rule create?","An external cash transaction, for example debit bank charges and credit cash."]}]]);
