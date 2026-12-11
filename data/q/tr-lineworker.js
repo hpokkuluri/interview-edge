@@ -14,3 +14,64 @@ QB["tr-lineworker"] = (QB["tr-lineworker"] || []).concat([
 ["Fundamentals", "What do you know about pole-top and underground (URD) work?", "**Why they ask:** linework spans overhead and underground.\n\n**Answer:**\n\"Overhead is the classic pole and conductor work — framing poles, setting crossarms and insulators, stringing and sagging conductor to the right tension, and installing transformers and equipment. Underground residential distribution (URD) is cable in conduit and pad-mount transformers and switchgear — different hazards: you work in and around energized pad-mount gear, locate and avoid other buried utilities before digging, and cable faults are found with specialized locating gear. Both need the same de-energize, test, and ground discipline. I'm comfortable that the safety fundamentals carry across, even though the techniques and equipment differ.\"\n\nTip: Overhead vs URD differ in technique but share the de-energize/test/ground discipline.", "D", "M", null, {"f":["Why call for utility locates before digging on URD work?","To avoid striking buried gas, water, communications, or other electric lines — hitting them causes injuries, outages, and serious damage, so you locate first every time."]}],
 ["Closing", "Why line work?", "**Why they ask:** motivation.\n\n**Answer:**\n\"It's demanding, skilled, outdoor work with real purpose — keeping power on and restoring it for communities when storms hit. I like working with my hands at height, the camaraderie of a crew, the problem-solving, and the pride of a job that genuinely matters to people. It pays well, can't be outsourced, and the responsibility and danger mean it attracts people who take it seriously. I respect the hazard and take pride in doing it safely.\"\n\nTip: Purpose, skill, camaraderie, and respect for the danger.", "B", "E", null, {"f":["Where do you want to grow?","Toward journeyman lineman, crew leader/foreman, or specializing in transmission or substation work — tailor to your apprenticeship stage."]}]
 ]);
+
+// tr-lineworker — deepen
+QB["tr-lineworker"] = (QB["tr-lineworker"] || []).concat([
+[
+"Safety",
+"What are the biggest hazards for lineworkers?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Electrocution, falls, arc flash and weather. Controls include de-energizing and grounding, minimum approach distances, PPE and fall protection.\"\n\nTip: Ground lines.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why ground de-energized lines?",
+"To protect against accidental re-energizing or induced voltage."
+]
+}
+],
+[
+"Storm Work",
+"How do you handle storm restoration?",
+"**Why they ask:** emergency work.\n\n**Answer:**\n\"Follow safety briefings, assess damage, prioritize critical facilities and main feeders, work long shifts safely and communicate with dispatch.\"\n\nTip: Prioritize feeders.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is mutual aid?",
+"Utilities sending crews to help each other during disasters."
+]
+}
+],
+[
+"Equipment",
+"Which equipment do you operate?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Bucket trucks, digger derricks, hot sticks, and testing equipment.\"\n\nTip: Hot sticks.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a hot stick?",
+"An insulated pole for working on energized lines safely."
+]
+}
+],
+[
+"Apprenticeship",
+"Why is apprenticeship important for lineworkers?",
+"**Why they ask:** training.\n\n**Answer:**\n\"It combines classroom and field experience under journeymen, building skills and safety habits over years.\"\n\nTip: Learn from journeymen.",
+"B",
+"E",
+null,
+{
+"f": [
+"How long is a lineworker apprenticeship?",
+"Often about 3 to 4 years."
+]
+}
+]
+]);

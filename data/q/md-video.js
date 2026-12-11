@@ -14,3 +14,64 @@ QB["md-video"] = (QB["md-video"] || []).concat([
 ["Craft", "How do you keep your skills and style current?", "**Why they ask:** the field evolves quickly.\n\n**Answer:**\n\"I study great video and editing, follow trends and techniques (especially fast-changing social formats), learn new tools and features, and practice. Video style, platforms, and technology move fast — vertical video, new editing techniques, motion graphics trends — so I keep learning and experimenting. But I ground it in storytelling fundamentals, which don't change, and use trends where they serve the piece rather than chasing them blindly. I also take feedback and watch my older work critically. Staying technically and stylistically current while anchored in solid storytelling is what keeps the work both fresh and genuinely good in a fast-moving medium.\"\n\nTip: Study, follow trends, learn tools, experiment — grounded in storytelling fundamentals.", "D", "M", null, {"f":["Why anchor in storytelling despite changing trends?","Trends and tools change, but what makes video engaging — story, pacing, emotion — doesn't; fundamentals keep work effective while trends keep it current when used well."]}],
 ["Closing", "Why video production / editing?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love storytelling through video and the mix of creativity and technical craft — taking an idea and raw footage and shaping it into something that moves people or makes them laugh, think, or act. The edit especially is where the magic happens, and I find it deeply satisfying to craft pacing and emotion. I enjoy the variety of projects, the constant evolution of the medium, and seeing an audience engage with something I made. Combining art and technical skill to tell stories that connect is work I find genuinely exciting.\"\n\nTip: Storytelling, creative + technical craft, the magic of the edit, audience connection.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior editor/producer, a specialty like motion graphics or color, or directing and larger productions — tailor to your stage and interests."]}]
 ]);
+
+// md-video — deepen
+QB["md-video"] = (QB["md-video"] || []).concat([
+[
+"Workflow",
+"Walk me through your video production workflow.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Pre-production with brief, script and storyboard, production with planned shots, lighting and audio, then editing, color, sound mix and delivery in required formats.\"\n\nTip: Pre-production saves time.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why does audio matter so much?",
+"Viewers forgive poor video more than poor sound."
+]
+}
+],
+[
+"Editing",
+"How do you edit for different platforms?",
+"**Why they ask:** delivery.\n\n**Answer:**\n\"Adapt aspect ratios, length and pacing — vertical short clips for social, longer formats for YouTube — and add captions.\"\n\nTip: Captions.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why add captions?",
+"Many people watch without sound, and it helps accessibility."
+]
+}
+],
+[
+"Tools",
+"Which editing tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Premiere Pro, DaVinci Resolve, Final Cut, After Effects for motion and audio tools.\"\n\nTip: Name your stack.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is color grading?",
+"Adjusting color to create a look and consistency."
+]
+}
+],
+[
+"Budget",
+"How do you work within a tight budget?",
+"**Why they ask:** resourcefulness.\n\n**Answer:**\n\"Simplify locations and crew, use natural light, plan shots carefully and reuse footage.\"\n\nTip: Plan shots.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you prioritize shots?",
+"Must-have shots first, then extras if time allows."
+]
+}
+]
+]);

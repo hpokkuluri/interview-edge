@@ -14,3 +14,64 @@ QB["md-copywriter"] = (QB["md-copywriter"] || []).concat([
 ["Skills", "How do you work with SMEs or stakeholders to get accurate content?", "**Why they ask:** writers often depend on others' expertise.\n\n**Answer:**\n\"For technical or specialized content, I interview subject-matter experts efficiently — prepared questions, respecting their time — to extract what I need, then translate it into clear language for the actual audience, which is my value: experts often can't write for non-experts. I verify accuracy by having them review the draft, since I can't afford to get facts wrong. I bridge between the expert's knowledge and the reader's needs. Managing these relationships well — getting information efficiently, translating it clearly, and confirming accuracy — is essential, because good technical or informative writing depends on accurate source material I usually have to draw out of others.\"\n\nTip: Interview SMEs efficiently, translate for the audience, verify accuracy by review.", "D", "M", null, {"f":["What's the writer's value versus the SME?","The SME has the knowledge but often can't explain it to non-experts; the writer translates expertise into clear, audience-appropriate content — bridging knowledge and reader."]}],
 ["Closing", "Why writing / copywriting?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love words and the craft of making a message clear and compelling — the puzzle of taking something complex or persuasive and making it land effortlessly for the reader. It's satisfying to write copy that moves people to act or docs that make something frustrating suddenly make sense. I enjoy the variety of topics and voices, the constant improvement of the craft, and seeing writing actually work — convert, clarify, connect. Communication is powerful, and doing it well, in service of the reader, is work I find genuinely rewarding.\"\n\nTip: Love of the craft, making messages land, variety, seeing writing work.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior writer, content strategy or lead roles, or a specialty like UX writing, technical docs, or brand — tailor to your stage and interests."]}]
 ]);
+
+// md-copywriter — deepen
+QB["md-copywriter"] = (QB["md-copywriter"] || []).concat([
+[
+"Process",
+"How do you write copy for a new product?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Understand the audience and their problems, define the key benefit and proof, write headlines and body focused on benefits, and test versions.\"\n\nTip: Benefits over features.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is the difference between a feature and a benefit?",
+"A feature is what it is; a benefit is what it does for the customer."
+]
+}
+],
+[
+"Voice",
+"How do you adapt to a brand voice?",
+"**Why they ask:** brand.\n\n**Answer:**\n\"Study guidelines and existing content, note tone and vocabulary, and get early feedback on samples.\"\n\nTip: Early samples.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if a brand has no guidelines?",
+"Create a simple voice guide with examples."
+]
+}
+],
+[
+"Testing",
+"How do you test copy?",
+"**Why they ask:** optimization.\n\n**Answer:**\n\"A/B test headlines, calls to action and subject lines, measure conversion and learn patterns.\"\n\nTip: One change at a time.",
+"B",
+"M",
+null,
+{
+"f": [
+"What's a good CTA?",
+"Clear, specific and action-focused, like 'Start your free trial'."
+]
+}
+],
+[
+"AI",
+"How do you use AI tools in copywriting?",
+"**Why they ask:** modern tools.\n\n**Answer:**\n\"For brainstorming and first drafts, then editing for accuracy, voice and originality.\"\n\nTip: Human editing.",
+"B",
+"E",
+null,
+{
+"f": [
+"What are the risks?",
+"Generic copy, errors and possible copyright issues."
+]
+}
+]
+]);

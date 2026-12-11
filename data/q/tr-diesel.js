@@ -14,3 +14,64 @@ QB["tr-diesel"] = (QB["tr-diesel"] || []).concat([
 ["Fundamentals", "What's the difference between common-rail and older injection systems?", "**Why they ask:** injection is central to diesels.\n\n**Answer:**\n\"Older diesels used mechanical injection pumps with set timing. Modern engines use common-rail — a high-pressure fuel rail feeds electronically controlled injectors that the computer fires precisely, often multiple times per combustion event, at very high pressure. That gives better power, efficiency, and lower emissions, but it's electronic and high-pressure, so diagnosis relies on the scanner and understanding the control system, and the components are precision parts sensitive to fuel contamination. Clean fuel and proper filtration matter even more on common-rail.\"\n\nTip: Common-rail = electronic, high-pressure, precise — and fuel-quality sensitive.", "D", "M", null, {"f":["Why is fuel cleanliness critical on common-rail?","The injectors are precision parts at extreme pressure; tiny contaminants or water cause injector damage and expensive failures, so filtration must be maintained."]}],
 ["Closing", "Why diesel and heavy equipment?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like working on big, powerful machines and the mix of mechanical, hydraulic, and electronic systems — it's a real diagnostic challenge and very hands-on. The industry runs on trucks and equipment, so demand and pay are strong and it can't be outsourced. There's satisfaction in getting a down machine back making money and keeping a fleet rolling. And modern diesels keep getting more technical, so there's always more to learn.\"\n\nTip: Powerful machines, strong demand, diagnostic challenge.", "B", "E", null, {"f":["Where do you want to grow?","Toward master/lead tech, specialization in hydraulics, electronics or a specific equipment line, or shop foreman — tailor to your stage."]}]
 ]);
+
+// tr-diesel — deepen
+QB["tr-diesel"] = (QB["tr-diesel"] || []).concat([
+[
+"Diagnostics",
+"How do you diagnose a diesel engine with low power?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Check codes and data, fuel supply and pressure, air intake and turbo boost, exhaust restrictions like DPF, injectors and compression.\"\n\nTip: Fuel, air, exhaust.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a DPF?",
+"Diesel particulate filter that traps soot."
+]
+}
+],
+[
+"Emissions",
+"How do diesel emission systems work?",
+"**Why they ask:** systems.\n\n**Answer:**\n\"EGR recirculates exhaust to reduce NOx, DPF traps soot and regenerates, and SCR uses DEF to convert NOx.\"\n\nTip: DEF and SCR.",
+"D",
+"M",
+null,
+{
+"f": [
+"What happens with bad DEF?",
+"The truck may derate to reduced power."
+]
+}
+],
+[
+"Preventive Maintenance",
+"What's in a truck PM service?",
+"**Why they ask:** maintenance.\n\n**Answer:**\n\"Oil and filters, fluid checks, brakes and air system, tires, lights, belts and hoses, and DOT inspection items.\"\n\nTip: DOT items.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a DOT annual inspection?",
+"A required yearly safety inspection for commercial vehicles."
+]
+}
+],
+[
+"Air Brakes",
+"How do you troubleshoot air brakes?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Check air pressure build-up, leaks, governor settings, slack adjusters and brake components.\"\n\nTip: Leak test.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a slack adjuster?",
+"A part that keeps brake shoes adjusted correctly."
+]
+}
+]
+]);
