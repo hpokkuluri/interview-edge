@@ -16,3 +16,50 @@ QB["tr-sprinklerfitter"] = (QB["tr-sprinklerfitter"] || []).concat([
 ["Behavioral", "Tell me about a time you caught a problem that others missed on an install.", "**Why they ask:** attention to detail in life-safety work.\n\n**Answer (example):**\n\"On a tenant build-out I noticed the reflected ceiling plan had moved light fixtures after our sprinkler layout was approved, and a couple of new fixtures sat right under heads where they'd obstruct the spray. Rather than just install as drawn, I flagged it, we confirmed the obstruction against the coverage rules, and the designer revised the head locations before we piped it. It avoided a failed inspection and a rework. I've learned to actually look up and think about coverage, not just follow the line on paper — in this trade the detail is the whole point.\"\n\nTip: Show that you verify coverage and coordination against real conditions and escalate rather than build a known defect.", "D", "M", null, {"f":["Why not just install it as drawn and let inspection catch it?","Because rework after pipe is in is expensive and delays the job, and more importantly a missed obstruction could leave an area under-protected if it slipped through — catching it early is cheaper and safer."]}],
 ["Closing", "What makes a strong sprinkler fitter?", "**Why they ask:** self-awareness and fit.\n\n**Answer:**\n\"Solid hands-on skill — accurate layout, clean joints, proper hanging — combined with real respect for the fact that it's life-safety work, so you don't cut corners even when the schedule's tight. Knowing the codes well enough to recognize when something's wrong, not just following lines on a drawing. Good coordination with other trades, because overhead space is crowded. Safety discipline, especially around heights and hot work. And the honesty to flag a problem or an impairment properly instead of hiding it — the system you install has to work the one time it's ever needed.\"\n\nTip: Craftsmanship + code knowledge + coordination + safety + integrity about life-safety.", "B", "E", null, {"f":["Why does integrity matter so much in this trade?","Because a hidden defect might never show until a fire, when it's too late — the work has to be right whether or not anyone's watching."]}]
 ]);
+
+// tr-sprinklerfitter — deepen
+QB["tr-sprinklerfitter"] = (QB["tr-sprinklerfitter"] || []).concat([
+[
+"Systems",
+"Which sprinkler systems have you installed?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Wet, dry, preaction and deluge systems, following NFPA 13.\"\n\nTip: NFPA 13.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"When is a dry system used?",
+"In areas that may freeze."
+]
+}
+],
+[
+"Testing",
+"How do you test a new system?",
+"**Why they ask:** testing.\n\n**Answer:**\n\"Hydrostatic tests at required pressures, flushing, alarm and flow tests, and documentation for inspectors.\"\n\nTip: Hydrostatic test.",
+"B",
+"M",
+null,
+{
+"f": [
+"What pressure is a typical hydro test?",
+"Often 200 psi for 2 hours for new systems."
+]
+}
+],
+[
+"Layout",
+"How do you read sprinkler drawings?",
+"**Why they ask:** plans.\n\n**Answer:**\n\"Check head types and spacing, pipe sizes, hangers and hydraulic data, and coordinate with other trades.\"\n\nTip: Coordinate.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why does head spacing matter?",
+"To ensure proper water coverage."
+]
+}
+]
+]);

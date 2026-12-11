@@ -16,3 +16,50 @@ QB["tr-boilermaker"] = (QB["tr-boilermaker"] || []).concat([
 ["Behavioral", "Tell me about a time you caught a safety or quality problem on the job.", "**Why they ask:** they want someone who speaks up.\n\n**Answer (example):**\n\"During an outage I was about to enter a vessel and the atmosphere monitor hadn't been re-tested after the crew took a long break with the space opened up. I stopped and insisted it be retested before anyone went in, even though it slowed us down and people wanted to keep moving. It came back fine, but it could just as easily not have. I'd rather be the person who held things up for a few minutes than the one who assumed it was safe and was wrong.\"\n\nTip: Show you stopped work for safety even under schedule pressure — that's exactly the mindset they want.", "B", "M", null, {"f":["What would you do if a supervisor pressured you to skip a safety step?","Respectfully refuse and explain the specific hazard; I'd rather have an awkward conversation than take a risk with a pressure vessel or confined space — and I'd escalate if needed."]}],
 ["Closing", "Why did you choose the boilermaker trade?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like building real, substantial things and the mix of skills — welding, fabrication, rigging, problem-solving — so it's never monotonous. The work is challenging and respected, the pay is strong for a skilled trade, and there's pride in knowing the vessels I build or repair hold up under pressure safely. I take the safety and quality seriously because I understand the stakes, and I want to keep developing my welding and code knowledge. It's a trade you can build a real career on.\"\n\nTip: Tangible, skilled, well-paid, with real responsibility — show pride and commitment to safety/quality.", "B", "E", null, {"f":["Where do you want to grow in the trade?","Name something real — advanced code welding certifications, rigging qualifications, or moving toward foreman/supervision — with why."]}]
 ]);
+
+// tr-boilermaker — deepen
+QB["tr-boilermaker"] = (QB["tr-boilermaker"] || []).concat([
+[
+"Work",
+"What work do boilermakers do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Build, install and repair boilers, tanks and pressure vessels, including rigging, fitting and welding.\"\n\nTip: Pressure vessels.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Which codes apply?",
+"ASME Boiler and Pressure Vessel Code."
+]
+}
+],
+[
+"Safety",
+"What safety risks are common?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Confined spaces, heights, heavy rigging, welding fumes and heat; controlled with permits, PPE and monitoring.\"\n\nTip: Confined space.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a confined space attendant?",
+"A person outside monitoring entrants and summoning rescue."
+]
+}
+],
+[
+"Quality",
+"How do you ensure weld quality on pressure parts?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Qualified procedures and welders, fit-up checks and NDT like radiography.\"\n\nTip: Qualified procedures.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a WPS?",
+"Welding procedure specification."
+]
+}
+]
+]);

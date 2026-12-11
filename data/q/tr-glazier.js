@@ -16,3 +16,50 @@ QB["tr-glazier"] = (QB["tr-glazier"] || []).concat([
 ["Fundamentals", "What tools and skills should a glazier be strong with?", "**Why they ask:** gauging hands-on competence.\n\n**Answer:**\n\"Hand tools — glass cutters, suction cups, putty knives, sealant guns, tape measure and level — plus power tools for aluminum framing, and the ability to read a tape accurately and work to tight tolerances. Core skills are safe glass handling, precise measuring and layout, clean sealant and gasket work, squaring and plumbing framing, and basic math for sizing and clearances. On commercial work, comfort on lifts and scaffolds and reading shop drawings. And a steady, patient temperament — glass punishes rushing, and a single careless move can break an expensive lite or cut you badly.\"\n\nTip: Precise measuring, safe handling, clean sealant/gasket work, framing layout, and a patient, non-rushing temperament.", "B", "E", null, {"f":["How does someone become a glazier?","Usually an apprenticeship — often a multi-year program through a union or employer combining on-the-job hours with classroom training — or working up as a helper. Some areas have licensing or certification for certain work."]}],
 ["Closing", "Why glazing, and what makes someone good at it long-term?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that it's skilled, visible work — a storefront or a glass facade is the face of a building, and doing it clean and tight is satisfying and lasts for years. The best glaziers combine craftsmanship with discipline on the details that cause callbacks: drainage, sealant, clearances, and safe handling. They respect the material — glass is heavy and dangerous — and they don't cut corners on weatherproofing, because a leak shows up months later and ruins the job's reputation. Over time it's about pride in work that holds up and keeping yourself and your crew safe doing it.\"\n\nTip: Visible, skilled, lasting work — great glaziers combine craftsmanship with discipline on drainage, sealant, and safety.", "B", "M", null, {"f":["What separates a journeyman from a helper?","Independence and judgment — a journeyman can lay out and run work from drawings, troubleshoot field conditions, handle large units and sealant details correctly, and work safely without being walked through each step."]}]
 ]);
+
+// tr-glazier — deepen
+QB["tr-glazier"] = (QB["tr-glazier"] || []).concat([
+[
+"Installation",
+"How do you install curtain wall or storefront?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Layout and anchors, frame installation, glazing with gaskets or structural silicone, sealing and water testing.\"\n\nTip: Water testing.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is structural glazing?",
+"Glass bonded to frames with structural silicone."
+]
+}
+],
+[
+"Safety",
+"How do you handle glass safely?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Proper lifting tools like suction cups, gloves and PPE, team lifts and safe storage.\"\n\nTip: Suction cups.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is tempered glass special?",
+"It breaks into small pieces and can't be cut after tempering."
+]
+}
+],
+[
+"Sealing",
+"How do you prevent leaks?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Correct sealant selection, surface prep, joint design and field water testing.\"\n\nTip: Surface prep.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a backer rod?",
+"Foam placed in joints to control sealant depth."
+]
+}
+]
+]);

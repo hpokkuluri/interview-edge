@@ -15,3 +15,50 @@ QB["tr-painter"] = (QB["tr-painter"] || []).concat([
 ["Planning", "How do you sequence a coating job to stay on schedule and avoid rework?", "**Why they ask:** coordination of prep, cure windows, and weather is what keeps a job profitable.\n\n**Answer:**\n\"I plan around the recoat windows and conditions as much as around the physical work. I sequence so I prime blasted steel before it flash-rusts, and I time each coat to land within the product's recoat window — too soon and you trap solvent, too late and you may need to abrade for adhesion. I watch the forecast so I'm not caught by rain, dew, or cold before a coat cures. I stage materials, check mix ratios and pot life so I don't mix more than I can apply, and keep enough containment and access, like scaffolding or lifts, ready so crews aren't waiting. On a big job I coordinate with other trades so nobody's working over fresh coating or kicking up dust onto it. Good sequencing is really about respecting cure chemistry and weather so every coat goes on right the first time.\"\n\nTip: Sequence around recoat windows and weather — prime before flash rust, hit each recoat window, don't mix past pot life, stage access and containment, and coordinate trades — so cure chemistry and conditions are respected and each coat is right the first time.", "D", "M", null, {"f":["What's the risk of missing a product's recoat window?","Recoating too early traps solvent and weakens the film; recoating too late past the max window can mean the previous coat has cured too hard for the next to bond, often forcing abrasion or a tie-coat to get adhesion."]}],
 ["Closing", "Why this trade, and what makes someone good at industrial coatings?", "**Why they ask:** motivation and fit for skilled, demanding, safety-critical work.\n\n**Answer:**\n\"I like that it's skilled, hands-on work where quality is measurable and the stakes are real — a bridge or a tank I coat right is protected from corrosion for years. It rewards people who are meticulous about prep and conditions, who understand that coatings are a system with real chemistry behind the recoat windows and cure, and who have the discipline to do the unglamorous steps — the cleaning, the dew-point check, the thickness gauge — every time instead of rushing to spray. Good applicators also take safety seriously, because the exposures here are serious. And there's craft pride in a job that looks clean and performs. I'd rather be known as the painter whose work doesn't fail in two years than the fastest one on the crew.\"\n\nTip: It's measurable, safety-critical craft — rewarding meticulous prep and conditions discipline, understanding of coating chemistry and systems, and taking the real hazards seriously — with pride in work that performs for years, not just looks good day one.", "B", "E", null, {"f":["What separates a journeyman applicator from a beginner?","Judgment about prep, conditions, and product chemistry — knowing when not to spray, catching a dew-point or contamination problem, and controlling thickness and technique consistently — plus the discipline to never skip the steps that prevent failure."]}]
 ]);
+
+// tr-painter — deepen
+QB["tr-painter"] = (QB["tr-painter"] || []).concat([
+[
+"Prep",
+"Why is surface preparation so important?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Coatings fail without proper prep; I clean, remove rust or old coatings, and profile surfaces per specs like SSPC standards.\"\n\nTip: SSPC standards.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is surface profile?",
+"Surface roughness that helps coatings stick."
+]
+}
+],
+[
+"Coatings",
+"How do you apply industrial coatings correctly?",
+"**Why they ask:** application.\n\n**Answer:**\n\"Follow manufacturer data sheets for mixing, thickness, recoat times and conditions, and measure film thickness.\"\n\nTip: Data sheets.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is DFT?",
+"Dry film thickness measured after application."
+]
+}
+],
+[
+"Safety",
+"What safety practices do you follow?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Respirators, ventilation, fall protection, and safe handling of flammable materials.\"\n\nTip: Respirators.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why fit-test respirators?",
+"To ensure a proper seal."
+]
+}
+]
+]);

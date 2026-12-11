@@ -16,3 +16,50 @@ QB["tr-mason"] = (QB["tr-mason"] || []).concat([
 ["Behavioral", "Tell me about a challenging masonry job and how you handled it.", "**Why they ask:** real problem-solving and pride in the work.\n\n**Answer (example):**\n\"I worked on a brick restoration where the existing coursing was irregular from the original build and the new addition had to tie in and look seamless. I spent real time on layout — setting a story pole off the existing work, planning the bond so joints lined up with the old openings, and matching a custom mortar color with sample panels before committing. It meant more cuts and slower going, but the finished tie-in was hard to tell from the original, which is exactly what the owner wanted. It reinforced that on finish masonry, the planning and matching are where the job is won.\"\n\nTip: Show layout discipline, mortar/color matching, and patience to make the finished work right.", "D", "M", null, {"f":["Why make sample panels before matching mortar on a wall?","Mortar color changes as it cures and varies with sand and mix, so a cured sample panel shows the real final color and lets you adjust before it's permanent on the building."]}],
 ["Closing", "What makes a strong mason?", "**Why they ask:** self-awareness and fit.\n\n**Answer:**\n\"Precise technique — true, plumb, consistent joints — and the patience to build good leads and layout rather than rushing and fixing errors later. Real material knowledge: mortar types, moisture management, reinforcement, so the wall lasts and doesn't leak or crack. Physical stamina and safety discipline, because it's hard work done at height with heavy units and silica dust. Pride in the finished look, since masonry is permanent and on display. And reliability and teamwork on a crew, keeping a steady productive pace with your tenders and the rest of the trades.\"\n\nTip: Precision + material knowledge + stamina/safety + pride in finish + dependable teamwork.", "B", "E", null, {"f":["Why does patience on layout make you faster overall?","Accurate leads and layout let the rest of the wall run quick and straight to the line; rushing the setup causes errors that cost far more time to fix than the layout saved."]}]
 ]);
+
+// tr-mason — deepen
+QB["tr-mason"] = (QB["tr-mason"] || []).concat([
+[
+"Skills",
+"What masonry work have you done?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Brick, block and stone walls, reinforcing and grouting, flashing and weeps, and repair or pointing work.\"\n\nTip: Flashing.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What are weep holes?",
+"Openings that let moisture drain out of walls."
+]
+}
+],
+[
+"Mortar",
+"How do you choose mortar type?",
+"**Why they ask:** materials.\n\n**Answer:**\n\"Based on strength and use: Type N for general above-grade walls, Type S for below-grade or higher strength, matching existing for restoration.\"\n\nTip: Match use.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why match mortar in restoration?",
+"Too-hard mortar can damage old brick."
+]
+}
+],
+[
+"Weather",
+"How does weather affect masonry work?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Cold and heat affect curing; use cold-weather protection, wetting in heat and stop work in heavy rain.\"\n\nTip: Protect curing.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is efflorescence?",
+"White salt deposits from water moving through masonry."
+]
+}
+]
+]);

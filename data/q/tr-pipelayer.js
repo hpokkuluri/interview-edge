@@ -15,3 +15,50 @@ QB["tr-pipelayer"] = (QB["tr-pipelayer"] || []).concat([
 ["Equipment", "How do you work safely and effectively around the excavator and in the trench?", "**Why they ask:** pipelayers work in close coordination with heavy equipment, a major struck-by hazard.\n\n**Answer:**\n\"Working around an excavator in a trench is a constant struck-by and caught-between hazard, so coordination with the operator is everything. We agree on clear hand signals or radio, and I stay in the operator's sight and out of the swing radius and pinch points — never under a suspended load or bucket. When the machine is setting pipe or a trench box I position myself clear until it's placed and then move in. I'm aware of the spoil pile, backfill operations, and anyone else in the area. I keep three points of contact and use the ladder or ramp for egress, not the bucket, except where that's an approved method. And the trench protection has to be in place before I'm down there — the machine's productivity never justifies entering an unprotected or unsafe trench. The best crews have a rhythm where the operator and pipelayer trust each other and communicate constantly, so the pipe gets set smoothly without anyone getting hurt.\"\n\nTip: Coordinate constantly with the operator via clear signals/radio, stay in sight and out of the swing radius and under no suspended load, mind spoil/backfill and pinch points, use proper egress, and only enter a properly protected trench — equipment productivity never justifies an unsafe entry.", "B", "S", null, {"f":["Why stay out of the excavator's swing radius?","The counterweight and boom swing can crush or strike a worker caught between the machine and the trench wall or spoil — caught-between and struck-by incidents — so you stay clear of the rotation zone and in the operator's line of sight at all times."]}],
 ["Closing", "Why this trade, and what makes someone good at underground utility work?", "**Why they ask:** motivation and fit for demanding, safety-critical heavy-civil work.\n\n**Answer:**\n\"I like that it's real, tangible infrastructure — the water, sewer, and storm lines I put in serve a community for decades and you can drive by and know you built them. It's physical outdoor work with genuine skill in it: hitting line and grade, reading the soil, keeping a crew and a machine working together safely. The people who are good at it respect the hazards — trenching and utility strikes are deadly serious and the best hands never get casual about cave-in protection or locates — and they take pride in precise grade and solid bedding because they know a line laid right doesn't come back to haunt anyone. You need to be dependable, alert, good with the crew and the operator, and willing to do it right even when there's schedule pressure. I'd rather be the pipelayer whose lines pass their tests the first time and whose crew goes home safe than the fastest one in the ditch.\"\n\nTip: It's lasting infrastructure built with real skill — line and grade, soil reading, crew/machine teamwork — where the best hands never get casual about cave-in protection and locates and take pride in precise grade and bedding; rewards dependability, alertness, and doing it right under pressure.", "B", "E", null, {"f":["What's the hardest part of the trade to master?","Consistently hitting precise line and grade while managing soil, water, and safety in a live trench — and the discipline to never shortcut trench protection or locates no matter the schedule pressure, because those are the mistakes that kill people."]}]
 ]);
+
+// tr-pipelayer — deepen
+QB["tr-pipelayer"] = (QB["tr-pipelayer"] || []).concat([
+[
+"Excavation",
+"What trench safety rules do you follow?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Protective systems like shoring or trench boxes for trenches 5 feet or deeper, competent person inspections, safe access and keeping spoils back.\"\n\nTip: 5 feet.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why keep spoils back?",
+"To prevent collapse and falling material; usually at least 2 feet from the edge."
+]
+}
+],
+[
+"Grade",
+"How do you set pipe grade?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Use lasers or grade rods to keep correct slope, check bedding and verify with measurements.\"\n\nTip: Laser.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why does slope matter for sewers?",
+"To keep gravity flow and avoid blockages."
+]
+}
+],
+[
+"Locates",
+"Why call 811 before digging?",
+"**Why they ask:** utility safety.\n\n**Answer:**\n\"To have underground utilities marked and avoid hitting gas, electric or water lines.\"\n\nTip: 811.",
+"B",
+"E",
+null,
+{
+"f": [
+"What do paint colors mean?",
+"Red for electric, yellow for gas, blue for water, green for sewer."
+]
+}
+]
+]);

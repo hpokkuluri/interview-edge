@@ -15,3 +15,50 @@ QB["tr-instrument"] = (QB["tr-instrument"] || []).concat([
 ["Measurement", "How do you choose and apply the right technology for a level or flow measurement?", "**Why they ask:** picking the wrong measurement principle for the process is a common, expensive mistake.\n\n**Answer:**\n\"There's no universal best sensor — you match the technology to the process and what can go wrong. For level, a differential-pressure transmitter is common and robust but is affected by changing density or pressure; radar is non-contact and good for difficult fluids but costs more; a float or displacer is simple but has moving parts that stick. For flow, a differential-pressure orifice is cheap and well understood but has a limited turndown and a permanent pressure loss; magnetic flowmeters are excellent for conductive liquids with no obstruction; Coriolis measures mass flow directly and very accurately but at higher cost; vortex and ultrasonic each have their niches. I weigh the fluid properties, accuracy and turndown needed, whether coating or buildup is a risk, pressure and temperature, and cost. The skill is anticipating the failure mode — like a DP level reading drifting when density changes — and choosing accordingly.\"\n\nTip: showing you pick by fluid properties and failure modes — e.g. DP level fooled by density change, mag meter only for conductive liquid — beats just listing instrument types.", "D", "S", null, {"f":["Why can't you use a magnetic flowmeter on everything?","A mag meter needs a conductive fluid to work, so it won't measure oils, gases, or pure hydrocarbons — the fluid's conductivity is a hard requirement that rules it out for many services."]}],
 ["Signals", "How do digital fieldbus or networked instruments change the technician's job versus 4-20 mA?", "**Why they ask:** modern plants increasingly use digital protocols, and they shift the troubleshooting approach.\n\n**Answer:**\n\"With traditional 4-20 mA, one wire pair carries one analog variable and I troubleshoot with a meter and a HART communicator. Digital protocols like Foundation Fieldbus, PROFIBUS, or industrial Ethernet put multiple devices on a shared network segment carrying many variables plus rich diagnostics, which has real advantages — less wiring, remote diagnostics, device health alerts before a failure — but it changes how I work. Now I'm also dealing with network topology, segment design, terminators, addressing, and the health of the communication itself, not just a current loop. A fault can be a network or configuration issue rather than a broken wire. So I need to understand the protocol and its diagnostic tools, and I rely more on the device diagnostics the system reports. It's more powerful but adds a networking layer I have to be competent in.\"\n\nTip: noting that digital adds a networking/diagnostics layer — segment design, terminators, device health — rather than just replacing the wire shows current, realistic knowledge.", "D", "S", null, {"f":["What's one practical advantage of digital device diagnostics?","The device can report developing problems — like a plugged line, drift, or a failing sensor — before it fails outright, enabling predictive maintenance instead of waiting for a loop to go bad in service."]}]
 ]);
+
+// tr-instrument — deepen
+QB["tr-instrument"] = (QB["tr-instrument"] || []).concat([
+[
+"Calibration",
+"How do you calibrate a pressure transmitter?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Isolate and depressurize, connect a calibrator, apply known pressures at several points, compare outputs like 4-20 mA, adjust zero and span, and document as-found and as-left.\"\n\nTip: As-found, as-left.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What does 4 mA represent?",
+"Usually the 0% of range value."
+]
+}
+],
+[
+"Loops",
+"How do you troubleshoot a 4-20 mA loop?",
+"**Why they ask:** troubleshooting.\n\n**Answer:**\n\"Check loop power, measure current, check wiring and terminations, and test the transmitter and input card separately.\"\n\nTip: Divide and test.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does 0 mA mean?",
+"An open circuit or loss of power."
+]
+}
+],
+[
+"Safety",
+"What safety systems do you maintain?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Safety instrumented systems, interlocks, gas detectors and shutdown valves, with proof testing per schedules.\"\n\nTip: Proof testing.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is SIL?",
+"Safety integrity level for safety functions."
+]
+}
+]
+]);
