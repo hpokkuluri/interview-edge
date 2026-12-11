@@ -14,3 +14,177 @@ QB["sec-appsec"] = (QB["sec-appsec"] || []).concat([
 ["Behavioral", "Tell me about a time you had to push back on shipping something insecure, or make a risk trade-off.", "**Why they ask:** AppSec constantly balances security against delivery pressure, and judgment matters.\n\n**Answer:**\n\"I'd describe a situation where a team wanted to ship on a deadline and I'd found a real security issue. The immature version of this job is to just block it; the effective version is to quantify the risk and work the trade-off. I'd explain concretely what the vulnerability allows and how likely exploitation is, so it's a business decision with real information, not FUD. For a genuinely critical, easily exploitable flaw exposing sensitive data, I'd hold firm and escalate if needed, because some risks aren't mine to accept alone. For a lower-severity issue, I might agree to ship with a tracked, time-boxed remediation and a compensating control in the meantime, so we don't block the business over something minor. The key is I bring options and clear risk framing, partner on the decision, and make sure whoever owns the risk is actually informed when they accept it.\"\n\nTip: Quantify the risk, offer options and compensating controls, hold firm on critical issues, and ensure risk acceptance is informed and owned.", "D", "M", null, {"t":0,"f":["Who should own the decision to accept a security risk?","The business or product owner accountable for that system — with AppSec clearly explaining the risk — because accepting residual risk is a business decision that shouldn't be made silently by engineering alone."]}],
 ["Why", "Why application security specifically, and why this role?", "**Why they ask:** they want genuine motivation for a field that blends adversarial thinking with engineering partnership.\n\n**Answer:**\n\"I like that AppSec sits right at the intersection of building and breaking — I get to think like an attacker but spend most of my energy helping teams build things that hold up, which is more satisfying to me than purely offensive work. I have a developer's mindset, so I'm comfortable in the code and in the pipeline, and I'd rather prevent whole classes of bugs through better defaults than play whack-a-mole with individual findings. For this role specifically, I'm drawn to [the scale of the engineering org / the product domain / the chance to build out the secure SDLC], because that's where I can have leverage. I also like that the field never stops moving — new frameworks, new attack techniques, now AI in the mix — so I'm always learning, and I take seriously that real users' data depends on getting this right.\"\n\nTip: Connect the build-and-break appeal and developer mindset to something specific about this org's engineering or product.", "B", "E", null, {"t":0,"f":["How are you thinking about AI's impact on AppSec?","It cuts both ways — AI helps attackers find and exploit flaws faster and introduces new risks in AI-powered features, but it also accelerates code review and triage; either way it raises the bar on building security in from the start."]}]
 ]);
+
+// Application Security Engineer — part 2
+QB["sec-appsec"] = (QB["sec-appsec"] || []).concat([
+[
+"OWASP",
+"Walk me through the OWASP Top 10 categories you see most often.",
+"**Why they ask:** core AppSec knowledge.\n\n**Answer:**\n\"Broken access control is the most common — users reaching data they shouldn't. Then cryptographic failures, injection like SQL injection, insecure design, security misconfiguration, vulnerable components, authentication failures, integrity failures, logging gaps and server-side request forgery. I prioritize access control and injection because they're common and high impact.\"\n\nTip: Lead with broken access control.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you test for broken access control?",
+"Try accessing other users' objects by changing IDs, and check server-side authorization on every request."
+]
+}
+],
+[
+"SAST/DAST",
+"What's the difference between SAST, DAST and SCA?",
+"**Why they ask:** tooling.\n\n**Answer:**\n\"SAST scans source code for flaws without running it; DAST tests the running app from outside, like an attacker; SCA checks third-party libraries for known vulnerabilities and licenses. Each catches different issues, so mature programs use all three in the pipeline.\"\n\nTip: Each finds different things.",
+"B",
+"M",
+null,
+{
+"f": [
+"Which gives the most false positives?",
+"SAST often does, so tuning and triage are important."
+]
+}
+],
+[
+"Threat Modeling",
+"How do you run a threat modeling session?",
+"**Why they ask:** secure design.\n\n**Answer:**\n\"Draw the data flow diagram with trust boundaries, then use a framework like STRIDE to identify threats at each element, rate risk, and agree mitigations with the team. Doing it at design time is far cheaper than fixing later.\"\n\nTip: STRIDE at design time.",
+"D",
+"M",
+null,
+{
+"f": [
+"What does STRIDE stand for?",
+"Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege."
+]
+}
+],
+[
+"DevSecOps",
+"How do you integrate security into CI/CD without slowing developers?",
+"**Why they ask:** shift-left.\n\n**Answer:**\n\"Run fast checks in pull requests, like secrets scanning and SCA, deeper scans in nightly builds, and block only on high-severity, confirmed issues. Give clear fix guidance in the developer's tools, and track fix times.\"\n\nTip: Block only on high, confirmed issues.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is secrets scanning?",
+"Detecting passwords or keys committed into code repositories."
+]
+}
+],
+[
+"Auth",
+"What are common mistakes with JWT and session handling?",
+"**Why they ask:** authentication.\n\n**Answer:**\n\"Not validating signatures or algorithms, long-lived tokens, storing tokens insecurely in the browser, missing expiration and revocation, and putting sensitive data in tokens. Use short lifetimes, refresh tokens with rotation, and secure cookies where possible.\"\n\nTip: Validate algorithm and signature.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why is 'alg none' dangerous?",
+"It can let attackers forge tokens if the server accepts unsigned tokens."
+]
+}
+],
+[
+"APIs",
+"How do you secure APIs?",
+"**Why they ask:** API security.\n\n**Answer:**\n\"Strong authentication like OAuth 2.0, authorization checks on every object, input validation, rate limiting, logging, and minimal data returned. The OWASP API Top 10 highlights broken object level authorization as the top risk.\"\n\nTip: Object-level authorization.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is BOLA?",
+"Broken object level authorization — accessing other users' objects via IDs."
+]
+}
+],
+[
+"Vulnerability Management",
+"How do you prioritize application vulnerabilities?",
+"**Why they ask:** risk-based work.\n\n**Answer:**\n\"Combine severity, exploitability, exposure — internet-facing or internal — data sensitivity, and whether exploits exist. A medium bug on a public payment page can outrank a critical one on an internal tool.\"\n\nTip: Context over CVSS alone.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is EPSS?",
+"A score estimating the probability a vulnerability will be exploited."
+]
+}
+],
+[
+"Developers",
+"How do you build a security champions program?",
+"**Why they ask:** culture.\n\n**Answer:**\n\"Pick motivated developers in each team, train them, give them time and recognition, share playbooks, and meet regularly. Champions spread secure coding and catch issues early, scaling the AppSec team.\"\n\nTip: Give them time and recognition.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you measure its success?",
+"Fewer repeat vulnerabilities and faster fix times in champion teams."
+]
+}
+],
+[
+"Supply Chain",
+"How do you reduce software supply chain risk?",
+"**Why they ask:** modern threats.\n\n**Answer:**\n\"Use SCA and an SBOM, pin dependencies, verify package integrity, limit who can publish, scan containers, and secure the build pipeline with signed artifacts.\"\n\nTip: SBOM and signing.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is an SBOM?",
+"A software bill of materials listing all components in an application."
+]
+}
+],
+[
+"Scenario",
+"A developer says fixing a vulnerability will delay the release. What do you do?",
+"**Why they ask:** negotiation.\n\n**Answer:**\n\"Assess real risk; if it's exploitable and exposed, push for a fix or a compensating control like a WAF rule before release. If risk is low, agree a fix date and document risk acceptance by the product owner.\"\n\nTip: Formal risk acceptance.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who should accept risk?",
+"The business or product owner, not the security team."
+]
+}
+],
+[
+"Pen Test",
+"How do you work with penetration test results?",
+"**Why they ask:** remediation.\n\n**Answer:**\n\"Validate findings, rate them in our context, assign owners and due dates, track fixes, and retest. I also look for patterns that point to training or framework fixes.\"\n\nTip: Look for root-cause patterns.",
+"B",
+"M",
+null,
+{
+"f": [
+"How often should apps be pen-tested?",
+"At least annually and after major changes, based on risk."
+]
+}
+],
+[
+"Why AppSec",
+"Why application security?",
+"**Why they ask:** motivation.\n\n**Answer:**\n\"I like working with developers to prevent problems instead of cleaning up after breaches. AppSec combines coding, design and risk thinking, and improving how teams build software has a big impact.\"\n\nTip: Show developer empathy.",
+"B",
+"E",
+null,
+{
+"f": [
+"What's a recent AppSec trend you follow?",
+"Software supply chain security and AI-generated code risks."
+]
+}
+]
+]);

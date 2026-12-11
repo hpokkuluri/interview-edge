@@ -14,3 +14,162 @@ QB["sec-ir"] = (QB["sec-ir"] || []).concat([
 ["Behavioral", "Tell me about a high-pressure situation and how you kept a clear head.", "**Why they ask:** IR is defined by pressure, and composure drives good decisions.\n\n**Answer:**\n\"I'd describe a real incident where the pressure was high and information was incomplete, and emphasize how I managed myself and the process. The key habits: fall back on the methodology rather than reacting ad hoc, because structure is what keeps you from skipping containment or jumping to conclusions; separate what I actually know from what I'm guessing; and prioritize — contain the active damage first, investigate thoroughly second. I delegate clearly if there's a team, keep the timeline updated, and communicate calmly so I'm not amplifying panic around me. I also know when to pause and think for thirty seconds rather than act on adrenaline, and when to call for help or escalate. The attackers want defenders to be rushed and sloppy; staying methodical under pressure is genuinely the skill.\"\n\nTip: Lean on methodology, separate fact from hypothesis, contain first then investigate, communicate calmly, know when to escalate.", "B", "S", null, {"t":0,"f":["How do you avoid tunnel vision during a stressful incident?","By sticking to the structured process, periodically stepping back to re-scope rather than fixating on one host, and using a second analyst or checklist to challenge assumptions I might be locked onto."]}],
 ["Why", "Why incident response and forensics specifically, and what makes someone good at it?", "**Why they ask:** they want durable motivation for a demanding, on-call discipline.\n\n**Answer:**\n\"I'm drawn to IR because it's the sharp end of security — it's investigative, puzzle-driven work where you reconstruct what really happened from fragments of evidence, under real stakes and time pressure. I like that it rewards both technical depth and clear thinking, and that a good investigation materially reduces harm and makes the whole organization more resilient. What makes someone good at it is a mix: deep curiosity to keep digging until the story is complete, methodical discipline so you don't cut corners, calm under pressure, strong documentation habits, and the honesty to say 'I don't know yet' instead of guessing. I'm realistic that it can mean being on call and handling bad days, but that's exactly when the work matters most. I want to keep deepening my forensic and detection skills and be someone a team trusts in a crisis.\"\n\nTip: Connect investigative, high-stakes work to your strengths: curiosity, methodical discipline, composure, documentation, and honesty.", "B", "M", null, {"t":0,"f":["What's the hardest part of IR for you?","The on-call unpredictability and the need to stay rigorous on a long, stressful incident when you're tired — maintaining the discipline not to cut corners late in a response is where it's genuinely tested."]}]
 ]);
+
+// Incident Response — part 2
+QB["sec-ir"] = (QB["sec-ir"] || []).concat([
+[
+"IR Lifecycle",
+"Walk me through the incident response lifecycle.",
+"**Why they ask:** framework knowledge.\n\n**Answer:**\n\"Following NIST: preparation, detection and analysis, containment, eradication and recovery, and post-incident activity. Preparation — playbooks, logging, contacts — decides how well the rest goes.\"\n\nTip: Preparation is everything.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Which phase is most often skipped?",
+"Post-incident lessons learned."
+]
+}
+],
+[
+"Ransomware",
+"How would you respond to a ransomware incident?",
+"**Why they ask:** common scenario.\n\n**Answer:**\n\"Isolate affected systems quickly, preserve evidence, identify the strain and entry point, check backups, assess data exfiltration, involve legal, leadership and possibly law enforcement, and restore from clean backups after eradication. Communication is coordinated through the incident commander.\"\n\nTip: Isolate, preserve, assess exfiltration.",
+"D",
+"S",
+null,
+{
+"f": [
+"Should you pay the ransom?",
+"It's a business and legal decision; payment doesn't guarantee recovery and may have sanctions risk."
+]
+}
+],
+[
+"Triage",
+"How do you triage an alert in the SIEM?",
+"**Why they ask:** daily work.\n\n**Answer:**\n\"Check the alert details, enrich with context like asset criticality and user, look for related events, decide if it's a true positive, and escalate with a clear summary. Document decisions to tune rules.\"\n\nTip: Enrich and document.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a false positive rate problem?",
+"Too many false alerts cause fatigue and missed real threats."
+]
+}
+],
+[
+"Forensics",
+"How do you preserve evidence during an incident?",
+"**Why they ask:** forensics.\n\n**Answer:**\n\"Capture memory and disk images before shutting down where possible, record hashes, keep chain of custody, and collect logs centrally. Containment actions should be balanced against evidence loss.\"\n\nTip: Memory before shutdown.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why capture memory?",
+"Some malware lives only in memory and disappears on reboot."
+]
+}
+],
+[
+"Communication",
+"How do you communicate during a major incident?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Set an incident commander, a regular update cadence, a single source of truth, and tailored messages for executives, technical teams and legal. Be factual and clear about what's known and unknown.\"\n\nTip: Known versus unknown.",
+"B",
+"M",
+null,
+{
+"f": [
+"When do you involve legal?",
+"Early, especially if personal data or regulatory notification may be involved."
+]
+}
+],
+[
+"Playbooks",
+"What makes a good IR playbook?",
+"**Why they ask:** preparation.\n\n**Answer:**\n\"Clear triggers, roles, step-by-step actions, decision points, contacts and communication templates. Playbooks are tested with tabletop exercises and updated after incidents.\"\n\nTip: Test with tabletops.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a tabletop exercise?",
+"A discussion-based simulation of an incident to test plans and roles."
+]
+}
+],
+[
+"Cloud IR",
+"How is incident response different in the cloud?",
+"**Why they ask:** modern environments.\n\n**Answer:**\n\"Logs come from cloud services like CloudTrail; resources are short-lived so snapshots matter; identity is the main attack path; and the shared responsibility model decides what the provider covers. Automation helps isolate resources quickly.\"\n\nTip: Identity is the perimeter.",
+"D",
+"M",
+null,
+{
+"f": [
+"How do you isolate a compromised cloud VM?",
+"Change its security group to block traffic and snapshot disks for analysis."
+]
+}
+],
+[
+"BEC",
+"How do you investigate a business email compromise?",
+"**Why they ask:** common incident.\n\n**Answer:**\n\"Check mailbox rules, sign-in logs for unusual locations, MFA changes and OAuth apps; reset credentials and revoke sessions; find what emails were sent or read; and work with finance on any fraudulent payments.\"\n\nTip: Check forwarding rules.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a common BEC indicator?",
+"New inbox rules forwarding or hiding emails."
+]
+}
+],
+[
+"Metrics",
+"Which IR metrics do you track?",
+"**Why they ask:** performance.\n\n**Answer:**\n\"Mean time to detect, mean time to respond and contain, number of incidents by type, false positive rates and recurring root causes.\"\n\nTip: MTTD and MTTR.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you reduce MTTD?",
+"Better logging coverage, tuned detections and threat hunting."
+]
+}
+],
+[
+"Lessons Learned",
+"How do you run a post-incident review?",
+"**Why they ask:** improvement.\n\n**Answer:**\n\"Blameless discussion of the timeline, what worked, what didn't, root cause, and concrete actions with owners and dates. Track actions to completion.\"\n\nTip: Blameless with owners.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why blameless?",
+"People share facts openly, which reveals real system gaps."
+]
+}
+],
+[
+"Why IR",
+"Why incident response?",
+"**Why they ask:** motivation.\n\n**Answer:**\n\"I like high-pressure problem solving and protecting the organization when it matters most. Every incident teaches something, and improving defenses afterwards is rewarding.\"\n\nTip: Show calm under pressure.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you avoid burnout in IR?",
+"Rotations, good handoffs and time off after major incidents."
+]
+}
+]
+]);
