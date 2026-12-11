@@ -16,3 +16,78 @@ QB["hc-slp"] = (QB["hc-slp"] || []).concat([
 ["Role", "Why do you want to work in this setting specifically?", "**Why they ask:** fit matters — a school, a hospital and a SNF are very different jobs.\n\n**Answer:**\n\"I'd tailor this to the specific role, but honestly: I'm drawn to this setting because of the population and the kind of impact. In a medical setting, I value the acuity and the teamwork around swallowing and neuro recovery, and being part of someone regaining basic function. In a school, I value building long-term relationships with kids and tying communication to their learning and confidence. I want to be clear-eyed about the realities too — caseload size, documentation, productivity expectations — because loving the work means managing those well. What I look for is a place where quality of care and reasonable caseloads are respected, so I can actually do right by each patient.\"\n\nTip: match your answer to the actual setting and show you understand its realities, including caseload and documentation pressures.", "B", "E", null, {"f":["How do you handle a large caseload without cutting quality?","Group where clinically appropriate, use efficient data collection, prioritize by need, build in classroom or caregiver support, and advocate when a caseload genuinely threatens care."]}],
 ["Clinical", "How do you keep up your competence and licensure over a career?", "**Why they ask:** they want someone who treats competence as ongoing, not a one-time credential.\n\n**Answer:**\n\"I maintain my certification and state license, which require continuing education, and I treat that as more than box-checking — I target CE in the areas I actually practice and in emerging evidence. I read current literature, consult with colleagues and mentors on tough cases, and I'm willing to say 'this is outside my current competence' and either get trained or refer. Scope of practice is broad, but being licensed in a scope isn't the same as being competent in every corner of it, so I build skills deliberately before taking on something new, like a new instrumental swallow procedure. Supervising or mentoring others also keeps me sharp. The field changes, and staying current is part of the ethical obligation.\"\n\nTip: distinguishing 'in my scope' from 'within my competence' is an ethically sophisticated point.", "B", "M", null, {"f":["What would you do if asked to do something outside your competence?","Be honest, decline to do it unsupervised, seek training or mentorship, or refer to a qualified colleague — patient safety and ethics come before pride."]}]
 ]);
+
+// hc-slp — deepen
+QB["hc-slp"] = (QB["hc-slp"] || []).concat([
+[
+"Evaluation",
+"How do you evaluate speech and language?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Case history, standardized tests, language samples, oral motor exam and observation, then diagnosis and goals.\"\n\nTip: Standardized plus informal.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a language sample?",
+"Recording natural speech to analyze language skills."
+]
+}
+],
+[
+"Swallowing",
+"How do you assess swallowing?",
+"**Why they ask:** dysphagia.\n\n**Answer:**\n\"Bedside swallow evaluation, then instrumental studies like videofluoroscopy or FEES if needed, and diet recommendations.\"\n\nTip: Instrumental studies.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is aspiration?",
+"Food or liquid entering the airway."
+]
+}
+],
+[
+"Schools",
+"How do you work in schools?",
+"**Why they ask:** educational setting.\n\n**Answer:**\n\"IEP goals, collaboration with teachers and families, therapy in classrooms or pull-out sessions and progress reports.\"\n\nTip: IEP goals.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is an IEP?",
+"An individualized education program for students with disabilities."
+]
+}
+],
+[
+"AAC",
+"When do you use AAC?",
+"**Why they ask:** communication devices.\n\n**Answer:**\n\"For people who can't rely on speech, using devices or picture systems to communicate.\"\n\nTip: Communication access.",
+"D",
+"M",
+null,
+{
+"f": [
+"Does AAC stop speech development?",
+"No, research shows it often supports speech."
+]
+}
+],
+[
+"Families",
+"How do you involve families in therapy?",
+"**Why they ask:** carryover.\n\n**Answer:**\n\"Teach strategies, give home activities and share progress regularly.\"\n\nTip: Home practice.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is carryover important?",
+"Skills must be used outside therapy to make real progress."
+]
+}
+]
+]);

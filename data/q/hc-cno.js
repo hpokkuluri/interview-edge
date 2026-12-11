@@ -16,3 +16,78 @@ QB["hc-cno"] = (QB["hc-cno"] || []).concat([
 ["Behavioral", "Tell me about a major change or improvement you led across nursing.", "**Why they ask:** they want evidence of real executive-level leadership and results.\n\n**Answer:**\n\"I'd describe it concretely: the problem — say a quality indicator, a staffing crisis, or a culture issue — the strategy I set, how I built buy-in with nursing leaders and frontline staff, the specific actions and how I used data to drive and track it, and the measurable outcome over time. I'd be honest about the resistance I faced and how I worked through it, because change at this scale is never clean. The structure is situation, approach, how I led people through it, results, and lessons. What I'd want to convey is that I can set direction, align a large workforce, partner across the organization, and deliver durable improvement in outcomes or workforce — and that I did it by bringing people along, not by edict.\"\n\nTip: Situation → strategy → leading people and using data → measurable, durable outcome → honest lessons on resistance.", "B", "S", null, {"f":["How do you lead change across a large, skeptical workforce?","Involve leaders and frontline nurses early, connect it to patient care, communicate the why repeatedly, and show quick visible wins to build trust."]}],
 ["Closing", "Why do you want to be a CNO, and what makes someone effective in the role?", "**Why they ask:** motivation and fit for a demanding executive leadership role.\n\n**Answer:**\n\"I want to shape nursing care at a scale where I can improve outcomes and the work life of nurses across an organization, not just one unit. An effective CNO blends real clinical credibility — nurses have to trust that you understand their reality — with business and strategic acumen to be a true executive peer. You need to be a strong, visible advocate for nursing and patients while making hard resource tradeoffs responsibly; data-driven but deeply people-centered; and resilient, because you're holding safety, cost, and workforce pressures at once. The best CNOs stay connected to the bedside reality while operating at the executive table, and they build leaders and culture that outlast them. That combination of clinical heart and executive discipline is exactly what draws me to it.\"\n\nTip: Pitch clinical credibility plus executive acumen, fierce advocacy balanced with responsible stewardship, people-centered and resilient.", "B", "S", null, {"f":["What's the hardest tension in the CNO role?","Holding patient safety and nurse wellbeing against financial pressure — making the case for safe staffing when budgets push the other way."]}]
 ]);
+
+// hc-cno — deepen
+QB["hc-cno"] = (QB["hc-cno"] || []).concat([
+[
+"Staffing",
+"How do you address nurse staffing shortages?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Data-driven staffing models, retention programs, flexible scheduling, float pools, partnerships with schools, and careful use of agency staff while controlling cost.\"\n\nTip: Retention first.",
+"D",
+"X",
+null,
+{
+"t": 1,
+"f": [
+"What drives nurse turnover?",
+"Workload, scheduling, manager relationships and burnout."
+]
+}
+],
+[
+"Quality",
+"How do you improve nursing quality outcomes?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Focus on nurse-sensitive indicators like falls, pressure injuries and CAUTI, use evidence-based bundles, unit dashboards and shared governance.\"\n\nTip: Nurse-sensitive indicators.",
+"B",
+"X",
+null,
+{
+"f": [
+"What is shared governance?",
+"Nurses participating in decisions about practice and standards."
+]
+}
+],
+[
+"Magnet",
+"What does Magnet recognition involve?",
+"**Why they ask:** excellence.\n\n**Answer:**\n\"ANCC's program recognizing nursing excellence through transformational leadership, structural empowerment, exemplary practice, new knowledge and outcomes.\"\n\nTip: Five components.",
+"D",
+"X",
+null,
+{
+"f": [
+"Why pursue Magnet?",
+"It's linked to better outcomes and nurse retention."
+]
+}
+],
+[
+"Budget",
+"How do you manage the nursing budget?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Track hours per patient day, overtime, agency use and supply costs against targets, and partner with finance on forecasts.\"\n\nTip: Hours per patient day.",
+"B",
+"X",
+null,
+{
+"f": [
+"What is HPPD?",
+"Hours per patient day, a key nursing productivity measure."
+]
+}
+],
+[
+"Culture",
+"How do you build a just culture?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Distinguish human error, at-risk behavior and reckless behavior, encourage reporting, focus on system fixes and fair accountability.\"\n\nTip: Fair accountability.",
+"B",
+"X",
+null,
+{
+"f": [
+"What is a just culture?",
+"A culture balancing learning from errors with accountability."
+]
+}
+]
+]);

@@ -14,3 +14,78 @@ QB["hc-practice-mgr"] = (QB["hc-practice-mgr"] || []).concat([
 ["Operations", "How do you handle credentialing, contracts, and payer relationships?", "**Why they ask:** these directly affect the practice's revenue and operations.\n\n**Answer:**\n\"I manage provider credentialing and enrollment with payers — a slow, detail-heavy process where delays mean a provider can't bill, directly costing revenue — so I track it proactively and stay ahead of re-credentialing deadlines. I understand the payer contracts (reimbursement rates, terms), monitor whether we're being paid per contract, and manage the relationships. I also handle facility licensing and provider license renewals. Getting credentialing done promptly, understanding the contracts, and ensuring payers pay what they agreed are unglamorous but financially critical operational responsibilities — a lapsed credential or an unmonitored underpayment quietly costs the practice real money.\"\n\nTip: Proactive credentialing/enrollment, understand payer contracts, verify correct payment, track license renewals.", "D", "M", null, {"f":["Why is timely credentialing financially critical?","An unenrolled or uncredentialed provider can't bill payers, so delays mean the practice can't collect for that provider's services — proactive tracking prevents that lost revenue."]}],
 ["Closing", "Why medical practice management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like running the whole operation — the mix of people leadership, finance, compliance, operations, and technology — and doing it in healthcare, where good management directly enables good patient care. It's satisfying to make a practice run smoothly, financially healthy, and a good place for staff and patients, and to solve the constant operational puzzles. I value supporting clinicians so they can focus on patients, and the tangible impact of a well-run practice on everyone it touches. The breadth of the role and the healthcare mission are what draw me.\"\n\nTip: Operational breadth, healthcare mission, enabling good care through good management.", "B", "E", null, {"f":["Where do you want to grow?","Toward managing a larger or multi-site practice, administrator roles, or healthcare operations leadership — tailor to your stage and ambitions."]}]
 ]);
+
+// hc-practice-mgr — deepen
+QB["hc-practice-mgr"] = (QB["hc-practice-mgr"] || []).concat([
+[
+"Revenue Cycle",
+"How do you manage a practice's revenue cycle?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Verify insurance before visits, capture charges accurately, code correctly, submit clean claims quickly, work denials and collect patient balances.\"\n\nTip: Clean claims.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a clean claim rate?",
+"Percentage of claims paid without rework."
+]
+}
+],
+[
+"Scheduling",
+"How do you optimize scheduling?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Templates by visit type, reminders to reduce no-shows, open access slots and monitoring utilization.\"\n\nTip: Reduce no-shows.",
+"B",
+"E",
+null,
+{
+"f": [
+"What reduces no-shows?",
+"Text reminders and easy rescheduling."
+]
+}
+],
+[
+"Staff",
+"How do you manage front office staff?",
+"**Why they ask:** people.\n\n**Answer:**\n\"Clear roles and scripts, training, performance metrics and recognition.\"\n\nTip: Scripts.",
+"B",
+"E",
+null,
+{
+"f": [
+"Which front office metrics matter?",
+"Check-in time, collection at time of service and errors."
+]
+}
+],
+[
+"Patient Experience",
+"How do you improve patient experience?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Shorter wait times, clear communication, easy access, feedback surveys and acting on results.\"\n\nTip: Act on feedback.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is CAHPS?",
+"Standard patient experience surveys."
+]
+}
+],
+[
+"Compliance",
+"What compliance areas does a practice manager oversee?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"HIPAA privacy and security, OSHA, billing compliance, licensing and credentialing.\"\n\nTip: Credentialing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is credentialing?",
+"Verifying providers' qualifications and enrolling them with payers."
+]
+}
+]
+]);

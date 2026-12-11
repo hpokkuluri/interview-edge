@@ -14,3 +14,78 @@ QB["hc-pharmtech"] = (QB["hc-pharmtech"] || []).concat([
 ["Growth", "How do you stay current and advance as a pharmacy technician?", "**Why they ask:** the field has certification, continuing education, and specialization paths.\n\n**Answer:**\n\"I keep my certification current with continuing education, and I stay on top of changes — new drugs, new regulations, formulary and insurance changes, and updated procedures. I pay attention to learning the clinical 'why' behind the medications I handle even though I don't make clinical decisions, because understanding them makes me more accurate and useful. There are real growth paths: becoming certified in sterile compounding, specializing in areas like oncology or chemotherapy compounding, moving into inventory or buyer roles, pharmacy informatics, or a lead/supervisor technician role. Some techs use the experience as a step toward pharmacy school. I'd want to get strong at the fundamentals here first, then take on more responsibility as I earn it. The field keeps changing, so staying curious and certified is how I stay valuable.\"\n\nTip: Maintain certification/CE, learn the clinical 'why,' and pursue specialization (sterile, oncology, informatics, lead tech).", "B", "E", null, {"t":0,"f":["What's an example of a technician specialization?","Sterile compounding (IV admixtures) or oncology/chemo compounding — these require extra training and certification and carry more responsibility and usually better pay than general retail filling."]}],
 ["Why", "Why do you want to work as a pharmacy technician?", "**Why they ask:** they want to gauge genuine interest and whether you'll be reliable.\n\n**Answer:**\n\"I like that it's detail-oriented healthcare work where accuracy directly protects people — getting the right medication to the right patient matters, and I take pride in doing that precisely. I enjoy the mix of hands-on tasks, problem-solving the insurance and workflow puzzles, and real interaction with patients, many of whom are stressed or unwell and appreciate being treated well. I'm reliable and I work cleanly under pressure, which is exactly what a busy pharmacy needs. I also see it as meaningful work with room to grow — into compounding or a lead role — so it's not a stopgap for me. I'd want to learn your systems and workflow quickly, be accurate from day one, and be someone the pharmacist trusts to hand them a clean fill. The combination of precision, people, and real impact is what draws me.\"\n\nTip: Connect accuracy and patient impact to your strengths, show reliability, and signal you'll stay and grow.", "B", "E", null, {"t":0,"f":["What part of the job do you think is hardest?","Staying perfectly accurate at high volume while being pulled between the counter, the phone, and filling — that constant context-switching is where errors creep in, so protecting accuracy under that pressure is the real discipline."]}]
 ]);
+
+// hc-pharmtech — deepen
+QB["hc-pharmtech"] = (QB["hc-pharmtech"] || []).concat([
+[
+"Accuracy",
+"How do you prevent dispensing errors?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Check prescriptions carefully, scan barcodes, verify NDC numbers, separate look-alike drugs, and ask the pharmacist when unsure.\"\n\nTip: Barcode scanning.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is an NDC?",
+"National Drug Code identifying a drug product."
+]
+}
+],
+[
+"Insurance",
+"How do you handle a rejected insurance claim?",
+"**Why they ask:** customer service.\n\n**Answer:**\n\"Read the rejection code, fix data errors, check for prior authorization needs or alternatives, and inform the patient.\"\n\nTip: Rejection codes.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a prior authorization?",
+"Insurer approval needed before covering certain drugs."
+]
+}
+],
+[
+"Compounding",
+"What do you know about sterile compounding?",
+"**Why they ask:** specialty.\n\n**Answer:**\n\"USP 797 rules on clean rooms, aseptic technique, garbing and beyond-use dates to keep preparations sterile.\"\n\nTip: USP 797.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a beyond-use date?",
+"The date after which a compounded product shouldn't be used."
+]
+}
+],
+[
+"Inventory",
+"How do you manage pharmacy inventory?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Track par levels, rotate stock, check expirations, handle returns and control substances counts.\"\n\nTip: Par levels.",
+"B",
+"E",
+null,
+{
+"f": [
+"What happens to expired drugs?",
+"They're removed and returned or disposed of properly."
+]
+}
+],
+[
+"Customer",
+"How do you handle a frustrated patient waiting for a prescription?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Acknowledge the wait, explain the delay honestly and give a realistic time.\"\n\nTip: Honest updates.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if the delay is due to insurance?",
+"Explain options like paying cash or waiting for approval."
+]
+}
+]
+]);

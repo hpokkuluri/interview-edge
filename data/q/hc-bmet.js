@@ -16,3 +16,78 @@ QB["hc-bmet"] = (QB["hc-bmet"] || []).concat([
 ["Patient Interaction", "How do you work safely and professionally in active patient-care areas?", "**Why they ask:** BMETs service equipment in and around patients, often in stressful settings.\n\n**Answer:**\n\"I'm a guest in a clinical space, so I work around patient care, not through it. I practice hand hygiene and follow isolation precautions and PPE just like clinical staff, because I'm moving between rooms and can carry pathogens on hands and equipment. I coordinate with the nurse before touching anything attached to a patient — I'll never disconnect a monitor or pump from someone without the clinician's knowledge. I'm mindful of privacy and of not alarming patients or families, and I keep my work area safe — no trip hazards, cables managed. If a device is in use and can't be safely serviced now, I schedule it rather than force it. Essentially I treat the clinical team's priorities as the priority and make my presence as low-friction and safe as possible.\"\n\nTip: Work around patient care as a guest — hand hygiene, isolation precautions and PPE, coordinate with the nurse before touching anything on a patient, protect privacy, manage trip hazards, and schedule service rather than forcing it on an in-use device.", "B", "E", null, {"f":["Why never disconnect a device from a patient without telling the nurse?","Because the device may be actively monitoring or treating the patient, and an unexpected disconnection can trigger alarms, lose data, or interrupt therapy — the clinician needs to know and may need to manage the patient first."]}],
 ["Closing", "Why did you choose this field, and what makes someone a strong BMET?", "**Why they ask:** motivation and fit for a precise, safety-critical, hands-on role.\n\n**Answer:**\n\"I like that it combines real hands-on technical work — electronics, mechanics, software, networking — with a direct line to patient safety, without needing to be the clinician. Fixing a monitor or verifying an infusion pump isn't abstract; it's making sure a device that touches a patient actually works. The best BMETs are methodical troubleshooters, meticulous and honest in their testing and documentation, calm and professional in clinical areas, and lifelong learners, because the technology keeps changing — networking and cybersecurity are now part of a job that used to be mostly analog electronics. Above all it takes integrity: the willingness to fail a device and pull it from service when it doesn't meet spec, even when it's inconvenient, because the sticker I put on it is a promise that it's safe. That responsibility is what makes the work matter to me.\"\n\nTip: It blends hands-on multi-disciplinary tech with direct patient-safety impact — rewarding methodical troubleshooting, meticulous honest testing and documentation, professionalism in clinical areas, continuous learning (now including cybersecurity), and the integrity to pull a device that fails spec.", "B", "E", null, {"f":["What's the hardest part of the job?","Often the judgment calls under pressure — deciding a borderline or intermittent device is unsafe and removing it from service despite clinical pushback, and triaging a heavy workload by true patient risk rather than by what's loudest."]}]
 ]);
+
+// hc-bmet — deepen
+QB["hc-bmet"] = (QB["hc-bmet"] || []).concat([
+[
+"PM",
+"How do you manage preventive maintenance of medical equipment?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Follow manufacturer schedules and risk-based programs, track in the CMMS, and document electrical safety and performance tests.\"\n\nTip: Risk-based.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an electrical safety test?",
+"Checks for leakage current and grounding on medical devices."
+]
+}
+],
+[
+"Repairs",
+"How do you troubleshoot an infusion pump?",
+"**Why they ask:** troubleshooting.\n\n**Answer:**\n\"Check error logs, test sensors and occlusion detection, calibrate per service manual, and test before returning to service.\"\n\nTip: Test before return.",
+"B",
+"M",
+null,
+{
+"f": [
+"What happens after a repair?",
+"Performance verification and documentation."
+]
+}
+],
+[
+"Recalls",
+"How do you handle equipment recalls?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Identify affected devices, remove or fix per instructions, notify users and document actions.\"\n\nTip: Find all affected units.",
+"B",
+"M",
+null,
+{
+"f": [
+"Where do recalls come from?",
+"FDA notices and manufacturers."
+]
+}
+],
+[
+"Cybersecurity",
+"Why does medical device cybersecurity matter?",
+"**Why they ask:** modern risk.\n\n**Answer:**\n\"Networked devices can be attacked, risking patient safety and data. Work with IT on patching, segmentation and inventory.\"\n\nTip: Network segmentation.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is an SBOM for devices?",
+"A list of software components used in a device."
+]
+}
+],
+[
+"Users",
+"How do you train clinicians on equipment?",
+"**Why they ask:** training.\n\n**Answer:**\n\"Short hands-on sessions, quick guides and follow-up on common user errors.\"\n\nTip: Hands-on.",
+"B",
+"E",
+null,
+{
+"f": [
+"What causes many equipment tickets?",
+"User errors that training can reduce."
+]
+}
+]
+]);
