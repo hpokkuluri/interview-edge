@@ -175,7 +175,9 @@ window.CATALOG = [
       { id: 'fa-ctrl', title: 'Accounting Manager / Controller', level: 'Manager → Controller', blurb: 'Close leadership, reporting, controls, audit, policies, team.' },
       { id: 'fa-secrep', title: 'SEC Reporting / Technical Accounting Manager', level: 'Manager → Senior', blurb: '10-K/10-Q filings, EDGAR, technical accounting memos (ASC), ASC 606/842/805, EPS, non-GAAP, SOX/ICFR, auditor coordination.' },
       { id: 'fa-grant', title: 'Grant / Fund Accountant (Nonprofit & Government)', level: 'Entry → Senior', blurb: 'Fund accounting, donor-restricted net assets (ASC 958), Uniform Guidance (2 CFR 200), allowable and indirect costs, time and effort, drawdowns and SF-425 reporting, match, Single Audit, grant closeout.' },
-      { id: 'fa-sysanalyst', title: 'Financial Systems Analyst', level: 'Mid → Senior', blurb: 'ERP finance modules, chart of accounts design, close automation and reconciliations, system integrations and mapping, SOX controls and segregation of duties, financial reporting, implementations and data migration, troubleshooting.' }
+      { id: 'fa-sysanalyst', title: 'Financial Systems Analyst', level: 'Mid → Senior', blurb: 'ERP finance modules, chart of accounts design, close automation and reconciliations, system integrations and mapping, SOX controls and segregation of duties, financial reporting, implementations and data migration, troubleshooting.' },
+      { id: 'fa-paymentsops', title: 'Payments Operations Specialist', level: 'Entry → Mid', blurb: 'Moving and reconciling money across rails — ACH/NACHA and returns, wires and BEC fraud controls, cards/interchange/chargebacks, instant payments (RTP/FedNow), settlement and reconciliation, fraud prevention, and OFAC/AML/PCI compliance.' },
+      { id: 'fa-billing', title: 'Billing / Invoicing Manager', level: 'Mid → Senior', blurb: 'The invoicing engine of order-to-cash — billing accuracy and revenue leakage, billing models (recurring/usage/milestone), the revenue-recognition handoff (ASC 606/deferred revenue), disputes and short-pays, DSO, billing systems and migrations, and controls over credits and adjustments.' }
     ]
   },
   {
@@ -747,7 +749,9 @@ window.CATALOG = [
       { id: 'hs-appraiser', title: 'Real Estate Appraiser', level: 'Entry → Senior', blurb: 'Three approaches to value, USPAP, comparable selection and adjustments, highest and best use, GLA/ANSI measurement, cost and income approaches, reconciliation, appraiser independence, URAR forms and licensure.' },
       { id: 'hs-lp', title: 'Loss Prevention / Asset Protection Manager', level: 'Mid → Senior', blurb: 'Shrink reduction, internal vs external theft, investigations and interviews, organized retail crime, CCTV/EAS, inventory audits, safety, use of force and detention law, metrics.' },
       { id: 'hs-revmgr', title: 'Hotel Revenue Manager', level: 'Mid → Senior', blurb: 'ADR, occupancy and RevPAR, TRevPAR/GOPPAR, demand forecasting and booking pace, dynamic pricing and rate fences, distribution and OTA mix, overbooking, segmentation and displacement, comp-set/STR benchmarking, length-of-stay controls and RMS tools.' },
-      { id: 'hs-exechousekeeper', title: 'Executive Housekeeper / Director of Housekeeping', level: 'Mid → Senior', blurb: 'Running the housekeeping operation — scheduling labor to occupancy, cleanliness standards and inspection, linen/supply par levels, front-desk room-status coordination, safety, team leadership and retention, and the department budget.' }
+      { id: 'hs-exechousekeeper', title: 'Executive Housekeeper / Director of Housekeeping', level: 'Mid → Senior', blurb: 'Running the housekeeping operation — scheduling labor to occupancy, cleanliness standards and inspection, linen/supply par levels, front-desk room-status coordination, safety, team leadership and retention, and the department budget.' },
+      { id: 'hs-fnb', title: 'Food & Beverage Director', level: 'Mid → Senior', blurb: 'Multi-outlet F&B P&L leadership — food and beverage cost and pour cost, menu engineering, labor and prime cost, banquets and BEOs, responsible alcohol service and liability, purchasing, service standards across outlets, metrics and team leadership.' },
+      { id: 'hs-clubmgr', title: 'Private Club / Golf Club General Manager', level: 'Senior', blurb: 'Running a member-owned club — board and committee governance (GM/COO model), membership growth and retention, club finances (operating, dues, capital reserves), golf/F&B/events and amenities through department heads, member experience, compliance, and seasonal staffing.' }
     ]
   },
   {
@@ -784,7 +788,9 @@ window.CATALOG = [
       { id: 'tl-rail', title: 'Railroad Conductor / Engineer', level: 'Entry → Senior', blurb: 'Operations, signals, safety rules, switching, communication, compliance.' },
       { id: 'tl-logcoord', title: 'Transportation / Logistics Coordinator', level: 'Entry → Mid', blurb: 'Scheduling, carriers, freight, tracking, problems, documentation.' },
       { id: 'tl-marine', title: 'Marine / Ship Captain (Merchant Mariner)', level: 'Mid → Senior', blurb: 'COLREGs, ECDIS/radar, BRM, SOLAS/MARPOL/STCW, stability (GM), emergencies.' },
-      { id: 'tl-marineeng', title: "Marine Engineer / Ship's Engineer", level: 'Mid → Senior', blurb: 'Propulsion, auxiliaries, watchkeeping, MARPOL/OWS, blackout recovery, planned maintenance.' }
+      { id: 'tl-marineeng', title: "Marine Engineer / Ship's Engineer", level: 'Mid → Senior', blurb: 'Propulsion, auxiliaries, watchkeeping, MARPOL/OWS, blackout recovery, planned maintenance.' },
+      { id: 'trn-avionics', title: 'Avionics Technician', level: 'Entry → Senior', blurb: "Aircraft electrical and electronic systems — comm/nav/surveillance (ADS-B), flight instruments and autopilots, systematic troubleshooting, EWIS wiring practices, 91.411/91.413 certifications, ESD handling, EMI/bonding, installations (TSO/STC), documentation and return to service." },
+      { id: 'trn-loadplanner', title: 'Transportation / Load Planner', level: 'Entry → Mid', blurb: 'Network optimization of freight — cost vs service trade-offs, consolidation and LTL vs truckload, mode selection (intermodal), capacity and routing guides, driver hours-of-service, load building (weight/cube/axle), backhauls and deadhead, TMS, and cost-per-mile/OTIF metrics.' }
     ]
   }
 ];

@@ -288,17 +288,17 @@ Government & Public Sector (field `gov`) — cube `gov-core`:
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 - [x] hs-exechousekeeper — Executive Housekeeper / Director of Housekeeping — 2026-12-09 (built — running the housekeeping operation: scheduling labor to occupancy, cleanliness standards and inspection, linen/supply par levels, front-desk room-status coordination, safety/bloodborne, team leadership and retention, deep-clean rotation, department budget/cost-per-occupied-room — see Done)
-- [ ] hs-fnb — Food & Beverage Director (outlets and banquets, menu and cost controls, labor, compliance and alcohol service, guest experience, P&L)
-- [ ] hs-clubmgr — Private Club / Golf Club General Manager (membership, F&B and events, board/committee relations, budgets, amenities, member experience)
+- [x] hs-fnb — Food & Beverage Director — 2026-12-11 (built — distinct from `hs-restaurant`/`hs-chef`/`hs-event`: multi-outlet F&B P&L, food/beverage cost and pour control, menu engineering, banquets/BEOs, responsible alcohol service, purchasing, metrics — see Done)
+- [x] hs-clubmgr — Private Club / Golf Club General Manager — 2026-12-11 (built — member-owned club: GM/COO governance with board and committees, membership retention, club finances and capital reserves, amenities through dept heads, member experience, seasonal staffing — see Done)
 
 Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
-- [ ] trn-dispatcher — Truck / Fleet Dispatcher (load assignment and routing, HOS/ELD compliance, driver communication, exceptions, on-time and cost)
-- [ ] trn-avionics — Avionics Technician (aircraft electrical/electronic systems, troubleshooting, FAA regs and documentation, EWIS, testing, airworthiness)
-- [ ] trn-loadplanner — Transportation / Load Planner (network optimization, consolidation, mode selection, capacity, cost per mile, TMS)
+- [x] trn-dispatcher — Truck / Fleet Dispatcher — skipped: semantic duplicate of existing `tl-dispatch` "Dispatcher" (and overlaps `tl-fleet` "Fleet Manager") — load assignment, driver communication, exceptions, on-time/cost, confirmed 2026-12-11
+- [x] trn-avionics — Avionics Technician — 2026-12-11 (built — distinct from `tl-avmaint` general A&P maintenance: aircraft electrical/electronic systems — comm/nav/surveillance/ADS-B, systematic troubleshooting, EWIS wiring, 91.411/91.413 recurring certs, ESD/EMI/bonding, TSO/STC installs, documentation and return to service — see Done)
+- [x] trn-loadplanner — Transportation / Load Planner — 2026-12-11 (built — distinct from `tl-logcoord` coordinator and `tl-dispatch`: analytical network optimization — cost vs service, consolidation and LTL-vs-TL, mode selection/intermodal, routing guides and capacity, driver HOS, load building (weight/cube/axle), backhauls/deadhead, TMS, cost-per-mile/OTIF — see Done)
 
 Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
-- [ ] fa-paymentsops — Payments Operations Specialist (ACH/wire/card rails, settlement and reconciliation, chargebacks/disputes, fraud controls, NACHA) — verify vs `bk-*`
-- [ ] fa-billing — Billing / Invoicing Manager (order-to-cash, invoicing accuracy, revenue recognition handoff, AR aging, disputes, systems)
+- [x] fa-paymentsops — Payments Operations Specialist — 2026-12-11 (built — placed in `accops`; distinct from `bk-*` lending/advisory: payment rails (ACH/NACHA/returns, wires and BEC fraud controls, cards/interchange/chargebacks, RTP/FedNow), settlement and reconciliation, fraud prevention, OFAC/AML/PCI compliance — see Done)
+- [x] fa-billing — Billing / Invoicing Manager — 2026-12-11 (built — placed in `accops`; distinct from `fa-ar` AR/collections: the invoicing side of order-to-cash — billing accuracy and revenue leakage, billing models, ASC 606 rev-rec handoff and deferred revenue, disputes/short-pays, DSO, billing systems and migrations, controls over credits — see Done)
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 - [x] en-geotech — Geotechnical Engineer — skipped: already built and in catalog/src (Done 2026-11-18), duplicate queue entry, confirmed 2026-12-09
@@ -566,6 +566,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] hs-fnb — Food & Beverage Director — 2026-12-11 (placed in `hosp-core` cube; distinct from `hs-restaurant`/`hs-chef`/`hs-event` — multi-outlet F&B P&L leadership, cost/pour control, menu engineering, banquets/BEOs, responsible alcohol service)
+- [x] hs-clubmgr — Private Club / Golf Club General Manager — 2026-12-11 (placed in `hosp-core` cube — member-owned club GM/COO model, board/committee governance, membership retention, club finances/capital, amenities through dept heads)
+- [x] trn-avionics — Avionics Technician — 2026-12-11 (placed in `trans-core` cube; distinct from `tl-avmaint` general A&P — aircraft electrical/electronic systems, EWIS wiring, 91.411/91.413 certs, ADS-B, ESD/EMI, TSO/STC installs, return to service)
+- [x] trn-loadplanner — Transportation / Load Planner — 2026-12-11 (placed in `trans-core` cube; distinct from `tl-logcoord` coordinator and `tl-dispatch` — analytical network optimization, consolidation/LTL-vs-TL, mode selection, HOS, load building, backhauls, TMS, cost-per-mile/OTIF)
+- [x] fa-paymentsops — Payments Operations Specialist — 2026-12-11 (placed in `accops` cube; distinct from `bk-*` lending/advisory — ACH/NACHA/returns, wires and BEC fraud controls, cards/interchange/chargebacks, RTP/FedNow, settlement/reconciliation, OFAC/AML/PCI)
+- [x] fa-billing — Billing / Invoicing Manager — 2026-12-11 (placed in `accops` cube; distinct from `fa-ar` AR/collections — invoicing side of order-to-cash, billing accuracy/leakage, billing models, ASC 606 rev-rec handoff, disputes, DSO, systems/migrations, credit controls)
 - [x] hc-surgassist — Surgical First Assistant — 2026-12-09 (placed in `health-clin` cube; distinct from `hc-surgtech`)
 - [x] tr-painter — Industrial / Commercial Painter & Coatings Applicator — 2026-12-09 (placed in `trades-core` cube)
 - [x] tr-insulator — Mechanical Insulation Worker — 2026-12-09 (placed in `trades-core` cube)
