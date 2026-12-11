@@ -92,14 +92,14 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] ora-support — Oracle ERP Production Support Analyst (at 20, add ~30) — added 2026-12-11
-- [ ] et-reports — Oracle Fusion Reporting Developer (at 20, add ~30) — added 2026-12-11
+- [ ] ora-support — Oracle ERP Production Support Analyst (at 24, add ~26) — added 2026-12-11
+- [ ] et-reports — Oracle Fusion Reporting Developer (at 24, add ~26) — added 2026-12-11
 - [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 18, add ~32) — added 2026-12-11
 - [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 20, add ~30) — added 2026-12-11
-- [ ] ora-epm — Oracle EPM Cloud Consultant (at 30, add ~20) — added 2026-12-11
-- [ ] ora-security — Oracle Fusion Security & SOD Consultant (at 18, add ~32) — added 2026-12-11
-- [ ] ora-datamig — Oracle ERP Data Migration Lead (at 17, add ~33) — added 2026-12-11
-- [ ] ora-pm — Oracle ERP Project Manager (at 18, add ~32) — added 2026-12-11
+- [ ] ora-epm — Oracle EPM Cloud Consultant (at 34, add ~16) — added 2026-12-11
+- [ ] ora-security — Oracle Fusion Security & SOD Consultant (at 27, add ~23) — added 2026-12-11
+- [ ] ora-datamig — Oracle ERP Data Migration Lead (at 25, add ~25) — added 2026-12-11
+- [ ] ora-pm — Oracle ERP Project Manager (at 26, add ~24) — added 2026-12-11
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
