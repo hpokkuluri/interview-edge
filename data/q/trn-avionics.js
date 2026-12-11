@@ -14,3 +14,50 @@ QB["trn-avionics"] = (QB["trn-avionics"] || []).concat([
 ["Scenario", "A pilot reports the autopilot occasionally disconnects for no apparent reason. How do you investigate?", "**Why they ask:** an intermittent, safety-relevant complaint tests structured reasoning and honesty about hard faults.\n\n**Answer:**\n\"Intermittent autopilot disconnects are exactly the kind of fault you can't fix by guessing, so I start by gathering real data. I debrief the pilot in detail — flight phase, turbulence, which modes were engaged, any annunciations or messages, whether it correlates with anything like gear, flaps, or a specific nav source. I pull any fault logs or BITE data, because many autopilots record disconnect causes. Then I reason about what can command a disconnect: the disconnect switches and wiring, a sensor or servo fault, a power transient on the relevant bus, a trim or monitor trip, or a related system feeding bad data. I check the obvious mechanical-electrical culprits first — connectors, servo wiring, the disconnect switch, grounds — since vibration-related intermittents usually trace there. I'll try to reproduce it on the ground with the system powered and, if needed, do an operational check in flight with a qualified crew. And I'm honest that intermittents can take more than one visit; I document findings so the next step builds on the last rather than starting over. Safety-wise, I don't return it to normal service claiming it's fixed unless I've actually found and corrected a cause or can show it operates correctly.\"\n\nTip: For intermittent disconnects, gather real data (pilot debrief, fault logs/BITE), reason about what commands a disconnect (switches/wiring, servos, sensors, power transients, trim/monitor trips), check vibration-prone connectors and grounds first, reproduce it, document each step — and don't claim 'fixed' without a found cause.", "D", "X", null, {"t":1,"f":["Why is it risky to just clear the fault and return the aircraft without finding a cause?","Because an unresolved intermittent in a safety system can recur at a critical moment; signing it off as fixed without identifying a cause gives false confidence — better to document findings, narrow it down, and only release it when you've corrected a cause or verified correct operation."]}],
 ["Closing", "Why avionics specifically, and what makes a strong avionics technician?", "**Why they ask:** motivation and fit for a precise, high-responsibility electronics trade.\n\n**Answer:**\n\"I'm drawn to the mix of electronics depth and real-world stakes. Avionics rewards someone who genuinely enjoys systems and troubleshooting — reading a wiring diagram, isolating a fault logically, understanding how comm, nav and electrical systems interact — and it carries the weight that people's safety depends on getting it right and legal. The strong technicians I've seen combine solid electrical and electronics fundamentals, disciplined troubleshooting that proves where a fault is rather than swapping boxes, meticulous wiring and ESD habits, and real respect for documentation and the regulations, because an aircraft can be unairworthy on paperwork alone. You need patience for intermittents, honesty to say 'I haven't found it yet' instead of guessing, and precision in your hands. It's a trade where neat, methodical, by-the-book work is literally the safety margin, and that suits how I like to work.\"\n\nTip: Avionics blends electronics depth with safety stakes; strong techs pair solid fundamentals and disciplined fault isolation with meticulous wiring/ESD habits and real respect for documentation and regs — plus patience for intermittents and honesty over guessing.", "B", "M", null, {"f":["What's the hardest part of the job to master?","Disciplined troubleshooting of intermittent faults — resisting the urge to swap expensive boxes, reasoning from symptom to root cause through wiring, connectors and power, and having the patience and honesty to work a hard fault methodically across more than one visit."]}]
 ]);
+
+// trn-avionics — deepen
+QB["trn-avionics"] = (QB["trn-avionics"] || []).concat([
+[
+"Troubleshooting",
+"How do you troubleshoot an avionics fault?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Review write-ups and fault codes, use wiring diagrams and fault isolation manuals, check connectors and wiring, test LRUs and verify after repair.\"\n\nTip: Fault isolation.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why check wiring first?",
+"Many faults come from connectors and wiring, not boxes."
+]
+}
+],
+[
+"ESD",
+"How do you protect avionics from ESD?",
+"**Why they ask:** handling.\n\n**Answer:**\n\"Grounding straps, ESD bags and mats, and handling procedures.\"\n\nTip: Grounding.",
+"B",
+"E",
+null,
+{
+"f": [
+"What damage does ESD cause?",
+"Hidden damage to electronic components."
+]
+}
+],
+[
+"Documentation",
+"What documentation completes avionics work?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Logbook entries, part records and return-to-service per Part 43.\"\n\nTip: Return to service.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a TSO?",
+"A Technical Standard Order for approved parts."
+]
+}
+]
+]);

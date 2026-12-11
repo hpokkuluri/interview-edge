@@ -15,3 +15,50 @@ QB["tl-marine"] = (QB["tl-marine"] || []).concat([
 ["Scenario", "The company is pushing you to sail despite a safety concern you have. How do you handle it?", "**Why they ask:** they want to confirm you'll exercise your authority properly.\n\n**Answer:**\n\"This is exactly what the master's overriding authority exists for. I'd communicate clearly and professionally with the company — explain the specific safety concern, the risk, and what's needed to resolve it — because most of the time it's a problem to solve together, not a standoff. I'd work hard to minimize delay and find a safe path forward. But if sailing genuinely endangers the vessel, crew, or environment, I will not sail until it's resolved, and that decision is mine to make and document. A reputable company respects that authority; the master is the last line of defense precisely so commercial pressure can't override safety. Accidents happen when captains let the schedule win that argument.\"\n\nTip: Communicate the concern and work toward a solution, but exercise overriding authority and don't sail unsafe — and document it.", "D", "S", null, {"f":["Why does the master, not the company, hold the final decision at sea?","The master is physically present, fully informed, and legally accountable; command authority is placed there so immediate safety judgment can't be overruled remotely by commercial interests."]}],
 ["Closing", "Why do you want to command a ship?", "**Why they ask:** motivation and whether you grasp the sacrifices of the life.\n\n**Answer:**\n\"I'm drawn to the responsibility and the self-reliance of it — at sea you and your crew solve your own problems, and there's deep satisfaction in bringing a vessel, her people, and her cargo safely across an ocean. I love the mix of technical skill, navigation, leadership, and judgment the job demands, and the fact that no two voyages are alike. I don't romanticize it; the time away from home and the weight of command are real. But the sea, the craft of seamanship, and the trust that comes with command are exactly the life I've trained for. It's a profession, and I take pride in doing it well.\"\n\nTip: Combine the responsibility, self-reliance, and craft of seamanship with honest awareness of the life's demands.", "B", "E", null, {"f":["What's the hardest part of the seafaring life for you?","Answer honestly — usually long stretches away from family — and show you've thought about it realistically rather than pretending it's easy."]}]
 ]);
+
+// tl-marine — deepen
+QB["tl-marine"] = (QB["tl-marine"] || []).concat([
+[
+"Safety",
+"How do you manage safety on board?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Safety management systems, drills, risk assessments, maintenance and crew training under SOLAS and ISM rules.\"\n\nTip: ISM Code.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the ISM Code?",
+"International Safety Management Code for ship safety."
+]
+}
+],
+[
+"Navigation",
+"How do you plan a voyage?",
+"**Why they ask:** navigation.\n\n**Answer:**\n\"Charts, weather, tides, traffic, port requirements and contingency plans, checked by the bridge team.\"\n\nTip: Bridge team.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is ECDIS?",
+"Electronic chart display and information system."
+]
+}
+],
+[
+"Crew",
+"How do you lead a multinational crew?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Clear communication, respect, fair treatment and training.\"\n\nTip: Respect.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is STCW?",
+"Standards for training and certification of seafarers."
+]
+}
+]
+]);

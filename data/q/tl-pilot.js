@@ -14,3 +14,64 @@ QB["tl-pilot"] = (QB["tl-pilot"] || []).concat([
 ["Behavioral", "Tell me about a difficult situation you handled in the air or on the ground.", "**Why they ask:** real judgment and composure.\n\n**Answer (example):**\n\"On one flight, deteriorating weather at the destination below my comfort for a safe approach, combined with limited alternates, required a clear decision. Rather than pressing an approach that was marginal, I used the information, coordinated with ATC and my crew, and diverted to a safe alternate with adequate fuel and conditions — accepting the delay and inconvenience over the risk. Everyone got down safely. It worked because I made the conservative, safety-first decision under pressure, used CRM and all my resources, and didn't let the desire to complete the flight override sound judgment — which is exactly the discipline the job requires.\"\n\nTip: Show a safety-first conservative decision under pressure, using CRM and good judgment.", "D", "M", null, {"f":["Why was diverting the right call?","The approach was marginal for a safe outcome; diverting to good conditions with adequate fuel removed the risk — accepting delay over pressing an unsafe approach is the disciplined, correct decision."]}],
 ["Closing", "Why flying / being a pilot?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love flying itself — the skill, the responsibility, and the privilege of operating an aircraft and getting people safely to their destination. I'm drawn to the discipline and professionalism it demands, the continuous learning, the problem-solving and judgment, and the gravity of being responsible for safety. There's deep satisfaction in executing a flight well and in mastering a demanding craft where excellence and safety genuinely matter. The combination of technical mastery, serious responsibility, and the experience of flight is what drew me and keeps me committed to doing it to the highest standard.\"\n\nTip: Love of flight, the discipline and responsibility, mastery, the gravity of safety.", "B", "E", null, {"f":["Where do you want to grow?","Toward captain, a larger aircraft type, or a check-airman/training role — tailor to your stage and aspirations."]}]
 ]);
+
+// tl-pilot — deepen
+QB["tl-pilot"] = (QB["tl-pilot"] || []).concat([
+[
+"CRM",
+"What is crew resource management?",
+"**Why they ask:** safety culture.\n\n**Answer:**\n\"Using all resources — crew, ATC, checklists and automation — through communication, workload management and decision-making to reduce errors.\"\n\nTip: Speak up.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you handle a captain making an unsafe decision?",
+"Speak up clearly using assertive statements and escalate if needed."
+]
+}
+],
+[
+"Weather",
+"How do you make weather decisions?",
+"**Why they ask:** judgment.\n\n**Answer:**\n\"Review forecasts, METARs, TAFs and radar, know personal and company minimums, plan alternates and be ready to divert.\"\n\nTip: Plan alternates.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a TAF?",
+"Terminal aerodrome forecast."
+]
+}
+],
+[
+"Emergencies",
+"Walk me through an engine failure after takeoff.",
+"**Why they ask:** procedures.\n\n**Answer:**\n\"Fly the aircraft first, maintain control and speed, follow memory items and checklist, communicate with ATC and return or divert.\"\n\nTip: Aviate, navigate, communicate.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are memory items?",
+"Critical steps memorized for immediate action."
+]
+}
+],
+[
+"Fatigue",
+"How do you manage fatigue?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Rest properly, follow duty limits, use controlled rest where allowed and call in fatigued when unfit.\"\n\nTip: Call in fatigued.",
+"B",
+"E",
+null,
+{
+"f": [
+"Which rules limit pilot duty?",
+"FAA Part 117 for airline flight crews."
+]
+}
+]
+]);

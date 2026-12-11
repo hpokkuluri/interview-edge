@@ -14,3 +14,64 @@ QB["tl-cdl"] = (QB["tl-cdl"] || []).concat([
 ["Scenario", "You have a breakdown or accident on the road. What do you do?", "**Why they ask:** emergency handling matters.\n\n**Answer:**\n\"First, safety — I'd get the truck as safely off the road as possible, set out warning devices/triangles to protect others, and turn on hazards, because a disabled truck is a hazard to traffic. For an accident, I'd check for injuries and call for help first, then follow the procedures — contacting dispatch and authorities, documenting the scene, and cooperating properly, without admitting fault inappropriately. For a breakdown, I'd secure the situation, contact dispatch/roadside assistance, and keep myself and others safe while it's handled. The priority is always protecting life and preventing a secondary accident, then handling the logistics and reporting properly. Staying calm and following the right steps is what matters when things go wrong.\"\n\nTip: Secure the scene and warn traffic first, check for injuries/call help, then dispatch and proper reporting.", "D", "M", null, {"f":["Why set out warning devices for a disabled truck?","A stopped truck is a serious hazard to oncoming traffic; warning triangles and hazards alert other drivers in time to avoid a secondary collision, protecting them and you."]}],
 ["Closing", "Why truck driving?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like the independence and the responsibility of the open road, the skill of handling a big rig well, and the satisfaction of reliably getting important freight where it needs to go — the economy literally runs on trucks. I take pride in a clean safety record and in being a professional, dependable driver. The work suits me: I'm comfortable with the solitude and the hours, I value the skill and safety-consciousness it demands, and there's real satisfaction in doing a demanding job well, safely, trip after trip. The combination of independence, skill, and genuine importance is what draws me.\"\n\nTip: Independence, skill, reliability, pride in safety and in moving what the economy depends on.", "B", "E", null, {"f":["Where do you want to grow?","Toward specialized freight or endorsements (hazmat, tanker), owner-operator, or a trainer/safety role — tailor to your stage and goals."]}]
 ]);
+
+// tl-cdl — deepen
+QB["tl-cdl"] = (QB["tl-cdl"] || []).concat([
+[
+"Pre-Trip",
+"What do you check in a pre-trip inspection?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Brakes, tires, lights, coupling, steering, fluid leaks, mirrors and emergency equipment, and log defects.\"\n\nTip: Brakes and tires.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a DVIR?",
+"Driver vehicle inspection report."
+]
+}
+],
+[
+"HOS",
+"How do you stay compliant with hours of service?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Plan trips around limits, use the ELD accurately and take required breaks.\"\n\nTip: Plan around limits.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is the 11-hour rule?",
+"Max 11 hours driving after 10 hours off."
+]
+}
+],
+[
+"Safety",
+"How do you drive safely in bad weather?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Slow down, increase following distance, avoid sudden moves and stop if conditions are unsafe.\"\n\nTip: Stop if unsafe.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is jackknifing?",
+"When the trailer swings out at an angle to the tractor."
+]
+}
+],
+[
+"Customer",
+"How do you handle delivery problems?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Communicate with dispatch and the customer, document issues like damage and get signatures.\"\n\nTip: Document.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a POD?",
+"Proof of delivery."
+]
+}
+]
+]);

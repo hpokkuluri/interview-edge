@@ -14,3 +14,50 @@ QB["tl-marineeng"] = (QB["tl-marineeng"] || []).concat([
 ["Behavioral", "Tell me about a time you handled a machinery failure under pressure.", "**Why they ask:** composure and judgment in a real breakdown are what the job is about.\n\n**Answer (example):**\n\"Mid-voyage a generator tripped and we were down to a single generator with no backup online — one more trip meant a blackout. I stayed methodical: stabilized the plant on the remaining generator by shedding non-essential load, diagnosed the tripped unit — it was a cooling issue — and worked the repair while keeping the chief and bridge informed so they understood the risk we were carrying. I got the second generator back online before anything else failed, then addressed the root cause properly rather than just resetting it. The lesson I carry is that in an engineering emergency, buying yourself margin and communicating is as important as the fix itself.\"\n\nTip: Show you stabilize and create margin first, communicate the risk, then fix the root cause — not just reset and hope.", "B", "S", null, {"f":["Why shed non-essential load when you're down to one generator?","It reduces the chance of overloading and tripping the last generator into a full blackout, buying time to get a second unit back before anything critical loses power."]}],
 ["Closing", "Why did you choose marine engineering?", "**Why they ask:** fit for a demanding career of long voyages away from home.\n\n**Answer:**\n\"I like being responsible for complex machinery and actually keeping it running with my own hands and judgment, not just on paper. There's a real satisfaction in a plant you maintain performing reliably across a long voyage, and in solving a breakdown at sea where there's no one else to call. I accept the trade-offs — time away from home, isolation, hard conditions — because the work is genuinely engaging and the responsibility is real. It's a skilled, respected profession where competence is tested constantly, and that's the kind of career I want.\"\n\nTip: Connect hands-on responsibility for critical machinery and self-reliant problem-solving to clear-eyed acceptance of the lifestyle.", "B", "M", null, {"f":["How do you handle the lifestyle of long voyages away from home?","Answer honestly — routines that keep you sharp and connected, managing fatigue, and valuing the leave periods — showing you've thought about sustaining it, not just the technical side."]}]
 ]);
+
+// tl-marineeng — deepen
+QB["tl-marineeng"] = (QB["tl-marineeng"] || []).concat([
+[
+"Machinery",
+"Which systems does a marine engineer maintain?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Main engines, generators, boilers, pumps, purifiers, steering gear and electrical systems.\"\n\nTip: Planned maintenance.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a purifier?",
+"Equipment removing water and solids from fuel and oil."
+]
+}
+],
+[
+"Emissions",
+"How do emission rules affect engines?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"MARPOL Annex VI limits sulfur and NOx, met with low-sulfur fuel, scrubbers or treatment systems.\"\n\nTip: MARPOL.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the global sulfur cap?",
+"0.5% sulfur limit since 2020."
+]
+}
+],
+[
+"Troubleshooting",
+"How do you respond to a main engine alarm?",
+"**Why they ask:** troubleshooting.\n\n**Answer:**\n\"Check the alarm and parameters, inform the bridge, follow procedures, find the cause and fix safely.\"\n\nTip: Inform the bridge.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is an engine room watch?",
+"Monitoring machinery during a shift."
+]
+}
+]
+]);

@@ -14,3 +14,64 @@ QB["tl-atc"] = (QB["tl-atc"] || []).concat([
 ["Behavioral", "Tell me about a high-pressure situation you managed.", "**Why they ask:** composure under pressure.\n\n**Answer (example):**\n\"During a busy period, traffic built quickly and a potential conflict developed between converging aircraft. I'd been working ahead, so I spotted it early, issued clear altitude and heading instructions decisively to maintain separation, confirmed the read-backs, and kept managing the rest of my traffic calmly throughout. The conflict never became close. It worked because I stayed ahead of the picture, acted early and decisively, communicated clearly, and kept my composure under the workload — exactly the discipline the job demands. Staying calm and in control of the whole picture while resolving a developing conflict is what the role is about.\"\n\nTip: Show working ahead, early decisive action, clear communication, and composure under high workload.", "D", "M", null, {"f":["What let you handle the conflict smoothly?","Working ahead of the traffic meant I caught it early with margin to resolve it with gentle instructions, and staying composed kept me in control of the whole picture rather than fixating."]}],
 ["Closing", "Why air traffic control?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I'm drawn to the intensity and the responsibility — the mental challenge of managing complex, fast-moving traffic safely, and the gravity of keeping people safe in real time. I like that it demands sharp thinking, quick decisions, and composure, and that doing it well genuinely matters every moment. There's real satisfaction in handling heavy traffic smoothly and safely, and in the professionalism and precision the job requires. The combination of high-stakes responsibility, the cognitive challenge, and the direct importance of the work to safety is exactly what makes it compelling to me.\"\n\nTip: The intensity, responsibility, cognitive challenge, and gravity of keeping people safe in real time.", "B", "E", null, {"f":["Where do you want to grow?","Toward more complex facilities or positions, a training/supervisory role, or specialized airspace — tailor to your stage and interests."]}]
 ]);
+
+// tl-atc — deepen
+QB["tl-atc"] = (QB["tl-atc"] || []).concat([
+[
+"Phraseology",
+"Why is standard phraseology important?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"It prevents misunderstanding, especially with busy frequencies and different accents; readbacks confirm instructions.\"\n\nTip: Readbacks.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a hearback error?",
+"When a controller misses an incorrect readback."
+]
+}
+],
+[
+"Separation",
+"How do you maintain separation?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Apply required separation standards, plan ahead, issue clear instructions and monitor compliance.\"\n\nTip: Plan ahead.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is standard radar separation en route?",
+"Typically 5 nautical miles laterally or 1,000 feet vertically below FL410."
+]
+}
+],
+[
+"Pressure",
+"How do you handle high traffic and stress?",
+"**Why they ask:** composure.\n\n**Answer:**\n\"Prioritize, stay calm, use flow control and ask for help when overloaded.\"\n\nTip: Prioritize.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is flow control?",
+"Managing traffic rates to keep demand within capacity."
+]
+}
+],
+[
+"Training",
+"How do you approach training as a developmental controller?",
+"**Why they ask:** learning.\n\n**Answer:**\n\"Study procedures, accept feedback, practice in simulators and learn from experienced controllers.\"\n\nTip: Accept feedback.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is ATC training washout high?",
+"The job demands fast, accurate decisions under pressure."
+]
+}
+]
+]);

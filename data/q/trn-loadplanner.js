@@ -14,3 +14,50 @@ QB["trn-loadplanner"] = (QB["trn-loadplanner"] || []).concat([
 ["Efficiency", "How do you use backhauls and continuous moves to cut cost out of the network?", "**Why they ask:** empty miles are a major hidden cost, and pairing loads is a core planner skill.\n\n**Answer:**\n\"The cheapest mile is one you were already going to run, so a lot of network savings come from eliminating empty miles by chaining loads together. A backhaul is finding freight to fill a truck on its return leg instead of running it back empty — if I send a load from A to B, I look for a load from B back toward A rather than paying for a deadhead return. A continuous move or round-trip tour chains several loads so a truck stays loaded as it moves through the network. Beyond my own freight, I can use a carrier's need for a backhaul as leverage: a carrier that would otherwise run empty out of an area may take my load cheaply because it repositions them usefully. For example, if I have a lane that's chronically one-directional and expensive because carriers deadhead back, finding or trading for backhaul freight on that lane can drop the rate meaningfully for both of us. So I plan not just each load in isolation but how loads link into efficient tours, and I watch empty-mile percentage as the scorecard for how well I'm doing it.\"\n\nTip: Cut cost by eliminating empty miles — pair outbound loads with backhauls on the return leg, chain loads into continuous moves/tours, and use a carrier's own backhaul need as rate leverage; plan loads as linked tours, not in isolation, with empty-mile % as the scorecard.", "D", "M", null, {"f":["Why does offering a carrier a backhaul often get you a better rate?","Because it saves the carrier from deadheading back empty — turning an unproductive return into revenue — so they can price your load lower and still come out ahead; you're effectively sharing the savings from eliminating their empty return."]}],
 ["Closing", "Why load planning, and what makes someone good at it?", "**Why they ask:** motivation and fit for an analytical, high-pressure optimization role.\n\n**Answer:**\n\"I like that it's a daily optimization puzzle with real money and real service riding on it. There's something satisfying about taking a pile of orders and constraints and finding the plan that moves it all for the least cost while still hitting every commitment — it rewards both analytical thinking and practical knowledge of how freight actually moves. The people who are good at it combine comfort with numbers and tools like a TMS with real operational sense: they understand modes, HOS, load building and carrier behavior, not just a spreadsheet. They keep cost and service in view at once, stay calm when the network gets tight, and communicate clearly with carriers, customers and dispatch. And they're disciplined about data and continuous improvement, because the network keeps changing. I enjoy that combination of analysis, operational reality and pressure, and I think planning is where a transportation operation quietly succeeds or fails.\"\n\nTip: Load planning is a daily cost-vs-service optimization puzzle; strong planners pair analytical/TMS comfort with real operational knowledge (modes, HOS, load building, carriers), hold cost and service together, stay calm under capacity pressure, and communicate clearly across carriers, customers and dispatch.", "B", "M", null, {"f":["What's the most common mistake new load planners make?","Optimizing for cost on paper while ignoring real-world constraints — promising transit that breaks driver hours, over-consolidating into fragile multi-stop loads, or chasing cheap spot capacity that fails — producing plans that look cheap but miss service; experience teaches you to plan for what actually executes."]}]
 ]);
+
+// trn-loadplanner — deepen
+QB["trn-loadplanner"] = (QB["trn-loadplanner"] || []).concat([
+[
+"Load Building",
+"How do you build an efficient load?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Maximize weight and cube within legal limits, balance axle weights, sequence stops and protect freight.\"\n\nTip: Axle weights.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is cube utilization?",
+"How much of the trailer volume is used."
+]
+}
+],
+[
+"Consolidation",
+"When do you consolidate shipments?",
+"**Why they ask:** cost.\n\n**Answer:**\n\"When multiple LTL shipments on similar lanes can fill a truck cheaper than separate LTL charges.\"\n\nTip: LTL vs TL.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a pool point?",
+"A location to consolidate or break down freight."
+]
+}
+],
+[
+"Tools",
+"Which tools help load planning?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"TMS optimization, load planning software and routing tools.\"\n\nTip: TMS.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is mode optimization?",
+"Choosing the cheapest mode that meets service needs."
+]
+}
+]
+]);
