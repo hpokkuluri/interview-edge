@@ -15,3 +15,64 @@ QB["gv-fire"] = (QB["gv-fire"] || []).concat([
 ["Behavioral", "Tell me about a time you had to keep your composure in a high-stress situation.", "**Why they ask:** they want evidence you stay functional when it counts, not just that you say you can.\n\n**Answer (example):**\n\"Use a real example with structure: set the scene briefly, describe the pressure, then focus on what you did and the outcome. For instance, a serious vehicle accident with multiple patients where I had to quickly triage who needed help first, assign tasks to others, and not get tunnel-visioned on one dramatic injury while someone quieter was more critical. The key points to land are that I stayed methodical, communicated clearly, delegated, and kept the big picture. If you're newer and don't have a fire example, draw from any genuinely high-pressure moment — a sports, work, or emergency situation — where you stayed organized and others relied on you. Honesty beats a fabricated war story every time.\"\n\nTip: Use a real STAR example focused on staying methodical, communicating, and delegating under pressure.", "B", "E", null, {"t":1,"f":["What if I don't have a firefighting example yet?","Use any genuine high-pressure experience where you stayed organized and people depended on you — interviewers care about the behavior and judgment, not whether it happened on a fireground."]}],
 ["Closing", "Why do you want to be a firefighter?", "**Why they ask:** they're screening for genuine, durable motivation, not a romanticized image.\n\n**Answer:**\n\"I want work that matters and serves people directly, and this is about as direct as it gets — on someone's worst day, we show up. I'm drawn to the mix of physical challenge, teamwork, and problem-solving under pressure, and to a career of constant learning where you're never done getting better. I also value the crew and the culture — being part of a team that trains hard, takes care of each other, and takes care of the community. I've thought honestly about the demands: the shift work, the physical and emotional toll, the risk. I'm going in with eyes open, and that's exactly the kind of meaningful, demanding work I want to commit to.\"\n\nTip: Tie service, teamwork, and challenge together, and show you understand the real demands and risks.", "B", "E", null, {"f":["What have you done to prepare for this career?","Answer honestly — fitness training, EMT certification, fire academy or explorer programs, ride-alongs, or relevant volunteer work — anything concrete that shows genuine commitment rather than just interest."]}]
 ]);
+
+// gv-fire — deepen
+QB["gv-fire"] = (QB["gv-fire"] || []).concat([
+[
+"Emergencies",
+"How do you size up a structure fire?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Assess building type, fire location and extent, life hazard, exposures and resources, then set strategy: offensive or defensive.\"\n\nTip: Life safety first.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What drives offensive versus defensive?",
+"Risk to firefighters versus savable lives and property."
+]
+}
+],
+[
+"Safety",
+"How do firefighters stay safe on the fireground?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Accountability systems, PPE and SCBA, crew integrity, rapid intervention teams and monitoring conditions.\"\n\nTip: Accountability.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a RIT team?",
+"Rapid intervention team ready to rescue firefighters."
+]
+}
+],
+[
+"EMS",
+"What role does EMS play in fire departments?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Most calls are medical, so firefighters provide first response and often transport.\"\n\nTip: Most calls are medical.",
+"B",
+"E",
+null,
+{
+"f": [
+"What certifications are common?",
+"EMT and paramedic."
+]
+}
+],
+[
+"Leadership",
+"How do you lead a crew as a captain?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Train regularly, set expectations, model safety, support crew wellness and make clear decisions on scene.\"\n\nTip: Model safety.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you handle conflict in the station?",
+"Address it early and fairly."
+]
+}
+]
+]);

@@ -14,3 +14,64 @@ QB["gv-admin"] = (QB["gv-admin"] || []).concat([
 ["Leadership", "How do you balance many competing priorities and stakeholders?", "**Why they ask:** the daily reality of the role.\n\n**Answer:**\n\"I anchor on the council's adopted priorities and the core mission, triage what's truly urgent versus merely loud, and allocate limited resources where they do the most public good. I can't say yes to everything, so I make trade-offs explicit and communicate them. I delegate to capable department heads so I'm not the bottleneck, and I protect time for the important-not-urgent work like planning. Managing competing demands with limited resources — and being clear about what we can and can't do — is the essence of the job.\"\n\nTip: Anchor on adopted priorities, triage, make trade-offs explicit, delegate.", "B", "S", null, {"f":["How do you handle a well-connected stakeholder pushing their agenda?","Treat them fairly and respectfully but no differently from anyone else — equal treatment and the public interest, not influence, drive decisions; favoritism destroys trust."]}],
 ["Closing", "Why public administration?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I'm drawn to public service and making government work well for people — it's meaningful to deliver services communities rely on and to steward public resources responsibly. I like the breadth, running a whole organization across finance, operations, and people, and the challenge of doing a lot with limited resources under public scrutiny. The work is rarely glamorous but it genuinely matters — good management of a city or agency improves daily life for everyone it serves.\"\n\nTip: Public service mission, organizational breadth, real community impact.", "B", "E", null, {"f":["Where do you want to grow?","Toward larger jurisdictions, assistant-to-city-manager into city manager, or specialized leadership — tailor to your stage and ambitions."]}]
 ]);
+
+// gv-admin — deepen
+QB["gv-admin"] = (QB["gv-admin"] || []).concat([
+[
+"Council",
+"How do you work with an elected council?",
+"**Why they ask:** governance.\n\n**Answer:**\n\"Give neutral, complete information and recommendations, treat all members fairly, implement adopted policy faithfully, and keep communication open.\"\n\nTip: Neutral advice.",
+"B",
+"X",
+null,
+{
+"t": 1,
+"f": [
+"What if council members disagree with your recommendation?",
+"Present facts and options; the council decides."
+]
+}
+],
+[
+"Budget",
+"How do you balance a city budget with a deficit?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Review revenues and expenses, prioritize core services, find efficiencies, consider fee or tax options, and engage the public on trade-offs.\"\n\nTip: Public engagement.",
+"D",
+"X",
+null,
+{
+"f": [
+"What are one-time fixes?",
+"Using reserves or deferring costs, which don't solve structural gaps."
+]
+}
+],
+[
+"Performance",
+"How do you measure city performance?",
+"**Why they ask:** management.\n\n**Answer:**\n\"Service metrics like response times, resident satisfaction surveys, budget performance and public dashboards.\"\n\nTip: Public dashboards.",
+"B",
+"X",
+null,
+{
+"f": [
+"Why publish performance data?",
+"Transparency builds trust."
+]
+}
+],
+[
+"Crisis",
+"How do you lead during a community crisis?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Activate emergency plans, coordinate agencies, communicate clearly and often, and support recovery.\"\n\nTip: Clear communication.",
+"B",
+"X",
+null,
+{
+"f": [
+"Who speaks for the city in a crisis?",
+"A designated spokesperson, often with elected leaders."
+]
+}
+]
+]);

@@ -15,3 +15,64 @@ QB["gv-gis"] = (QB["gv-gis"] || []).concat([
 ["Ethics & Privacy", "What ethical or privacy issues come up in government GIS?", "**Why they ask:** public-sector spatial data carries real responsibilities.\n\n**Answer:**\n\"Spatial data can be sensitive — precise locations can reveal where vulnerable people live, expose individuals in small-population areas, or be misused. So before publishing I think about whether to aggregate or mask data, like reporting at a block-group level instead of exact points for health or victim data. There's also the honesty duty: maps influence policy and public opinion, so I avoid misleading classifications or cherry-picked extents. And public-records and open-data obligations cut the other way — balancing transparency with privacy. The principle is that just because I can map something precisely doesn't mean I should publish it that way.\"\n\nTip: Aggregate/mask sensitive locations, avoid misleading design, and balance open-data transparency with privacy — mapping precisely doesn't mean publishing precisely.", "D", "S", null, {"f":["How do you protect privacy while still being transparent?","Aggregate sensitive data to a coarser unit (block group, district) so patterns are visible without exposing individuals, and reserve precise data for authorized internal use."]}],
 ["Closing", "Why do you want to work in GIS, especially in the public sector?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that GIS sits exactly where data meets the real world — the analysis actually lands somewhere on a map that affects a neighborhood, a service, or a budget. In the public sector that impact is direct: better data helps a city respond to emergencies, plan fairly, and be transparent with residents. I enjoy the whole arc — wrangling messy data into something trustworthy, finding the pattern, and communicating it clearly so a non-expert can act on it. The mix of technical depth, problem-solving, and genuine public benefit is what keeps me in this field.\"\n\nTip: Data meeting the real world with direct public impact — the arc from messy data to a clear, trustworthy map that helps people.", "B", "E", null, {"f":["What makes a strong GIS analyst over time?","Rigor about coordinate systems and data quality, strong analysis and automation skills, honest cartography, and the ability to translate spatial results for non-GIS decision-makers."]}]
 ]);
+
+// gv-gis — deepen
+QB["gv-gis"] = (QB["gv-gis"] || []).concat([
+[
+"Basics",
+"What is GIS used for?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Capturing, analyzing and mapping spatial data for planning, utilities, emergency response and more.\"\n\nTip: Spatial analysis.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a shapefile?",
+"A common GIS vector data format."
+]
+}
+],
+[
+"Analysis",
+"Give an example of a spatial analysis.",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Finding residents within a half mile of a planned bus stop using buffers and overlays.\"\n\nTip: Buffers and overlays.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is geocoding?",
+"Converting addresses into map coordinates."
+]
+}
+],
+[
+"Data Quality",
+"How do you keep GIS data accurate?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Standards, metadata, validation rules and regular updates.\"\n\nTip: Metadata.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a coordinate system?",
+"A reference for locating positions on Earth."
+]
+}
+],
+[
+"Tools",
+"Which GIS tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"ArcGIS Pro, ArcGIS Online, QGIS, and Python for automation.\"\n\nTip: Automation.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why use Python with GIS?",
+"To automate repetitive tasks."
+]
+}
+]
+]);

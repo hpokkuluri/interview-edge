@@ -14,3 +14,64 @@ QB["gv-epi"] = (QB["gv-epi"] || []).concat([
 ["Ethics", "What ethical issues arise in epidemiologic work?", "**Why they ask:** public-health work constantly balances individual rights against population benefit.\n\n**Answer:**\n\"The big tensions are privacy versus the public good, and individual liberty versus collective protection. I handle identifiable health data, so confidentiality and secure handling are non-negotiable, and reporting of notifiable diseases is legally defined and limited to what's needed. Interventions like isolation or contact tracing have to be proportionate, the least restrictive means that works, and applied equitably rather than targeting a group. Informed consent governs research. Underlying all of it is equity — making sure surveillance and response don't widen health disparities. The guiding question is whether a measure is necessary, proportionate, and fair.\"\n\nTip: Balance privacy and liberty against population benefit — necessary, proportionate, least-restrictive, and equitable.", "D", "S", null, {"f":["What does 'least restrictive means' mean in practice?","Choosing the intervention that achieves the public-health goal with the smallest infringement on individual freedom — e.g., voluntary measures or targeted testing before broad mandates."]}],
 ["Closing", "Why did you choose epidemiology?", "**Why they ask:** fit and motivation for public-service, data-driven work.\n\n**Answer:**\n\"I like that it combines rigorous quantitative thinking with a mission to protect people at scale. A single good analysis or a fast outbreak response can prevent harm to thousands, which is a kind of leverage you don't get treating one patient at a time. I'm drawn to the detective aspect of investigations and the discipline of getting the evidence right under pressure. And public health is fundamentally about equity — reaching the people most at risk. The mix of analytical challenge and real, population-level impact is exactly what keeps me in it.\"\n\nTip: Tie quantitative rigor to population-scale impact and the public-service mission.", "B", "E", null, {"f":["What area of public health interests you most?","Answer honestly — infectious disease, chronic disease, environmental, or injury epidemiology — and give one concrete reason grounded in impact or the analytic work."]}]
 ]);
+
+// gv-epi — deepen
+QB["gv-epi"] = (QB["gv-epi"] || []).concat([
+[
+"Study Design",
+"Which study designs do epidemiologists use?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Cohort studies follow groups over time, case-control studies compare cases with controls, cross-sectional studies look at one time point, and randomized trials test interventions.\"\n\nTip: Pick by question.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"When use a case-control study?",
+"For rare diseases."
+]
+}
+],
+[
+"Measures",
+"Explain incidence and prevalence.",
+"**Why they ask:** measures.\n\n**Answer:**\n\"Incidence is new cases over a period; prevalence is all existing cases at a time.\"\n\nTip: New versus existing.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a relative risk?",
+"Risk in the exposed group divided by risk in the unexposed."
+]
+}
+],
+[
+"Bias",
+"What biases do you watch for?",
+"**Why they ask:** rigor.\n\n**Answer:**\n\"Selection bias, information bias and confounding, controlled through design and analysis.\"\n\nTip: Confounding.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a confounder?",
+"A factor linked to both exposure and outcome that distorts results."
+]
+}
+],
+[
+"Tools",
+"Which tools do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"R, SAS or Python for analysis, GIS for mapping and surveillance systems.\"\n\nTip: R or SAS.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why map disease data?",
+"To spot geographic clusters."
+]
+}
+]
+]);

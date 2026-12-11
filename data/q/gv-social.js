@@ -14,3 +14,64 @@ QB["gv-social"] = (QB["gv-social"] || []).concat([
 ["Domain", "How do you practice cultural competence and meet diverse client needs?", "**Why they ask:** clients come from all backgrounds.\n\n**Answer:**\n\"I approach each client with humility and genuine curiosity about their background, values, and circumstances rather than assumptions, and I recognize how culture, language, and life experience shape what help looks like for them. I use interpreters when needed, connect people to culturally appropriate resources, and examine my own biases. The goal is service that fits the person, not a one-size-fits-all approach. Cultural humility — knowing I don't know everything about someone's world and letting them teach me — makes the help actually relevant and respectful.\"\n\nTip: Cultural humility, avoid assumptions, use interpreters, examine your own biases.", "D", "M", null, {"f":["What's the difference between cultural competence and cultural humility?","Competence implies you can master knowledge of a culture; humility recognizes you can't fully, so you stay curious, let clients be the experts on their own lives, and keep learning."]}],
 ["Closing", "Why social work / case management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I want work that helps people directly and makes a real difference in their lives, especially for those facing hard circumstances. I find meaning in the relationships, in advocating for people who are struggling to navigate systems, and in the small but real wins — someone housed, stabilized, connected to help they needed. It's demanding and emotionally heavy, but it matters deeply, and I'm committed to doing it ethically and sustainably. The human connection and the impact are what drew me and keep me in it.\"\n\nTip: Direct human impact, advocacy, meaning in the relationships and real wins.", "B", "E", null, {"f":["Where do you want to grow?","Toward licensure/clinical practice, specialization in a population, or a supervisory/program role — tailor to your stage and interests."]}]
 ]);
+
+// gv-social — deepen
+QB["gv-social"] = (QB["gv-social"] || []).concat([
+[
+"Assessment",
+"How do you assess a new client?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Gather information on needs, strengths, safety, health, housing and support networks, using standard tools and building rapport.\"\n\nTip: Strengths-based.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a strengths-based approach?",
+"Focusing on a client's abilities and resources."
+]
+}
+],
+[
+"Safety",
+"What do you do if a child may be at risk?",
+"**Why they ask:** mandated reporting.\n\n**Answer:**\n\"Follow mandated reporting laws, contact child protective services promptly and document facts.\"\n\nTip: Report promptly.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who is a mandated reporter?",
+"Professionals required by law to report suspected abuse."
+]
+}
+],
+[
+"Boundaries",
+"How do you maintain professional boundaries?",
+"**Why they ask:** ethics.\n\n**Answer:**\n\"Clear roles, no dual relationships, appropriate self-disclosure and supervision for difficult cases.\"\n\nTip: Supervision.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a dual relationship?",
+"Having another relationship with a client, like business or friendship."
+]
+}
+],
+[
+"Burnout",
+"How do you manage stress in social work?",
+"**Why they ask:** self-care.\n\n**Answer:**\n\"Supervision, peer support, time off, and keeping work-life boundaries.\"\n\nTip: Peer support.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is secondary trauma?",
+"Stress from hearing about clients' trauma."
+]
+}
+]
+]);

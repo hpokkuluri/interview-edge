@@ -14,3 +14,64 @@ QB["gv-planner"] = (QB["gv-planner"] || []).concat([
 ["Scenario", "How do you balance long-range planning with day-to-day development pressures?", "**Why they ask:** planners juggle vision and current demands.\n\n**Answer:**\n\"The comprehensive plan provides the long-range vision, and I use it as the anchor for day-to-day decisions on development proposals, so current approvals build toward the vision rather than undermining it piecemeal. But I stay practical — plans must adapt as conditions change, and not every proposal fits neatly. I evaluate current proposals against the plan and sound planning principles, update the plan when warranted, and avoid both rigidly blocking good development and approving things that erode the long-term vision. Balancing the long view with present realities — keeping decisions consistent with the plan while adapting sensibly — is central to planning, since today's approvals shape the community for decades.\"\n\nTip: Anchor day-to-day decisions in the long-range plan; stay practical and update the plan as conditions change.", "D", "M", null, {"f":["Why anchor current decisions in the comprehensive plan?","Piecemeal approvals without a guiding vision produce incoherent, short-sighted development; the plan keeps individual decisions building consistently toward the community's long-term goals."]}],
 ["Closing", "Why urban planning?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I'm drawn to shaping communities for the better — the mix of design, policy, data, and public service, and the long-term impact on how people live. It's meaningful that planning decisions affect neighborhoods, the environment, and quality of life for generations, and I like the challenge of balancing competing interests toward a functional, sustainable, livable place. The combination of technical analysis, working with communities, and building toward a vision suits me, and I find real purpose in helping create places that work well for the people who live in them.\"\n\nTip: Shaping livable communities, long-term impact, balancing interests, public service.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior planner, planning manager/director, or a specialty like transportation, environmental, or economic development planning — tailor to your stage."]}]
 ]);
+
+// gv-planner — deepen
+QB["gv-planner"] = (QB["gv-planner"] || []).concat([
+[
+"Zoning",
+"How does zoning work?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Zoning divides land into districts with rules on use, density, height and setbacks, applied through permits, variances and rezonings.\"\n\nTip: Variances.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a variance?",
+"Permission to deviate from zoning rules due to hardship."
+]
+}
+],
+[
+"Comprehensive Plan",
+"What is a comprehensive plan?",
+"**Why they ask:** planning.\n\n**Answer:**\n\"A long-term vision for land use, transportation, housing and services, guiding zoning and investment.\"\n\nTip: Long-term vision.",
+"B",
+"M",
+null,
+{
+"f": [
+"How often are they updated?",
+"Often every 10 to 20 years."
+]
+}
+],
+[
+"Engagement",
+"How do you engage the community?",
+"**Why they ask:** public participation.\n\n**Answer:**\n\"Meetings, workshops, surveys, online tools and reaching underrepresented groups.\"\n\nTip: Reach everyone.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you reach underrepresented groups?",
+"Go to them with partners, languages and convenient times."
+]
+}
+],
+[
+"Housing",
+"How can planning address housing affordability?",
+"**Why they ask:** policy.\n\n**Answer:**\n\"Allow more housing types, reduce barriers like parking minimums, inclusionary zoning and faster approvals.\"\n\nTip: More housing types.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is inclusionary zoning?",
+"Requiring or encouraging affordable units in new development."
+]
+}
+]
+]);
