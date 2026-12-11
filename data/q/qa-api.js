@@ -57,3 +57,21 @@ QB["qa-api"] = (QB["qa-api"] || []).concat([
 ["AI", "How would you test an API that calls an AI model?", "**Why they ask:** increasingly common.\n\n**Answer:**\n\"Test the API contract and errors as usual, then evaluate outputs with a fixed set of prompts and expected qualities: accuracy, format compliance (like valid JSON), safety filters, and consistency across runs. Test timeouts, rate limits and cost controls on the model provider, and that sensitive data isn't sent where it shouldn't be.\"\n\nTip: Format compliance — valid JSON every time — is a practical test.", "D", "M", null, {"f":["How do you handle non-deterministic outputs in tests?","Assert on properties — structure, required facts, banned content — rather than exact text, and track scores over an evaluation set."]}],
 ["Behavioral", "How do you prioritize when there are too many endpoints to test?", "**Why they ask:** risk thinking.\n\n**Answer:**\n\"Rank endpoints by business impact (money, personal data, core flows), change frequency, complexity and past defects. Cover the top tier deeply — functional, authorization, errors — and the rest with smoke and schema checks. Revisit the ranking each release.\"\n\nTip: Show a clear, repeatable method.", "B", "M", null, {"f":["Which endpoints are usually highest risk?","Payments, authentication, anything returning personal data, and endpoints that change account or order states."]}]
 ]);
+
+// qa-api — top-up
+QB["qa-api"] = (QB["qa-api"] || []).concat([
+[
+"Contract Testing",
+"What is contract testing and when do you use it?",
+"**Why they ask:** microservices.\n\n**Answer:**\n\"Contract testing checks that a provider API meets the expectations of its consumers, using tools like Pact. It catches breaking changes early without full end-to-end environments.\"\n\nTip: Pact.",
+"D",
+"M",
+null,
+{
+"f": [
+"Who owns the contract?",
+"Consumers define expectations; providers verify them."
+]
+}
+]
+]);

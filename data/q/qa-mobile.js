@@ -52,3 +52,49 @@ QB["qa-mobile"] = (QB["qa-mobile"] || []).concat([
 ["Fundamentals", "What's the difference between a crash and an ANR?", "**Why they ask:** stability vocabulary.\n\n**Answer:**\n\"A crash is when the app stops unexpectedly because of an unhandled error. An ANR (Android) is when the app freezes because the main thread is blocked — it's still running but not responding, and Android offers to close it. iOS has a similar watchdog that terminates apps that hang too long, especially at launch.\"\n\nTip: Both hurt store rankings — mention it.", "B", "M", null, {"f":["How do ANRs affect the Play Store?","High ANR and crash rates lower visibility in Play and can trigger warnings to users."]}],
 ["Closing", "Why do you enjoy mobile testing?", "**Why they ask:** motivation.\n\n**Answer:**\n\"Mobile is personal — people use apps in real life, on the move, with bad networks and interruptions. Testing that well needs creativity and technical depth, and the impact is immediate: ratings, reviews and retention. I like that mix of user empathy and technical investigation.\"\n\nTip: Show you understand the user's real context.", "B", "M", null, {"f":["What app do you admire for quality?","Pick one you use and explain what it does well — fast startup, great offline mode or clear error handling."]}]
 ]);
+
+// qa-mobile — top-up
+QB["qa-mobile"] = (QB["qa-mobile"] || []).concat([
+[
+"Devices",
+"How do you choose which devices to test on?",
+"**Why they ask:** coverage.\n\n**Answer:**\n\"Use analytics on user devices and OS versions, cover top models, screen sizes and OS versions, and use device clouds for wider coverage.\"\n\nTip: Analytics-driven.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a device cloud?",
+"A service with many real devices you can test on remotely."
+]
+}
+],
+[
+"Network",
+"How do you test apps under poor network conditions?",
+"**Why they ask:** resilience.\n\n**Answer:**\n\"Use network throttling to simulate slow, lossy or offline conditions, check loading states, retries, offline caching and error messages.\"\n\nTip: Offline behavior.",
+"B",
+"M",
+null,
+{
+"f": [
+"What should happen offline?",
+"Clear messages and saved data that syncs when online."
+]
+}
+],
+[
+"Store",
+"What do you check before an app store release?",
+"**Why they ask:** release.\n\n**Answer:**\n\"Store guidelines compliance, permissions explanations, crash-free rate in beta, version numbers, screenshots and release notes, and staged rollout plans.\"\n\nTip: Staged rollout.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a staged rollout?",
+"Releasing to a small percentage of users first."
+]
+}
+]
+]);

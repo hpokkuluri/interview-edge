@@ -54,3 +54,21 @@ QB["qa-arch"] = (QB["qa-arch"] || []).concat([
 ["Ownership", "Who should own quality in a modern engineering organization?", "**Why they ask:** a philosophy question.\n\n**Answer:**\n\"Everyone. Developers own the quality of their code and its tests, product owns clear requirements and acceptance, operations owns reliability, and quality engineering provides strategy, tools, coaching and specialist testing. If QA is the only owner, quality becomes a late, separate step — and that's slow and expensive.\"\n\nTip: 'Quality engineering enables; teams own' is the summary.", "B", "S", null, {"f":["So do we still need testers?","Yes — for risk thinking, exploratory testing, specialist areas and building the platform — but not as the only safety net."]}],
 ["Closing", "Why are you the right test architect for us?", "**Why they ask:** final pitch.\n\n**Answer:**\n\"I combine hands-on automation skill with system-level thinking about pipelines, environments and data, and I've shown measurable results — faster pipelines, fewer flaky tests, fewer escapes. I also know that architecture only works if teams adopt it, so I focus on paved roads and coaching, not mandates.\"\n\nTip: Tie to their stack and pain points from the job description.", "B", "S", null, {"f":["What's your biggest strength?","Turning a slow, distrusted test estate into fast feedback that teams rely on."]}]
 ]);
+
+// qa-arch — top-up
+QB["qa-arch"] = (QB["qa-arch"] || []).concat([
+[
+"Frameworks",
+"How do you design a test automation framework for many teams?",
+"**Why they ask:** architecture.\n\n**Answer:**\n\"Layered design: test cases, business actions, page or API objects, and utilities; shared libraries; clear reporting; CI integration; and guidelines so teams contribute consistently.\"\n\nTip: Layered and shared.",
+"D",
+"S",
+null,
+{
+"f": [
+"How do you keep the framework maintainable?",
+"Code reviews, versioning and removing unused parts."
+]
+}
+]
+]);

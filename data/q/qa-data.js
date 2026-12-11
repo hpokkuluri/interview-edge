@@ -56,3 +56,35 @@ QB["qa-data"] = (QB["qa-data"] || []).concat([
 ["Scenario", "Source system data quality is poor. Whose problem is it?", "**Why they ask:** ownership thinking.\n\n**Answer:**\n\"Fixing it at the source is best and belongs to the source system's business owner. The data team should detect and report issues, quarantine or flag bad data, and not silently 'fix' it in the warehouse without agreement. I'd share quality metrics with source owners regularly so improvements happen where data is created.\"\n\nTip: 'Fix at the source' is the principle.", "B", "M", null, {"f":["When is it OK to cleanse in the warehouse?","When rules are agreed and documented — like standardizing country codes — and the original value is kept."]}],
 ["Behavioral", "How do you keep your SQL and data skills sharp?", "**Why they ask:** continuous learning.\n\n**Answer:**\n\"I practice on real problems at work, solve SQL challenges, learn the features of the platforms we use — like window functions and semi-structured data in Snowflake — and follow data engineering communities. I also read dbt and data quality case studies to bring ideas to the team.\"\n\nTip: Mention the platform you'd use in this job.", "B", "M", null, {"f":["What's a SQL feature you learned recently?","Example: QUALIFY in Snowflake to filter window-function results without a subquery."]}]
 ]);
+
+// qa-data — top-up
+QB["qa-data"] = (QB["qa-data"] || []).concat([
+[
+"Reconciliation",
+"How do you reconcile source and target data in ETL testing?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Compare row counts, sums of key numeric fields, and sample records between source and target, with SQL or tools. Differences are investigated by transformation step.\"\n\nTip: Counts and sums.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a checksum test?",
+"Comparing aggregated values to detect differences."
+]
+}
+],
+[
+"Data Quality",
+"Which data quality checks do you automate?",
+"**Why they ask:** automation.\n\n**Answer:**\n\"Nulls in required fields, duplicates, referential integrity, valid ranges and formats, and freshness. Tools like Great Expectations or dbt tests help.\"\n\nTip: Mention dbt tests.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is freshness?",
+"Whether data is updated as often as expected."
+]
+}
+]
+]);

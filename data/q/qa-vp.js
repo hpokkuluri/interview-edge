@@ -52,3 +52,49 @@ QB["qa-vp"] = (QB["qa-vp"] || []).concat([
 ["Strategy", "What does your one-year quality roadmap typically include?", "**Why they ask:** practical planning.\n\n**Answer:**\n\"Four to six themes with measurable targets: pipeline speed and reliability; automation of critical journeys; developer ownership of testing; non-functional capabilities like performance and accessibility; quality data and dashboards; and people development. Each theme has owners, quarterly milestones and a link to business outcomes.\"\n\nTip: Keep the number of themes small.", "D", "X", null, {"f":["How do you handle new priorities mid-year?","Review quarterly; add new priorities only by dropping or delaying others explicitly."]}],
 ["Closing", "Where do you see quality engineering in five years?", "**Why they ask:** vision and adaptability.\n\n**Answer:**\n\"Testing will be more automated and AI-assisted, more continuous and closer to production. Quality engineers will focus on risk analysis, platform engineering, evaluating AI systems and specialist testing. The fundamentals — understanding users, thinking about what can go wrong and building fast feedback — will matter even more.\"\n\nTip: End with fundamentals — they show grounding.", "B", "X", null, {"f":["What skill should quality engineers invest in now?","Evaluating AI-driven features and using AI tools well, alongside strong coding and risk analysis."]}]
 ]);
+
+// qa-vp — top-up
+QB["qa-vp"] = (QB["qa-vp"] || []).concat([
+[
+"Strategy",
+"How do you set a quality strategy for a whole engineering organization?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Define quality goals tied to business outcomes, shift testing left, invest in automation and observability, set standards and metrics, and grow quality skills across teams rather than only in QA.\"\n\nTip: Quality is everyone's job.",
+"D",
+"X",
+null,
+{
+"f": [
+"Which metric do you report to the CEO?",
+"Escaped defects and customer-impacting incidents."
+]
+}
+],
+[
+"Budget",
+"How do you justify QA investment?",
+"**Why they ask:** business case.\n\n**Answer:**\n\"Show the cost of escaped defects, incidents and slow releases, and how automation and better practices reduce them. Tie it to release speed and customer satisfaction.\"\n\nTip: Cost of poor quality.",
+"D",
+"X",
+null,
+{
+"f": [
+"How do you measure ROI of automation?",
+"Time saved per cycle and defects caught earlier."
+]
+}
+],
+[
+"Org Design",
+"Should QA be centralized or embedded in teams?",
+"**Why they ask:** org design.\n\n**Answer:**\n\"Embedded quality engineers in product teams for speed, plus a small central team for tools, standards and coaching. It balances ownership and consistency.\"\n\nTip: Hybrid model.",
+"D",
+"X",
+null,
+{
+"f": [
+"What does the central team own?",
+"Frameworks, environments, standards and metrics."
+]
+}
+]
+]);
