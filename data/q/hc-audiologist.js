@@ -14,3 +14,78 @@ QB["hc-audiologist"] = (QB["hc-audiologist"] || []).concat([
 ["Behavioral", "Tell me about a challenging case and how you handled it.", "**Why they ask:** they want real clinical judgment and communication.\n\n**Answer (example):**\n\"A patient was convinced their new hearing aids 'didn't work' and wanted to return them. Instead of assuming the devices were fine, I re-verified the fit with real-ear measurement and found they were under-target in the high frequencies, so speech clarity was poor. I reprogrammed to target, counseled on realistic expectations and the adjustment period, and set a follow-up. Their satisfaction turned around. The lesson I took was to verify objectively and listen to the complaint as real data rather than dismissing it — the patient was right that something was off, even if the cause wasn't what they thought.\"\n\nTip: Show you treated the complaint as real, verified objectively, fixed the fit, and managed expectations — judgment plus communication.", "D", "M", null, {"f":["What's your approach when a patient blames the device but the fit checks out?","I verify first; if the fit is truly on target, I focus on realistic expectations, acclimatization, and whether the listening environment or a medical change is the issue — and keep adjusting rather than dismissing them."]}],
 ["Closing", "Why did you choose audiology?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that audiology combines science and technology with a real, human impact — hearing connects people to their relationships and the world, and helping someone reconnect with conversation and family is genuinely rewarding. It's a nice blend of diagnostic problem-solving, hands-on technology like hearing aids and implants, and long-term patient relationships, with autonomy in managing care. The field is also advancing quickly, which keeps it interesting. Restoring communication for people is meaningful work, and that's what drew me and keeps me in it.\"\n\nTip: Science and technology plus human impact — reconnecting people through hearing; diagnostic, hands-on, and relationship-based.", "B", "E", null, {"f":["What part of the work do you find most rewarding?","Pick one honestly — the diagnostic puzzle, the moment a well-fit patient hears clearly again, or pediatric work supporting a child's development — with a brief why."]}]
 ]);
+
+// hc-audiologist — deepen
+QB["hc-audiologist"] = (QB["hc-audiologist"] || []).concat([
+[
+"Testing",
+"How do you perform a hearing evaluation?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Case history, otoscopy, pure-tone air and bone conduction, speech testing, and tympanometry, then interpretation and counseling.\"\n\nTip: Air and bone.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What does an air-bone gap show?",
+"Conductive hearing loss."
+]
+}
+],
+[
+"Hearing Aids",
+"How do you fit hearing aids?",
+"**Why they ask:** fitting.\n\n**Answer:**\n\"Select devices for hearing loss and lifestyle, program with real-ear measurements, counsel on use and follow up.\"\n\nTip: Real-ear measurement.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why use real-ear measurement?",
+"To verify the hearing aid output matches targets."
+]
+}
+],
+[
+"Counseling",
+"How do you help patients adjust to hearing aids?",
+"**Why they ask:** counseling.\n\n**Answer:**\n\"Set expectations, teach care and use, involve family and schedule follow-ups.\"\n\nTip: Expectations.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why do people stop wearing hearing aids?",
+"Poor fit, comfort or unrealistic expectations."
+]
+}
+],
+[
+"Pediatrics",
+"How do you test infants?",
+"**Why they ask:** pediatric practice.\n\n**Answer:**\n\"Otoacoustic emissions and auditory brainstem response tests, and visual reinforcement audiometry for older babies.\"\n\nTip: OAE and ABR.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why screen newborns?",
+"Early detection supports speech and language development."
+]
+}
+],
+[
+"OTC Aids",
+"How do over-the-counter hearing aids affect practice?",
+"**Why they ask:** industry change.\n\n**Answer:**\n\"They increase access for mild to moderate loss, while audiologists offer testing, fitting and support for complex needs.\"\n\nTip: Value of expertise.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who should use OTC hearing aids?",
+"Adults with perceived mild to moderate loss."
+]
+}
+]
+]);

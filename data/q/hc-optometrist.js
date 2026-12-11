@@ -14,3 +14,78 @@ QB["hc-optometrist"] = (QB["hc-optometrist"] || []).concat([
 ["Myopia", "A child's nearsightedness is getting worse each year. How do you approach myopia management?", "**Why they ask:** myopia management is a fast-growing, evidence-based area of modern optometry.\n\n**Answer:**\n\"Progressive childhood myopia isn't just an inconvenience to correct — higher myopia raises lifelong risk of serious problems like retinal detachment, myopic maculopathy, and glaucoma, so the goal of myopia management is to slow the progression, not merely update the prescription each year. First I confirm and track the progression and consider contributing factors, including the strong role of time spent outdoors and near-work habits, so I counsel on more outdoor time and sensible near-work. Then I discuss the evidence-based interventions that have been shown to slow axial elongation — low-dose atropine eye drops, specially designed soft multifocal contact lenses, orthokeratology, and certain spectacle lens designs — weighing the options with the family based on the child, lifestyle, and what's available. I set realistic expectations: these slow progression, they don't stop or reverse it, and we monitor over time. The frame I give parents is that we're protecting the child's long-term eye health, which is why intervening is worth it rather than just making stronger glasses annually.\"\n\nTip: Goal is slowing progression to reduce lifelong risk; outdoor time plus evidence-based options (atropine, multifocal CLs, ortho-k, specialty lenses); set realistic expectations.", "D", "S", null, {"t":1,"f":["Why intervene instead of just prescribing stronger glasses each year?","Because higher myopia carries greater lifetime risk of sight-threatening conditions like retinal detachment and maculopathy — slowing the progression now reduces that long-term risk, which stronger glasses alone don't address."]}],
 ["Why", "Why did you become an optometrist, and what makes someone good at it?", "**Why they ask:** they want authentic motivation and self-awareness.\n\n**Answer:**\n\"I like that optometry blends precise, satisfying clinical work with genuine primary care impact and ongoing patient relationships. There's immediate reward in refining a prescription and watching someone see clearly, and there's deeper medicine in catching glaucoma early or spotting undiagnosed diabetes in the retina. It fits how I think — detail-oriented, diagnostic, and preventive — and it offers a real relationship with patients I see over years. What makes someone good at it is combining technical precision with good judgment about when something is routine versus an emergency, and strong communication so patients actually understand and follow through. I'd want to keep expanding my medical scope and stay current as the field grows more medical and technology-driven. The mix of craft, diagnosis, prevention, and people is exactly what I want in a career, and the eye being a window to overall health makes it endlessly interesting.\"\n\nTip: Precision plus primary-care impact plus relationships; good ODs pair technical skill with triage judgment and communication.", "B", "E", null, {"t":0,"f":["How do you stay current as optometry becomes more medical?","Continuing education, keeping up with new diagnostics like advanced imaging and new treatments, and expanding my medical and therapeutic skills within my state's scope — the field keeps broadening, so staying current is how I keep serving patients well."]}]
 ]);
+
+// hc-optometrist — deepen
+QB["hc-optometrist"] = (QB["hc-optometrist"] || []).concat([
+[
+"Exam",
+"What's included in a comprehensive eye exam?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"History, visual acuity, refraction, binocular vision, pupil and motility tests, slit lamp exam, eye pressure and dilated fundus exam.\"\n\nTip: Dilated exam.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why check eye pressure?",
+"To screen for glaucoma."
+]
+}
+],
+[
+"Disease",
+"How do you manage glaucoma suspects?",
+"**Why they ask:** clinical.\n\n**Answer:**\n\"Baseline tests like OCT and visual fields, risk assessment, and monitoring or treatment with drops, referring when needed.\"\n\nTip: OCT and fields.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is OCT?",
+"Optical coherence tomography, imaging the retina and optic nerve."
+]
+}
+],
+[
+"Contact Lenses",
+"How do you fit contact lenses safely?",
+"**Why they ask:** practice.\n\n**Answer:**\n\"Measure the eye, choose lens type, teach hygiene and wearing schedules, and follow up for fit and eye health.\"\n\nTip: Hygiene education.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a contact lens risk?",
+"Infections like keratitis from poor hygiene."
+]
+}
+],
+[
+"Referrals",
+"When do you refer to an ophthalmologist?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"For surgery, advanced disease, sudden vision loss or conditions beyond scope.\"\n\nTip: Know scope.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is an emergency referral?",
+"Retinal detachment signs like flashes, floaters and curtain."
+]
+}
+],
+[
+"Business",
+"How do optometry practices earn revenue?",
+"**Why they ask:** business.\n\n**Answer:**\n\"Exams, eyewear and contact lens sales, medical eye care billing and specialty services.\"\n\nTip: Medical billing.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why add medical eye care?",
+"It adds revenue and serves patients with eye disease."
+]
+}
+]
+]);

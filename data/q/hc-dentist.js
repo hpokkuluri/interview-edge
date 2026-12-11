@@ -14,3 +14,78 @@ QB["hc-dentist"] = (QB["hc-dentist"] || []).concat([
 ["Practice", "If you run or join a practice, how do you balance quality care with running a business?", "**Why they ask:** many dentists own or manage practices and must handle both.\n\n**Answer:**\n\"I start from the belief that good, honest care is actually good business over time — a practice built on trust gets referrals and retention, while one built on overselling eventually loses patients and reputation. So I'd build the business around quality: hire and train a strong team, invest in infection control and up-to-date equipment, and set schedules that give enough time to do work well rather than rushing. I'd watch the real metrics — not just production, but patient retention, treatment acceptance based on genuine understanding, and clinical outcomes. I'd keep the team's incentives aligned with patient care, not just procedure counts. Overhead, staffing, and insurance economics are real and I'd manage them seriously, but never by cutting corners on sterilization, materials, or time. The balance I aim for is a financially healthy practice whose profitability comes from doing right by patients, not from squeezing them.\"\n\nTip: Quality and ethics as the business strategy; align incentives with care, don't cut corners on sterilization/time.", "D", "S", null, {"t":0,"f":["What's a metric you'd watch beyond daily production?","Patient retention and the rate at which patients return and refer others — it reflects trust and real satisfaction, which is a healthier long-term signal than a single day's production number."]}],
 ["Why", "Why did you choose dentistry, and what makes a good dentist?", "**Why they ask:** they want genuine motivation and self-awareness.\n\n**Answer:**\n\"I like that dentistry combines real manual skill and precision with a continuing relationship with patients — I get to use my hands to fix a tangible problem and see the result the same day, and I see the same families over years and build trust. It fits how I think: diagnostic puzzles, a steady hand, and a strong preventive, whole-person orientation. What makes a good dentist is a mix of clinical excellence, honesty, and the ability to make anxious people comfortable, because a lot of patients are genuinely afraid and gentleness and communication matter as much as technique. I also value the autonomy and the chance to keep improving a craft over a career. I'd want to keep learning — new materials and techniques — and build a reputation for honest, high-quality, comfortable care. The blend of craft, science, and people is exactly what I want in a career.\"\n\nTip: Craft plus precision plus long-term relationships; good dentists pair clinical excellence with honesty and gentleness.", "B", "E", null, {"t":0,"f":["How do you handle a severely anxious or phobic patient?","I go slow, explain each step, use signals so they feel in control, manage pain and comfort proactively, and build trust over visits — and offer options like nitrous oxide or sedation when appropriate; for many phobic patients, feeling respected and in control matters as much as the anesthesia."]}]
 ]);
+
+// hc-dentist — deepen
+QB["hc-dentist"] = (QB["hc-dentist"] || []).concat([
+[
+"Treatment Planning",
+"How do you present a treatment plan to a patient?",
+"**Why they ask:** case acceptance.\n\n**Answer:**\n\"Explain findings with images, give options with pros, cons and costs, prioritize urgent needs, and let the patient decide, with financing options if needed.\"\n\nTip: Options and priorities.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you improve case acceptance?",
+"Clear visuals, trust and phased treatment plans."
+]
+}
+],
+[
+"Anxiety",
+"How do you treat an anxious patient?",
+"**Why they ask:** patient care.\n\n**Answer:**\n\"Listen to their fears, explain each step, agree on a stop signal, use topical anesthetic and gentle technique, and consider sedation when appropriate.\"\n\nTip: Stop signal.",
+"B",
+"E",
+null,
+{
+"f": [
+"What sedation options exist?",
+"Nitrous oxide, oral sedation or IV sedation depending on training."
+]
+}
+],
+[
+"Infection Control",
+"What infection control standards do you follow?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"CDC guidelines: hand hygiene, PPE, sterilization of instruments with spore testing, surface disinfection and waterline maintenance.\"\n\nTip: Spore testing.",
+"B",
+"M",
+null,
+{
+"f": [
+"How often is sterilizer spore testing done?",
+"At least weekly."
+]
+}
+],
+[
+"Practice",
+"How do you grow a dental practice?",
+"**Why they ask:** business.\n\n**Answer:**\n\"Great patient experience, recall systems, reviews and referrals, efficient scheduling and offering services patients need.\"\n\nTip: Recall system.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is hygiene recall?",
+"Bringing patients back for regular cleanings and exams."
+]
+}
+],
+[
+"Ethics",
+"A patient wants a treatment you don't think is needed. What do you do?",
+"**Why they ask:** ethics.\n\n**Answer:**\n\"Explain your reasoning and risks, document the discussion, and don't provide unnecessary treatment.\"\n\nTip: Document.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if they insist?",
+"Refer them for a second opinion."
+]
+}
+]
+]);

@@ -15,3 +15,78 @@ QB["hc-surgtech"] = (QB["hc-surgtech"] || []).concat([
 ["Growth", "How do you handle learning a new procedure or a surgeon you haven't scrubbed with before?", "**Why they ask:** the field constantly adds new techniques and equipment, so learning agility matters.\n\n**Answer:**\n\"I prepare rather than wing it. For a new procedure I review the steps, the instrument trays, and any new equipment ahead of time, and I'll ask an experienced tech or watch a reference if it's unfamiliar. For a new surgeon, I study their preference card and, early in the case, I watch their pace and hand cues closely and ask concise questions when appropriate so I learn how they like things. I'm honest if I haven't done something — I'd rather say I want to confirm a step than guess and compromise the field. Over a few cases I build the anticipation. Surgery keeps evolving with robotics and new devices, so staying coachable and prepared is part of doing this well long-term.\"\n\nTip: Prep the steps and trays, study the preference card, read cues, ask rather than guess, stay coachable.", "B", "M", null, {"t":0,"f":["How is scrubbing a robotic case different for you?","The surgeon is at a console, so my role shifts to docking the robot, exchanging instruments at the arms, troubleshooting the system, and still managing counts and the sterile field around it."]}],
 ["Why", "Why do you want to work as a surgical tech here, and what makes someone good at it?", "**Why they ask:** they want genuine motivation and self-awareness about the demands of the role.\n\n**Answer:**\n\"I like that surgery is precise, high-stakes work where preparation and discipline directly protect a patient — there's immediate, tangible value in doing it well. What makes someone good at it is reliability under pressure: being set up right, anticipating, keeping an unbreakable standard on sterility and counts, and staying calm when a case gets hard. I'm drawn to your facility because of the case mix and the chance to keep building my skills, and I'd want to learn your preference cards and team flow quickly so I'm an asset in the room. I take the sterile field and counts as non-negotiable, and I want to be the scrub a surgeon is glad to see on a tough case.\"\n\nTip: Connect precision and patient safety to your strengths, and show you'll learn their flow and stay.", "B", "E", null, {"t":0,"f":["What part of the job do you find most demanding?","Staying fully focused and anticipating for long, complex cases without letting discipline slip late in a shift — that endurance is exactly where sterility and counts can't waver."]}]
 ]);
+
+// hc-surgtech — deepen
+QB["hc-surgtech"] = (QB["hc-surgtech"] || []).concat([
+[
+"Sterile Field",
+"How do you maintain a sterile field?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Proper scrub and gowning, opening supplies correctly, keeping sterile items above waist level and in view, and calling out breaks.\"\n\nTip: Call out breaks.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What do you do if contamination happens?",
+"Replace the contaminated item and inform the team."
+]
+}
+],
+[
+"Counts",
+"Why are surgical counts important?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"They prevent retained sponges, needles and instruments. Counts are done before, during and after procedures with the circulator.\"\n\nTip: Retained items.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if a count is wrong?",
+"Stop, search and use imaging if needed before closing."
+]
+}
+],
+[
+"Instruments",
+"How do you prepare instruments?",
+"**Why they ask:** preparation.\n\n**Answer:**\n\"Check instruments for function, arrange in order of use, know the procedure and surgeon preferences.\"\n\nTip: Preference cards.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a preference card?",
+"A list of a surgeon's preferred supplies and instruments."
+]
+}
+],
+[
+"Anticipation",
+"How do you anticipate the surgeon's needs?",
+"**Why they ask:** skill.\n\n**Answer:**\n\"Know procedure steps, watch the field, and have the next instrument ready.\"\n\nTip: Know the steps.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you learn new procedures?",
+"Study, observe and ask experienced techs."
+]
+}
+],
+[
+"Specimens",
+"How do you handle surgical specimens?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Label correctly, confirm with the surgeon, use proper containers and solutions, and document chain of custody.\"\n\nTip: Correct labels.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why are specimen errors serious?",
+"They can lead to wrong diagnoses."
+]
+}
+]
+]);

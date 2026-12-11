@@ -15,3 +15,78 @@ QB["hc-dh"] = (QB["hc-dh"] || []).concat([
 ["Scope", "How do you handle local anesthesia and scope-of-practice limits?", "**Why they ask:** scope varies widely by state, and practicing outside it is a serious liability and ethics issue.\n\n**Answer:**\n\"I only do what my state and my credentials allow, full stop. In states and with the certification where hygienists administer local anesthetic or nitrous, I confirm the medical history and contraindications, use proper technique, aspirate, and monitor the patient. Where I'm not licensed for it, I don't do it — I'll get the dentist. I know my state's dental practice act and I don't assume a procedure I did at a previous job in another state carries over. The honest answer in an interview is that scope isn't about what I feel capable of; it's about what the law and my license authorize, and I stay firmly inside that line.\"\n\nTip: Tie scope to the state practice act and your license, not personal confidence; verify before every state change.", "D", "S", null, {"t":1,"f":["What would you check before administering local anesthetic?","Medical history and contraindications, current medications and allergies, the target site and technique, correct dose limits, and that I aspirate and monitor the patient's response."]}],
 ["Why", "Why do you want this hygienist role with our practice specifically?", "**Why they ask:** they want to see genuine fit and that you'll stay, not just fill a seat.\n\n**Answer:**\n\"I became a hygienist because prevention is where you actually change outcomes — I'd rather keep someone healthy than treat disease that didn't have to happen, and I like the relationships you build seeing patients over years. What draws me to your practice is the emphasis you put on patient education and the time you give per appointment, because I do my best work when I'm not rushed through a mouth. I'd want to know how your recall system and periodontal program work so I can plug in well. I'm looking for a practice where I can do thorough, honest care and grow with the team, and from what I've seen that fits here.\"\n\nTip: Connect your prevention mindset to something specific about their practice, and show you plan to stay.", "B", "E", null, {"t":0,"f":["What would you want to learn in your first month here?","Your charting and recall systems, how you handle periodontal cases and referrals, each dentist's preferences, and the flow so I'm an asset to the schedule quickly."]}]
 ]);
+
+// hc-dh — deepen
+QB["hc-dh"] = (QB["hc-dh"] || []).concat([
+[
+"Periodontal",
+"How do you assess periodontal health?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Probe pocket depths, bleeding, recession and mobility, review X-rays and risk factors, and classify disease.\"\n\nTip: Charting.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What does a 5 mm pocket mean?",
+"Possible periodontitis needing further treatment."
+]
+}
+],
+[
+"Education",
+"How do you motivate patients to improve home care?",
+"**Why they ask:** education.\n\n**Answer:**\n\"Show them their own results, keep advice simple, set small goals and praise progress.\"\n\nTip: Personal results.",
+"B",
+"E",
+null,
+{
+"f": [
+"What aids do you recommend?",
+"Interdental brushes, floss and electric toothbrushes."
+]
+}
+],
+[
+"Radiographs",
+"How do you take quality radiographs safely?",
+"**Why they ask:** technique.\n\n**Answer:**\n\"Correct positioning, ALARA principles, lead or thyroid shielding per guidance, and proper exposure settings.\"\n\nTip: ALARA.",
+"B",
+"E",
+null,
+{
+"f": [
+"How often are bitewings taken?",
+"Based on risk, often every 6–36 months."
+]
+}
+],
+[
+"Medical History",
+"Why review medical history each visit?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Medications and conditions affect treatment, like anticoagulants or the need for antibiotic prophylaxis.\"\n\nTip: Medications.",
+"B",
+"E",
+null,
+{
+"f": [
+"When is antibiotic prophylaxis needed?",
+"For some heart conditions and joint replacements per guidelines."
+]
+}
+],
+[
+"Scope",
+"What can a dental hygienist do?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"Cleanings, scaling and root planing, sealants, fluoride, radiographs and, in some states, local anesthesia.\"\n\nTip: State rules.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is scaling and root planing?",
+"Deep cleaning below the gums."
+]
+}
+]
+]);

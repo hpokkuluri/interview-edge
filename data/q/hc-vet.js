@@ -14,3 +14,78 @@ QB["hc-vet"] = (QB["hc-vet"] || []).concat([
 ["Wellbeing", "Veterinary medicine has high burnout and mental-health challenges. How do you sustain yourself?", "**Why they ask:** the profession has well-documented wellbeing struggles, and they want self-awareness.\n\n**Answer:**\n\"I'm honest that this profession carries real emotional weight — the euthanasias, the financial conflicts, demanding clients, long hours, and the toll of caring deeply — and that the field has sobering burnout and mental-health statistics, so I take my own wellbeing seriously rather than treating it as weakness. Practically that means setting boundaries, not taking every owner's frustration personally, debriefing hard cases with colleagues, and using support systems and professional help when I need them. I try to hold onto the meaningful parts — the animals I help, the good deaths I give, the clients I support — to balance the hard ones. I also believe in a healthy practice culture and teamwork, because isolation makes it worse. I'd want to work somewhere that supports its team's wellbeing. Sustainability is a real skill here, and protecting it is how I stay compassionate and effective over a whole career rather than burning out early.\"\n\nTip: Acknowledge the real burnout risk; sustain with boundaries, peer support, professional help, and connecting to the meaning.", "B", "M", null, {"t":0,"f":["What practice qualities would help you avoid burnout?","A supportive team culture, reasonable scheduling and workload, good support staff, backup for emergencies, and leadership that takes wellbeing seriously — environment matters as much as personal coping for staying in the profession long term."]}],
 ["Why", "Why did you become a veterinarian, and what makes someone good at it?", "**Why they ask:** they want authentic motivation for a demanding, lower-paid-than-expected profession.\n\n**Answer:**\n\"I became a vet because it combines medicine and problem-solving I love with a genuine way to relieve suffering and help both animals and the people who love them. I like the variety — a surgery, a diagnostic puzzle, an emergency, and a wellness visit in one day — and the detective work of diagnosing a patient who can't tell me what's wrong. What makes someone good at it is clinical skill and sound judgment paired with real communication and compassion for owners, plus emotional resilience and honesty, including about cost and prognosis. You also need humility to refer and to keep learning, because no one knows everything across all species and systems. I'm clear-eyed that the debt, pay, and emotional load are real challenges, so I come in with sustainable habits and genuine motivation. The mix of medicine, surgery, relationships, and meaning is exactly the work I want to do well for a long time.\"\n\nTip: Medicine plus relieving suffering plus variety; good vets pair clinical judgment with communication, compassion, resilience, and humility.", "B", "E", null, {"t":0,"f":["What part of the job do you find most challenging?","Balancing the emotional weight — the hard euthanasias and the cases where cost limits care — with staying compassionate and clear-headed; managing that load sustainably is as much a part of the job as the medicine itself."]}]
 ]);
+
+// hc-vet — deepen
+QB["hc-vet"] = (QB["hc-vet"] || []).concat([
+[
+"Client Communication",
+"How do you discuss costs with pet owners?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Give clear estimates with options, explain what's essential versus optional, and respect their budget while recommending the best care possible.\"\n\nTip: Options within budget.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What if the owner can't afford treatment?",
+"Discuss alternatives, payment plans or humane options."
+]
+}
+],
+[
+"Euthanasia",
+"How do you handle euthanasia discussions?",
+"**Why they ask:** compassion.\n\n**Answer:**\n\"Be compassionate and honest about quality of life, explain the process, give the family time and support, and respect their choice.\"\n\nTip: Quality of life.",
+"B",
+"M",
+null,
+{
+"f": [
+"What tool helps assess quality of life?",
+"Quality-of-life scales like HHHHHMM."
+]
+}
+],
+[
+"Emergencies",
+"How do you triage emergencies?",
+"**Why they ask:** clinical judgment.\n\n**Answer:**\n\"Assess airway, breathing and circulation first, prioritize critical cases, stabilize and then diagnose.\"\n\nTip: ABCs.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a common dog emergency?",
+"Gastric dilatation-volvulus (bloat)."
+]
+}
+],
+[
+"Team",
+"How do you work with technicians and staff?",
+"**Why they ask:** teamwork.\n\n**Answer:**\n\"Delegate appropriately, communicate clearly and respect their skills.\"\n\nTip: Delegate.",
+"B",
+"E",
+null,
+{
+"f": [
+"What can vet techs do?",
+"Many tasks like anesthesia monitoring and blood draws, per state rules."
+]
+}
+],
+[
+"Wellbeing",
+"How do you manage compassion fatigue?",
+"**Why they ask:** self-care.\n\n**Answer:**\n\"Set boundaries, rest, peer support and professional help when needed.\"\n\nTip: Peer support.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why is it common in veterinary medicine?",
+"Emotional cases, euthanasia and client conflicts."
+]
+}
+]
+]);
