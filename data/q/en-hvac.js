@@ -16,3 +16,50 @@ QB["en-hvac"] = (QB["en-hvac"] || []).concat([
 ["Fundamentals", "What's the difference between a ton of cooling, EER, SEER, and COP?", "**Why they ask:** these units come up constantly and reveal fluency.\n\n**Answer:**\n\"A ton of cooling is 12,000 Btu per hour — historically the rate to melt a ton of ice in a day. EER is the efficiency at a single rated condition — Btu/h of cooling per watt of input. SEER is a seasonal average across a range of conditions, so it reflects part-load performance better for residential equipment. COP is a dimensionless ratio of useful output to energy input and applies to both cooling and heating — a heat pump with a COP of 3.5 delivers 3.5 units of heat per unit of electricity. I use the right metric for the context: SEER for residential comparisons, COP or kW/ton for chillers.\"\n\nTip: 1 ton = 12,000 Btu/h; EER = point efficiency, SEER = seasonal, COP = dimensionless output/input ratio.", "B", "M", null, {"f":["Why is kW/ton used for chillers instead of SEER?","Large chillers are rated by the input power per ton of cooling (kW/ton — lower is better) at standard conditions, which is the convention for commercial plant equipment, whereas SEER is a residential/light-commercial metric."]}],
 ["Closing", "Why mechanical/HVAC design, and what makes a good design engineer?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I like that it blends physics with real buildings people live and work in — comfort, health, and energy all come down to decisions I make, and I can see them running. A good HVAC designer is rigorous on the fundamentals, calcs and codes done right, but also practical: aware of cost, constructability, maintenance, and how the building will actually be operated, not just the ideal on paper. And it's collaborative — the best designs come from coordinating well with the architect and other engineers rather than defending my ducts in isolation. Getting a building to run quietly, efficiently, and comfortably is satisfying work.\"\n\nTip: Physics applied to real buildings; rigor on calcs and code plus practicality on cost, constructability, and operation.", "B", "M", null, {"f":["What's a mistake junior engineers make?","Oversizing 'to be safe.' Oversized equipment short-cycles, dehumidifies poorly, and wastes energy and money. Good load calcs and honest safety factors beat padding everything."]}]
 ]);
+
+// en-hvac — deepen
+QB["en-hvac"] = (QB["en-hvac"] || []).concat([
+[
+"Loads",
+"How do you calculate HVAC loads?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Use ASHRAE methods considering envelope, solar gain, occupancy, lighting, equipment and ventilation, with software like Trane TRACE or Carrier HAP.\"\n\nTip: ASHRAE.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why is ventilation load important?",
+"Outdoor air can be a large share of load."
+]
+}
+],
+[
+"Systems",
+"How do you choose an HVAC system?",
+"**Why they ask:** design.\n\n**Answer:**\n\"Consider building type, loads, energy goals, budget, space and maintenance — like VAV, VRF or chilled beams.\"\n\nTip: Trade-offs.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is VRF?",
+"Variable refrigerant flow systems serving multiple zones."
+]
+}
+],
+[
+"Codes",
+"Which codes govern HVAC design?",
+"**Why they ask:** codes.\n\n**Answer:**\n\"Mechanical codes like IMC, ASHRAE 62.1 for ventilation and 90.1 for energy.\"\n\nTip: 62.1 and 90.1.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does ASHRAE 62.1 cover?",
+"Ventilation for acceptable indoor air quality."
+]
+}
+]
+]);

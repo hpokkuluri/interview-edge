@@ -16,3 +16,50 @@ QB["en-surveyor"] = (QB["en-surveyor"] || []).concat([
 ["Behavioral", "Tell me about a challenging survey and how you handled it.", "**Why they ask:** real problem-solving.\n\n**Answer (example):**\n\"I had a boundary where the deed, an old fence, and a neighbor's recent survey all disagreed. I researched the chain of title and adjoining deeds, searched for and found an original monument that most of the parties had overlooked, and anchored the determination to it per the evidence hierarchy. I documented the reasoning clearly and walked the client through why the fence wasn't the line. It resolved without litigation. It reinforced that research and evidence, not just measurement, win boundary questions.\"\n\nTip: Show research, evidence-based reasoning, and clear client communication.", "D", "M", null, {"f":["What if the parties still disputed it after your determination?","I'd provide my documented analysis; ultimately a boundary dispute is resolved by agreement between owners or by a court, not by me."]}],
 ["Closing", "What makes a strong surveyor?", "**Why they ask:** self-awareness and role fit.\n\n**Answer:**\n\"Precision and patience in the field and the math, genuine understanding of boundary law and evidence — not just running instruments — and the integrity to stand behind a determination and stay within your competence. Good documentation matters because others rely on your record for decades. And you need judgment: knowing when a problem is a measurement issue versus a legal one, and the honesty to say when something needs a lawyer or a court. It's a profession where carelessness has real legal consequences.\"\n\nTip: Precision + boundary-law knowledge + integrity + documentation.", "B", "E", null, {"f":["Why is documentation such a big deal in surveying?","Your records become the evidence the next surveyor and any court rely on; good documentation protects clients, successors, and you."]}]
 ]);
+
+// en-surveyor — deepen
+QB["en-surveyor"] = (QB["en-surveyor"] || []).concat([
+[
+"Equipment",
+"Which surveying equipment do you use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Total stations, GNSS receivers, levels, laser scanners and drones.\"\n\nTip: GNSS.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is RTK GPS?",
+"Real-time kinematic GPS giving centimeter accuracy."
+]
+}
+],
+[
+"Boundaries",
+"How do you resolve a boundary dispute?",
+"**Why they ask:** legal surveying.\n\n**Answer:**\n\"Research deeds and records, find monuments, measure, analyze evidence by legal principles and document findings.\"\n\nTip: Evidence hierarchy.",
+"D",
+"M",
+null,
+{
+"f": [
+"What ranks highest in boundary evidence?",
+"Original monuments usually outrank measurements."
+]
+}
+],
+[
+"Accuracy",
+"How do you ensure survey accuracy?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Calibrated equipment, closed traverses, redundant measurements and checking against control.\"\n\nTip: Redundancy.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a traverse closure?",
+"How well a closed survey returns to its start point."
+]
+}
+]
+]);

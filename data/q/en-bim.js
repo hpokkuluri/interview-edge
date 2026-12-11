@@ -16,3 +16,50 @@ QB["en-bim"] = (QB["en-bim"] || []).concat([
 ["Behavioral", "Tell me about a coordination problem you helped resolve.", "**Why they ask:** real experience and process.\n\n**Answer (example):**\n\"On a project, a major MEP run clashed repeatedly with structure in a tight ceiling. Rather than ping-pong clash reports, I pulled the trades into a live model-walk, we saw the real constraint together, and the structural engineer adjusted a penetration while MEP rerouted slightly. We resolved what had been a recurring clash in one session. It reminded me that the model is a communication tool — getting people around it beats trading reports.\"\n\nTip: Show you used the model to get people solving together, not just reporting clashes.", "D", "M", null, {"f":["Why is a live model-walk often better than clash reports?","People see the real constraint and trade-offs together and decide on the spot, instead of days of back-and-forth over a spreadsheet of clashes."]}],
 ["Closing", "What makes a strong BIM manager?", "**Why they ask:** self-awareness and role fit.\n\n**Answer:**\n\"A mix of technical depth — you have to actually know the tools and how models are built — and the people and process skills to run coordination across trades who don't always want to cooperate. You need standards discipline without being a bureaucrat, and the judgment to make BIM proportional to what the project needs. The best BIM managers are measured by rework and conflicts avoided in the field, not by how elaborate the model looks on screen.\"\n\nTip: Technical depth + coordination/people skills + proportional, outcome-focused rigor.", "B", "E", null, {"f":["What outcome tells you BIM worked on a project?","Fewer field clashes, RFIs, and change orders than a comparable non-coordinated job — problems solved digitally before the field hit them."]}]
 ]);
+
+// en-bim — deepen
+QB["en-bim"] = (QB["en-bim"] || []).concat([
+[
+"BIM Execution",
+"What is a BIM execution plan?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"A document defining BIM goals, roles, model standards, levels of development, software, file exchange and coordination processes.\"\n\nTip: LOD.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is LOD?",
+"Level of development describing model detail and reliability."
+]
+}
+],
+[
+"Clash Detection",
+"How do you run clash detection?",
+"**Why they ask:** coordination.\n\n**Answer:**\n\"Combine discipline models in tools like Navisworks, run clash tests, group and assign issues, and track resolution in coordination meetings.\"\n\nTip: Track resolution.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a soft clash?",
+"A clearance or access violation rather than physical overlap."
+]
+}
+],
+[
+"Standards",
+"Which BIM standards do you follow?",
+"**Why they ask:** standards.\n\n**Answer:**\n\"ISO 19650 for information management, company standards for naming, layers and families.\"\n\nTip: ISO 19650.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why do naming standards matter?",
+"They keep models organized and searchable."
+]
+}
+]
+]);

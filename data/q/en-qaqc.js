@@ -15,3 +15,50 @@ QB["en-qaqc"] = (QB["en-qaqc"] || []).concat([
 ["Scenario", "A batch of in-place concrete comes back below the specified 28-day strength. How do you handle it?", "**Why they ask:** low-strength concrete is a classic high-stakes QC scenario.\n\n**Answer:**\n\"This is a documented nonconformance, and I'd handle it methodically rather than panic or paper over it. First, verify the data — confirm the cylinders were made, cured, and tested properly, since a testing error can produce a false low; check whether it's a single outlier or a real trend across the pour. If the low strength looks real, I open an NCR and bring in the structural engineer of record, because whether below-spec concrete is acceptable is an engineering judgment, not a field call. The standard next step is often in-place evaluation — core samples drilled from the actual structure and tested, which per ACI criteria can demonstrate the in-place concrete is adequate even if cylinders were low. Depending on results the engineer may accept it as-is with analysis, require strengthening, or require removal and replacement. I document the whole investigation and disposition and close the NCR. The non-negotiable is that the structure's adequacy is confirmed by the engineer, not assumed.\"\n\nTip: Treat it as an NCR — first verify the test data (rule out a curing/testing error or outlier), then engage the structural engineer; typical path is in-place core testing (ACI criteria), after which the engineer accepts-as-is with analysis, requires strengthening, or orders removal. Adequacy is the engineer's call, fully documented.", "D", "X", null, {"t":1,"f":["Why take cores from the structure rather than rely on the low cylinder breaks?","Because cylinders can be low due to sampling, curing, or testing problems and don't always reflect the actual in-place concrete; cores taken from the structure test what was really built, and ACI provides acceptance criteria for evaluating in-place strength from them."]}],
 ["Closing", "Why QA/QC, and what makes someone good at construction quality?", "**Why they ask:** motivation and fit for a detail-driven, sometimes unpopular, integrity-heavy role.\n\n**Answer:**\n\"I like that quality is where the real standards of a project get upheld — it's detail-oriented, technical, and it genuinely determines whether what gets built is sound and lasts. The best QA/QC people combine deep knowledge of the specs, codes, and testing with disciplined documentation and the backbone to hold the line when there's schedule pressure to let something slide. You have to be able to say 'this doesn't conform' and make it stick, but do it in a way that solves the problem and keeps a working relationship with the production team rather than becoming the person everyone avoids. It takes integrity above all — the willingness to write the NCR and insist on the engineer's call instead of burying a problem that'll be invisible once it's covered up. Knowing that the quality record I build is what proves a structure was built right, and protects the people who'll use it, is what makes the work matter.\"\n\nTip: Quality is where a project's standards are upheld — rewarding deep spec/code/testing knowledge, disciplined documentation, and the backbone to hold the line under schedule pressure while still partnering with production; above all it takes the integrity to document problems rather than bury covered-up defects.", "B", "E", null, {"f":["What's the hardest part of the job?","Holding the quality line against schedule and cost pressure — being the person who stops a pour or writes up nonconforming work when everyone wants to keep moving — and doing it firmly but collaboratively so issues get fixed rather than hidden."]}]
 ]);
+
+// en-qaqc — deepen
+QB["en-qaqc"] = (QB["en-qaqc"] || []).concat([
+[
+"QC Plan",
+"What goes into a construction QC plan?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Organization, inspection and test plans, submittal reviews, hold points, nonconformance process and documentation.\"\n\nTip: Hold points.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a hold point?",
+"A stage where work stops until inspection approval."
+]
+}
+],
+[
+"Nonconformance",
+"How do you handle nonconforming work?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Document it, assess impact, agree disposition — repair, replace or accept — with engineering approval, and track to closure.\"\n\nTip: Track to closure.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is root cause analysis?",
+"Finding why a problem happened to prevent recurrence."
+]
+}
+],
+[
+"Inspections",
+"What inspections do you perform?",
+"**Why they ask:** inspections.\n\n**Answer:**\n\"Material receiving, installation checks, testing like concrete cylinders, welding inspections and final walkdowns.\"\n\nTip: Testing.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why test concrete cylinders?",
+"To verify concrete strength meets specs."
+]
+}
+]
+]);

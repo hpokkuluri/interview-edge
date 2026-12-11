@@ -15,3 +15,50 @@ QB["en-transport"] = (QB["en-transport"] || []).concat([
 ["Process", "How do permitting, funding and public involvement shape a transportation project?", "**Why they ask:** real projects live inside a public process, and they want to know you understand it.\n\n**Answer:**\n\"Public projects run through a process the technical design has to fit. Larger projects need environmental review — in the U.S., NEPA at the federal level and state equivalents — which affects schedule and scope. Funding often comes from federal, state and local sources with their own requirements and timelines, so the design has to match the committed budget. And public involvement is real, not a formality: residents and stakeholders weigh in, and their input can reshape a project, so I engage early and explain trade-offs in plain language. I coordinate with utilities, right-of-way and multiple agencies. Being effective means being a good engineer and a good navigator of this process, because a technically perfect design that ignores funding, environmental rules or the community won't get built.\"\n\nTip: Fit the design to environmental review, funding constraints and genuine public input — the process is part of the engineering.", "B", "M", null, {"f":["Why engage the public early rather than at the end?","Because stakeholder input can legitimately reshape a project — surfacing it early avoids costly late redesign and builds support for what gets built."]}],
 ["Closing", "Why transportation engineering, and what makes someone good at it?", "**Why they ask:** motivation and fit for a public-service technical discipline.\n\n**Answer:**\n\"I like that the work is tangible and public — you design something thousands of people use every day, and when you fix a dangerous intersection or smooth a bad corridor, real people are safer and their commutes are better. What makes someone good at it is solid technical and analytical skill, deep respect for the standards and the safety research behind them, sound judgment to know when to apply a standard versus seek an exception, and the communication skills to work with the public and agencies. You also need to genuinely care about safety and serving all users. It's engineering in direct service of the community, and that's what draws me to it.\"\n\nTip: Technical and analytical skill, respect for safety standards, sound judgment, and public communication — in service of safety.", "B", "M", null, {"f":["What's an underrated skill for a transportation engineer?","Communication — explaining trade-offs clearly to the public and agencies is often what determines whether good engineering actually gets built."]}]
 ]);
+
+// en-transport — deepen
+QB["en-transport"] = (QB["en-transport"] || []).concat([
+[
+"Traffic Studies",
+"How do you conduct a traffic impact study?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Collect existing counts, estimate trips from the new development using trip generation rates, distribute them on the network, analyze level of service and recommend mitigations.\"\n\nTip: Trip generation.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is level of service?",
+"A grade from A to F describing traffic operations."
+]
+}
+],
+[
+"Safety",
+"How do you improve road safety?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Analyze crash data, use proven countermeasures like roundabouts, better lighting and pedestrian crossings, and follow Safe System principles.\"\n\nTip: Safe System.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why are roundabouts safer?",
+"Lower speeds and fewer conflict points."
+]
+}
+],
+[
+"Signals",
+"How do you time traffic signals?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Use traffic volumes to set cycle lengths and splits, coordinate corridors and consider pedestrians.\"\n\nTip: Coordination.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a cycle length?",
+"The time for a full sequence of signal phases."
+]
+}
+]
+]);

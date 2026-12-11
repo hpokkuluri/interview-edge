@@ -15,3 +15,50 @@ QB["en-controls-proj"] = (QB["en-controls-proj"] || []).concat([
 ["Scenario", "At 40% complete the CPI is 0.85 and SPI is 0.90. What do you do?", "**Why they ask:** integrated analysis and action.\n\n**Answer:**\n\"Those indices say we're over cost and behind schedule, and 40% in is early enough to matter. First I'd verify the data is real — progress measured correctly, costs fully accrued — because a bad number leads to a bad decision. Then I'd diagnose the drivers: which WBS elements and which activities are driving the variances, and is the cause one-time or systemic? I'd forecast a revised EAC and completion date, quantify the gap, and bring options to the team: productivity improvement, resequencing or compressing the critical path, scope or contingency decisions. The forecast plus concrete options is what turns a bad trend into a decision.\"\n\nTip: Validate the data, isolate the drivers by WBS/activity, forecast the revised outcome, and present concrete recovery options.", "D", "S", null, {"t":1,"f":["Why check data validity before raising the alarm?","Progress or cost errors are common; acting on a wrong number wastes credibility and effort — confirm the variance is real before diagnosing and forecasting."]}],
 ["Closing", "Why project controls as a career?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like being the objective, data-driven voice on a project — the one who can say clearly where we stand and where we're heading, independent of optimism or pressure. It blends analytics, scheduling, cost, and risk, and it has real influence: good controls genuinely change outcomes by catching problems early. I enjoy turning messy project reality into a clear picture that helps people make better decisions, and the work scales to huge, complex programs. That mix of rigor, foresight, and impact is exactly what draws me to it.\"\n\nTip: The objective, data-driven forecaster whose early warnings change outcomes — analytics, cost, schedule, and risk combined.", "B", "M", null, {"f":["What makes a strong project controls engineer?","Analytical rigor, integrity under pressure to not soften bad news, strong scheduling and cost fundamentals, and the ability to turn data into clear, actionable insight."]}]
 ]);
+
+// en-controls-proj — deepen
+QB["en-controls-proj"] = (QB["en-controls-proj"] || []).concat([
+[
+"Scheduling",
+"How do you build a project schedule?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Break down work with a WBS, define activities and durations, link logic, resource-load and baseline it in Primavera P6 or similar.\"\n\nTip: Logic links.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the critical path?",
+"The longest path of activities determining project duration."
+]
+}
+],
+[
+"Earned Value",
+"How does earned value work?",
+"**Why they ask:** cost control.\n\n**Answer:**\n\"Compare planned value, earned value and actual cost to calculate schedule and cost variances and indices like SPI and CPI.\"\n\nTip: CPI and SPI.",
+"D",
+"M",
+null,
+{
+"f": [
+"What does CPI below 1 mean?",
+"Over budget for work done."
+]
+}
+],
+[
+"Change",
+"How do you manage change orders?",
+"**Why they ask:** control.\n\n**Answer:**\n\"Log, estimate impact on cost and schedule, get approvals and update baselines and forecasts.\"\n\nTip: Update forecasts.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a baseline?",
+"The approved plan used to measure performance."
+]
+}
+]
+]);

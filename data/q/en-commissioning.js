@@ -16,3 +16,50 @@ QB["en-commissioning"] = (QB["en-commissioning"] || []).concat([
 ["Behavioral", "Tell me about a time you found a significant issue during commissioning.", "**Why they ask:** real impact and judgment.\n\n**Answer (example):**\n\"On one project trend data showed several air handlers were heating and cooling simultaneously for hours a day — the heating valves were leaking through and the controls weren't sequencing the coils properly. It hadn't been noticed because spaces were comfortable; it was just quietly wasting a lot of energy. I documented it with the trends, worked with the controls contractor to correct the programming and the mechanical contractor to address the valves, and retested. The owner got the energy penalty fixed before it ran for years. It reinforced for me that trending catches what a snapshot test never will.\"\n\nTip: Pick a real find, show how data surfaced it, how you routed and verified the fix, and the owner impact.", "D", "M", null, {"f":["How did you catch it when spaces were comfortable?","The occupants were fine, but the trend logs showed heating and cooling energy fighting each other — comfort can hide serious inefficiency, which is why I trend rather than rely only on walk-throughs."]}],
 ["Closing", "What makes a strong commissioning engineer?", "**Why they ask:** self-awareness and role fit.\n\n**Answer:**\n\"Broad systems knowledge across HVAC, controls, and electrical, because the value is in how systems interact, not any one piece. Rigor and good documentation, since the issues log and reports are the product. Independence and the backbone to report what you actually find, even when it's inconvenient for the team — the owner is relying on an honest check. And people skills: you're coordinating designers and contractors who may feel scrutinized, so you keep it factual and collaborative rather than adversarial. Curiosity about why a system misbehaves is what separates finding symptoms from finding root causes.\"\n\nTip: Systems breadth + rigor + independence + collaboration + root-cause curiosity.", "B", "E", null, {"f":["Why does independence matter for the commissioning authority?","Because the owner is paying for an unbiased verification; if the Cx agent is too tied to the design or construction team, the check loses its credibility and value."]}]
 ]);
+
+// en-commissioning — deepen
+QB["en-commissioning"] = (QB["en-commissioning"] || []).concat([
+[
+"Process",
+"Walk me through the commissioning process.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Owner's project requirements, design review, commissioning plan, functional testing, issues log, training and final report.\"\n\nTip: OPR.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is the OPR?",
+"The owner's project requirements document."
+]
+}
+],
+[
+"Testing",
+"How do you perform functional performance tests?",
+"**Why they ask:** testing.\n\n**Answer:**\n\"Write test scripts from design intent, test systems under different modes, record results and track issues to resolution.\"\n\nTip: Design intent.",
+"B",
+"M",
+null,
+{
+"f": [
+"What's an example?",
+"Testing an air handler's response to occupancy changes."
+]
+}
+],
+[
+"Value",
+"Why should owners invest in commissioning?",
+"**Why they ask:** value.\n\n**Answer:**\n\"It finds issues before occupancy, improves energy performance and reduces warranty problems.\"\n\nTip: Energy savings.",
+"B",
+"E",
+null,
+{
+"f": [
+"When should commissioning start?",
+"During design, not just at the end."
+]
+}
+]
+]);
