@@ -16,3 +16,106 @@ QB["fa-loansvc"] = (QB["fa-loansvc"] || []).concat([
 ["Data Integrity", "Why is data accuracy so critical in loan servicing?", "**Why they ask:** servicing errors directly harm borrowers and create liability.\n\n**Answer:**\n\"Because almost every downstream outcome depends on the account data being right, and the consequences of errors land on real people. A misapplied payment can show a current borrower as 30 days late, which hits their credit score and can cascade. A wrong escrow analysis overcharges or undercharges someone's housing payment. An inaccurate payoff figure or a failure to release a lien clouds someone's title after they've paid. Incorrect credit reporting triggers disputes and FCRA liability. And bad data feeds bad investor reporting and reconciliation breaks. So I'm careful about applying payments correctly, documenting account changes, resolving discrepancies rather than letting them ride, and taking error-resolution requests seriously — under RESPA borrowers have the right to request corrections and I have to investigate and respond. The theme is that in servicing, sloppy data isn't a back-office annoyance; it directly damages a borrower's finances and exposes the servicer to real regulatory and legal risk.\"\n\nTip: Account data drives every outcome — misapplied payments wrongly report delinquency, bad escrow mis-charges housing costs, wrong payoffs cloud title, inaccurate credit reporting creates FCRA liability, and errors break investor reconciliation — so apply payments correctly, document changes, and take RESPA error-resolution requests seriously.", "B", "M", null, {"f":["What rights does a borrower have if they spot a servicing error?","Under RESPA they can submit a notice of error or request for information, and the servicer must acknowledge and investigate within set timeframes and correct any error or explain why none occurred — a formal, deadline-bound process, not an informal courtesy."]}],
 ["Closing", "Why loan servicing, and what makes someone good at it?", "**Why they ask:** motivation and fit for a detail-driven, compliance-heavy, borrower-facing role.\n\n**Answer:**\n\"I'm drawn to the mix of precise numbers work and genuine impact on people — a loan isn't an abstraction, it's usually someone's home, and doing servicing well keeps their accounting right and gives them real help when they hit trouble. The best people in this role are meticulous with detail and reconciliation, fluent enough in the regulations to stay compliant without being paralyzed by them, and able to switch between the analytical side — escrow math, investor reporting, portfolio trends — and the human side of a borrower in distress. It also takes integrity and composure: being accurate and fair even when a borrower is upset or a deadline is tight, and never cutting a compliance corner, because the costs of getting servicing wrong fall on vulnerable people and on the institution. That combination of rigor and fairness is what makes the work satisfying to me.\"\n\nTip: It blends precise numbers and regulation with real impact on people's homes — rewarding meticulous detail and reconciliation, regulatory fluency, the ability to move between analytics and borrower hardship, and the integrity to stay accurate, fair and compliant under pressure.", "B", "E", null, {"f":["What's the hardest part of the job?","Balancing strict compliance and accurate accounting with genuine empathy for borrowers in hardship — staying precise and within the rules while still treating a stressed homeowner as a person and finding them the right, honestly-explained option."]}]
 ]);
+
+// Loan Servicing Specialist — part 2
+QB["fa-loansvc"] = (QB["fa-loansvc"] || []).concat([
+[
+"Systems",
+"Which loan servicing systems have you used?",
+"**Why they ask:** tooling.\n\n**Answer:**\n\"Platforms like Black Knight MSP or Sagent for mortgages, plus document imaging, call center tools and reporting. Accurate data entry is key because every payment and notice depends on it.\"\n\nTip: Name the platform.",
+"B",
+"E",
+null,
+{
+"f": [
+"What happens if borrower data is wrong?",
+"Misapplied payments, wrong notices and compliance risk."
+]
+}
+],
+[
+"Customer Service",
+"How do you handle a borrower in financial hardship?",
+"**Why they ask:** empathy and compliance.\n\n**Answer:**\n\"Listen, explain options like forbearance or modification, collect required documents, follow timelines under RESPA, and set clear next steps. Treat them respectfully; many are stressed.\"\n\nTip: Explain options clearly.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is forbearance?",
+"A temporary pause or reduction in payments."
+]
+}
+],
+[
+"Escrow",
+"A borrower's escrow shortage raised their payment. How do you explain it?",
+"**Why they ask:** common call.\n\n**Answer:**\n\"Explain that taxes or insurance went up, show the escrow analysis, and offer options to pay the shortage in full or spread it over 12 months.\"\n\nTip: Show the analysis.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is an escrow cushion?",
+"An extra amount, usually up to two months, kept to cover increases."
+]
+}
+],
+[
+"Compliance",
+"What is RESPA and what does it require of servicers?",
+"**Why they ask:** regulation.\n\n**Answer:**\n\"RESPA sets rules on escrow accounts, servicing transfers, error resolution, information requests and loss mitigation timelines. Servicers must acknowledge and respond to borrower notices within set deadlines.\"\n\nTip: Deadlines matter.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a qualified written request?",
+"A borrower's written request about servicing errors or information, requiring timely response."
+]
+}
+],
+[
+"Transfers",
+"What happens when a loan servicing is transferred?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Both servicers send notices to the borrower, there's a 60-day grace period where payments to the old servicer aren't late, and data and documents are transferred and validated.\"\n\nTip: 60-day grace period.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the biggest risk in a transfer?",
+"Missing data or payments, leading to wrong late fees or escrow errors."
+]
+}
+],
+[
+"Foreclosure",
+"What happens before foreclosure can start?",
+"**Why they ask:** process knowledge.\n\n**Answer:**\n\"Early intervention contacts, loss mitigation reviews, and in many cases a 120-day delinquency waiting period under federal rules. Servicers can't dual-track if a complete loss mitigation application is under review.\"\n\nTip: No dual tracking.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is dual tracking?",
+"Pursuing foreclosure while reviewing a loss mitigation application."
+]
+}
+],
+[
+"Quality",
+"How do you ensure quality in servicing?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Checklists, second reviews on payoffs and modifications, sampling of calls and files, and tracking errors by type to fix root causes.\"\n\nTip: Second review on payoffs.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why are payoffs high risk?",
+"Errors can release liens incorrectly or overcharge borrowers."
+]
+}
+]
+]);

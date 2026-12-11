@@ -14,3 +14,120 @@ QB["fs-fund"] = (QB["fs-fund"] || []).concat([
 ["Behavioral", "Tell me about a time you caught an error others missed.", "**Why they ask:** attention to detail and the courage to flag problems are the heart of the role.\n\n**Answer:**\n\"I'd describe a reconciliation or NAV review where a number looked slightly off and, rather than assume it was a rounding or timing thing, I traced it to the source. Often it's something like a price that didn't update, a missed accrual, or an allocation applied to the wrong investor. The point I'd make is that I didn't let a small, unexplained difference slide — in fund accounting a 'small' difference can mean the NAV is wrong and investors are transacting on it. I confirmed the root cause, corrected it before the NAV was released, and where useful flagged a process gap so it wouldn't recur. The instinct to chase down anything that doesn't reconcile, instead of explaining it away, is exactly what keeps the fund's numbers trustworthy.\"\n\nTip: Show you investigate unexplained differences to root cause and fix them before publishing, not after.", "B", "M", null, {"t":0,"f":["Why not just let a tiny difference go to save time?","Because a small discrepancy can be the visible tip of a real error affecting the NAV, and once an incorrect NAV is published and transacted on, fixing it means restatements and investor remediation — far more costly than investigating up front."]}],
 ["Why", "Why fund accounting, and what makes someone good at it?", "**Why they ask:** they want genuine fit for a precise, controls-driven, deadline-heavy role.\n\n**Answer:**\n\"I like that fund accounting is exacting work with real consequences — the NAV I produce is the actual price investors buy and sell at, so accuracy isn't abstract, it's directly protecting people's money. What makes someone good at it is a combination of genuine attention to detail, discipline around controls and reconciliation, comfort with deadlines, and the integrity to never force a number or cut a corner under time pressure. You also have to understand the instruments and the fund terms well enough to know when something looks wrong. I'm drawn to this role because I want to own that reliability, keep building my technical knowledge across fund types and valuation, and be the person whose numbers people trust.\"\n\nTip: Connect precision and investor impact to your strengths; stress controls discipline and integrity under deadline pressure.", "B", "M", null, {"t":0,"f":["What part of the job would you find most challenging?","Holding the accuracy standard firmly during a tight close when everything wants to go fast — resisting the pull to rush the review is where the discipline really gets tested."]}]
 ]);
+
+// Fund Accountant — part 2
+QB["fs-fund"] = (QB["fs-fund"] || []).concat([
+[
+"Fund Types",
+"How does accounting differ for hedge funds and private equity funds?",
+"**Why they ask:** fund knowledge.\n\n**Answer:**\n\"Hedge funds trade liquid securities, calculate NAV daily or monthly, and manage subscriptions and redemptions. PE funds hold illiquid investments valued quarterly, work with capital calls and distributions, and calculate carried interest with waterfalls.\"\n\nTip: Liquid versus illiquid.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an open-ended fund?",
+"A fund that allows ongoing subscriptions and redemptions."
+]
+}
+],
+[
+"Waterfall",
+"Explain a distribution waterfall.",
+"**Why they ask:** PE fund accounting.\n\n**Answer:**\n\"Distributions go first to return LP capital, then a preferred return like 8%, then a GP catch-up, then a split like 80/20 between LPs and GP. European waterfalls apply to the whole fund; American waterfalls are deal by deal.\"\n\nTip: European versus American.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is clawback?",
+"GP repaying carry if later losses mean it was overpaid."
+]
+}
+],
+[
+"Fair Value",
+"How does ASC 820 fair value hierarchy work?",
+"**Why they ask:** valuation.\n\n**Answer:**\n\"Level 1 uses quoted prices in active markets; Level 2 uses observable inputs like similar securities; Level 3 uses unobservable inputs like models. Level 3 needs the most judgment and disclosure.\"\n\nTip: Level 3 needs judgment.",
+"B",
+"M",
+null,
+{
+"f": [
+"Give an example of a Level 3 asset.",
+"A private company investment valued with a DCF."
+]
+}
+],
+[
+"Expenses",
+"How are fund expenses allocated?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"According to the fund documents: some expenses go to the fund, some to the manager. Shared expenses across funds are allocated fairly, often by assets or commitments, and documented. Regulators focus on correct allocation.\"\n\nTip: Follow the LPA.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is the LPA?",
+"The limited partnership agreement that defines fund terms."
+]
+}
+],
+[
+"Systems",
+"Which systems do fund accountants use?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Fund accounting platforms like Investran, Geneva or eFront, Excel for reconciliations, and administrator portals. Data flows from custodians, prime brokers and pricing vendors.\"\n\nTip: Name the ones you've used.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a fund administrator?",
+"A third party that handles fund accounting and investor services for the manager."
+]
+}
+],
+[
+"Audit",
+"How do you prepare for a fund audit?",
+"**Why they ask:** year-end.\n\n**Answer:**\n\"Prepare financial statements and schedules of investments, support valuations, reconcile cash and positions, document capital activity and fees, and respond to auditor requests quickly.\"\n\nTip: Valuation support is key.",
+"B",
+"M",
+null,
+{
+"f": [
+"What do auditors focus on in funds?",
+"Valuations, fees and capital activity."
+]
+}
+],
+[
+"Regulation",
+"What regulatory filings affect funds?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"In the US, Form PF for private fund advisers, Form ADV, and for some funds Form N-PORT. Newer SEC private fund rules also cover reporting and fee transparency.\"\n\nTip: Mention Form PF.",
+"D",
+"M",
+null,
+{
+"f": [
+"Who files Form PF?",
+"Registered investment advisers to private funds above certain thresholds."
+]
+}
+],
+[
+"Scenario",
+"The NAV is off from the administrator's by a small amount. What do you do?",
+"**Why they ask:** reconciliation.\n\n**Answer:**\n\"Compare positions, prices, cash, accruals and fees line by line to find the break, agree on the right figure with evidence, correct it before release, and record the cause.\"\n\nTip: Break down by component.",
+"B",
+"M",
+null,
+{
+"f": [
+"What causes most NAV breaks?",
+"Pricing differences, missing trades or accrual timing."
+]
+}
+]
+]);
