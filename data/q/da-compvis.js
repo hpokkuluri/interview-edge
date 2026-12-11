@@ -15,3 +15,64 @@ QB["da-compvis"] = (QB["da-compvis"] || []).concat([
 ["Ethics", "What are the fairness and safety concerns in computer vision?", "**Why they ask:** vision systems carry real-world bias and failure risk.\n\n**Answer:**\n\"Vision systems can cause real harm when they're biased or over-trusted, so I take it seriously. Bias: models trained on unrepresentative data perform worse on underrepresented groups — the well-documented example is face analysis systems that have had much higher error rates on darker-skinned and female faces because of skewed training data. So I care about representative data and about measuring performance across subgroups, not just overall. Safety and over-reliance: in high-stakes uses like medical imaging or autonomous driving, a confident wrong prediction can be dangerous, so I think about failure modes, uncertainty, and keeping a human in the loop where appropriate rather than treating the model as infallible. Privacy is another real concern — vision often means people's faces and locations, so data handling, consent, and use restrictions matter. And there are adversarial and misuse risks. Practically I push for representative datasets, subgroup evaluation, honest communication of limitations, and appropriate human oversight. The responsible stance is to know and disclose where the system fails rather than overselling it.\"\n\nTip: Guard against subgroup bias with representative data and per-group eval; manage over-reliance in high-stakes uses with uncertainty and human oversight; respect privacy and disclose limits.", "D", "M", null, {"t":0,"f":["How would you check a model for bias across groups?","Evaluate performance separately on relevant subgroups — not just overall accuracy — using representative, labeled test data for each, and look for disparities; if a group underperforms, address it with more and better data for that group and, if needed, usage safeguards, rather than shipping an uneven model."]}],
 ["Why", "Why computer vision, and what makes someone strong at it?", "**Why they ask:** authentic motivation and a realistic view of the craft.\n\n**Answer:**\n\"I'm drawn to computer vision because teaching machines to see is both intellectually rich and tangibly useful — it touches everything from medical diagnostics to manufacturing inspection to robotics, and there's something satisfying about turning raw pixels into a decision that works in the real world. What makes someone strong at it, in my experience, is a few things beyond knowing architectures: deep comfort with data, because in practice the data — its quality, coverage, and labels — determines success more than the model choice; solid engineering skills to build real pipelines and ship optimized models, not just train in a notebook; and rigor in evaluation, since it's easy to fool yourself with a good offline number that doesn't survive production. You also need pragmatism to balance accuracy against latency, cost, and maintainability, and curiosity to keep up with a fast-moving field while not chasing every new model for its own sake. I like that the field rewards both the research mindset and careful engineering, and that the results are visible and concrete.\"\n\nTip: Pixels-to-decision impact; strength comes from data skill, real engineering and deployment, rigorous evaluation, and pragmatic accuracy-vs-cost judgment.", "B", "E", null, {"t":0,"f":["What separates a good CV engineer from someone who just trains models?","Ownership of the hard, unglamorous ends — getting and curating good data, evaluating honestly against real conditions, and deploying an optimized, monitored model that holds up in production — rather than optimizing a benchmark number in isolation."]}]
 ]);
+
+// da-compvis — deepen
+QB["da-compvis"] = (QB["da-compvis"] || []).concat([
+[
+"Models",
+"Which computer vision models do you use?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"CNNs like ResNet for classification, YOLO or DETR for detection, U-Net or Mask R-CNN for segmentation, and vision transformers.\"\n\nTip: Task-specific models.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is transfer learning?",
+"Starting from a pretrained model and fine-tuning on your data."
+]
+}
+],
+[
+"Data",
+"How do you handle limited labeled data?",
+"**Why they ask:** data strategy.\n\n**Answer:**\n\"Transfer learning, data augmentation, active learning and synthetic data, with careful validation.\"\n\nTip: Augmentation.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is active learning?",
+"Labeling the samples the model is most unsure about."
+]
+}
+],
+[
+"Metrics",
+"How do you evaluate object detection?",
+"**Why they ask:** evaluation.\n\n**Answer:**\n\"Precision, recall and mean average precision at IoU thresholds, plus error analysis by class.\"\n\nTip: mAP.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is IoU?",
+"Intersection over union between predicted and true boxes."
+]
+}
+],
+[
+"Deployment",
+"How do you deploy vision models on edge devices?",
+"**Why they ask:** deployment.\n\n**Answer:**\n\"Optimize with quantization and pruning, use runtimes like TensorRT or ONNX, and test latency and accuracy on device.\"\n\nTip: Quantization.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is quantization?",
+"Using lower-precision numbers to speed up models."
+]
+}
+]
+]);

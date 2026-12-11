@@ -15,3 +15,64 @@ QB["tc-localization"] = (QB["tc-localization"] || []).concat([
 ["Judgment", "A translated string overflows the UI on a key screen. How do you resolve it?", "**Why they ask:** text expansion conflicts are a daily reality to be handled pragmatically.\n\n**Answer:**\n\"I'd weigh accuracy against fit. First, ask the translator for a shorter natural equivalent — often there's a concise phrasing that keeps the meaning. If not, I'd work with design on whether the UI can flex — truncation with tooltip, a flexible container, abbreviation conventions. What I won't do is let a mistranslation or a broken layout ship. The right fix is usually a combination: slightly adapted copy plus a bit more layout tolerance. It's exactly why text expansion should be designed for upfront.\"\n\nTip: Solve with concise copy plus flexible design — never a mistranslation or a broken layout.", "D", "M", null, {"f":["How much expansion should design plan for?","A common rule of thumb is to allow roughly 30-35% extra space for UI text, more for very short strings that can expand proportionally far more."]}],
 ["Closing", "Why localization management?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the mix of language, culture, technology and operations — few roles combine all four. I like that it's directly tied to growth: good localization opens entire markets. And I enjoy the craft of making a product feel native to someone thousands of miles away who speaks a different language — when a user in another country can't tell it wasn't built for them, that's a real result. It's detailed, cross-functional, globally-minded work, which suits me.\"\n\nTip: Connect your motivation to growth impact and the craft of a native experience.", "B", "M", null, {"f":["What's your strongest localization skill?","Pick one — process/automation, vendor and quality management, or i18n engineering partnership — with an example."]}]
 ]);
+
+// tc-localization — deepen
+QB["tc-localization"] = (QB["tc-localization"] || []).concat([
+[
+"i18n",
+"What is the difference between internationalization and localization?",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Internationalization prepares code to support many languages and regions — externalized strings, Unicode, date and number formats. Localization adapts content for each market.\"\n\nTip: i18n first.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is pseudo-localization?",
+"Testing with fake translated text to find i18n problems early."
+]
+}
+],
+[
+"Workflow",
+"How do you manage a localization workflow?",
+"**Why they ask:** process.\n\n**Answer:**\n\"Extract strings, send to a translation management system, use translation memory and glossaries, review, then integrate and test.\"\n\nTip: Translation memory.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a TMS?",
+"A translation management system."
+]
+}
+],
+[
+"Quality",
+"How do you ensure translation quality?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Glossaries, style guides, in-context review, native reviewers and linguistic testing.\"\n\nTip: In-context review.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is linguistic QA?",
+"Checking translations in the actual product."
+]
+}
+],
+[
+"AI",
+"How does machine translation fit?",
+"**Why they ask:** modern practice.\n\n**Answer:**\n\"Use machine translation with human post-editing for scale, keeping human review for high-visibility content.\"\n\nTip: Post-editing.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is MTPE?",
+"Machine translation post-editing by human linguists."
+]
+}
+]
+]);

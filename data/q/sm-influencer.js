@@ -16,3 +16,64 @@ QB["sm-influencer"] = (QB["sm-influencer"] || []).concat([
 ["Scenario", "Leadership wants to work with a celebrity with a huge following but a mismatched audience. How do you handle it?", "**Why they ask:** influencing stakeholders with data.\n\n**Answer:**\n\"I'd acknowledge the appeal and then bring the audience data — follower overlap with our target, engagement quality, and expected conversion versus cost. If the fit is weak, I'd propose a smaller paid test rather than a flagship deal, or suggest creators with tighter audience alignment who'd likely drive more actual sales for the budget. I present it as managing risk, not blocking their idea.\"\n\nTip: Don't just say no — test small and bring audience-fit data.", "D", "S", null, {"f":["What if they insist?","I'd run it with clear tracking and a defined budget cap so we learn from it, and report results honestly against the alternative."]}],
 ["Closing", "Why influencer marketing, and what makes someone good at it?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I like that it blends relationships, creativity, and hard measurement — you have to have taste in content and still prove ROI. The people who are good at it are organized operators who can run dozens of partnerships cleanly, have genuine judgment about which creators are authentic, and stay disciplined about disclosure and spend. It's easy to waste money chasing vanity metrics; the skill is turning creator trust into real business results responsibly.\"\n\nTip: Creativity plus measurement plus operational rigor.", "B", "E", null, {"f":["What metric do you most want to be judged on?","Tracked outcomes tied to the goal — conversions or qualified reach — rather than follower totals or likes."]}]
 ]);
+
+// sm-influencer — deepen
+QB["sm-influencer"] = (QB["sm-influencer"] || []).concat([
+[
+"Selection",
+"How do you choose influencers?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Audience fit, engagement quality, authenticity, brand safety and past results, not just follower count.\"\n\nTip: Audience fit.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a micro-influencer?",
+"A creator with a smaller, engaged niche audience."
+]
+}
+],
+[
+"Contracts",
+"What goes into influencer agreements?",
+"**Why they ask:** contracts.\n\n**Answer:**\n\"Deliverables, timelines, approval rights, usage rights, payment terms and FTC disclosure requirements.\"\n\nTip: FTC disclosure.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does the FTC require?",
+"Clear disclosure of paid or sponsored relationships."
+]
+}
+],
+[
+"Measurement",
+"How do you measure influencer campaigns?",
+"**Why they ask:** metrics.\n\n**Answer:**\n\"Reach, engagement, clicks, codes or links for conversions, and content reuse value.\"\n\nTip: Trackable links.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you spot fake followers?",
+"Unusual follower spikes and low engagement quality."
+]
+}
+],
+[
+"Brand Safety",
+"How do you protect the brand?",
+"**Why they ask:** risk.\n\n**Answer:**\n\"Vet creators' past content, set guidelines and keep approval steps.\"\n\nTip: Vetting.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if an influencer causes controversy?",
+"Pause the campaign and respond per crisis plan."
+]
+}
+]
+]);

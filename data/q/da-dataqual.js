@@ -15,3 +15,64 @@ QB["da-dataqual"] = (QB["da-dataqual"] || []).concat([
 ["Stakeholders", "How do you work with data producers and consumers when quality is poor?", "**Why they ask:** this role lives at the seam between teams and needs influence, not just SQL.\n\n**Answer:**\n\"A lot of this job is diplomacy. With consumers, I build trust by being transparent — publishing quality metrics and SLAs, flagging known issues, and never letting them be surprised by bad data. With producers, the trap is showing up only to complain, so I try to make it easy and shared: give them the lineage showing who depends on their data, propose a data contract, and frame it as helping them avoid being paged, not as policing. When quality is genuinely bad, I quantify the business cost — the hours wasted or the wrong decisions risked — because that's what gets prioritization. The mindset is that data quality is a team sport; I can't test my way out of a source that keeps changing without the producer's partnership.\"\n\nTip: Be transparent with consumers (metrics, SLAs, early warnings) and partner with producers (lineage, contracts, shared ownership) — quantify business cost to get buy-in; quality is a team sport.", "B", "M", null, {"f":["How do you get a reluctant producer team to care?","Show them concrete downstream impact and business cost, bring it as a partnership with a clear ask like a contract or a schema-change heads-up, and escalate with data if it keeps causing incidents."]}],
 ["Closing", "Why data reliability engineering, and what makes someone good at it?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to it because trustworthy data is the foundation everything else stands on — the best model or dashboard is worthless if the numbers are wrong, and I like being the person who makes the whole stack dependable. What makes someone good at it is a mix: enough engineering to automate testing and monitoring at scale, enough statistical sense to tell signal from noise, systematic debugging to trace a problem to its root under pressure, and real communication skills, because you're constantly working across producer and consumer teams. Above all it's a certain temperament — caring about correctness, staying calm in an incident, and being relentless about turning every failure into a guardrail so it can't happen silently again.\"\n\nTip: Trustworthy data underpins everything — the role blends engineering, statistical judgment, systematic debugging, and cross-team communication, with a temperament that turns every incident into a lasting guardrail.", "B", "E", null, {"f":["What's a sign a data reliability program is maturing?","Incidents are caught by monitors before consumers notice, time-to-detection and resolution are trending down, and new failures reliably result in a new test — so the same problem never recurs silently twice."]}]
 ]);
+
+// da-dataqual — deepen
+QB["da-dataqual"] = (QB["da-dataqual"] || []).concat([
+[
+"Monitoring",
+"How do you monitor data reliability?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Track freshness, volume, schema changes, distributions and lineage with automated checks and alerts, using tools like dbt tests or observability platforms.\"\n\nTip: Freshness and volume.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is data observability?",
+"Monitoring data health across pipelines like application monitoring."
+]
+}
+],
+[
+"Incidents",
+"How do you handle a data incident?",
+"**Why they ask:** incident response.\n\n**Answer:**\n\"Detect, assess impact on dashboards and users, communicate, fix the root cause, backfill data and do a post-mortem.\"\n\nTip: Communicate impact.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a data SLA?",
+"An agreement on data freshness and quality."
+]
+}
+],
+[
+"Contracts",
+"What are data contracts?",
+"**Why they ask:** prevention.\n\n**Answer:**\n\"Agreements between data producers and consumers on schema and quality, enforced in pipelines to stop breaking changes.\"\n\nTip: Producer ownership.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why do data contracts help?",
+"They catch breaking changes before they hit consumers."
+]
+}
+],
+[
+"Culture",
+"How do you get engineers to care about data quality?",
+"**Why they ask:** culture.\n\n**Answer:**\n\"Show business impact, make checks easy, assign ownership and include data quality in definitions of done.\"\n\nTip: Ownership.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who should own data quality?",
+"The teams producing the data, with support from data teams."
+]
+}
+]
+]);

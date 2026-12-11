@@ -15,3 +15,64 @@ QB["sm-fieldmktg"] = (QB["sm-fieldmktg"] || []).concat([
 ["Strategy", "How do you decide which events and regions to invest in?", "**Why they ask:** prioritization drives field marketing's impact.\n\n**Answer:**\n\"I start from where the pipeline need and the best-fit accounts are — I follow the sales strategy and the territories with the most opportunity. Then I look at where our target buyers actually gather and which event types have historically converted for us. I balance proven, repeatable programs with a few targeted bets in growth regions. I avoid spreading thin across too many events; a focused set of well-executed programs in the right regions beats a scattershot calendar.\"\n\nTip: Follow pipeline need and ICP, go where buyers gather, favor focus over a scattershot calendar.", "D", "S", null, {"f":["How do you avoid spreading too thin?","Concentrate budget on fewer, higher-return programs executed well rather than a long calendar of mediocre ones — depth beats breadth."]}],
 ["Closing", "Why field and events marketing?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that it's marketing with a direct, measurable line to revenue and real human interaction — you can see the conversations turn into pipeline. It suits me because I'm equally comfortable with the strategy and the logistics, and I thrive on bringing an event together under pressure and seeing it pay off. Working hand-in-hand with sales and owning a number keeps it concrete. It's creative, operational and accountable all at once, which is exactly the mix I want.\"\n\nTip: Show you value the revenue line, sales partnership, and the strategy-plus-execution mix.", "B", "M", null, {"f":["What's the hardest part?","Proving ROI cleanly — attribution is messy and events are costly, so you constantly have to defend the spend with honest, well-tracked numbers."]}]
 ]);
+
+// sm-fieldmktg — deepen
+QB["sm-fieldmktg"] = (QB["sm-fieldmktg"] || []).concat([
+[
+"Events",
+"How do you plan a trade show?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Set goals, booth design and staffing, pre-show outreach for meetings, lead capture and fast follow-up.\"\n\nTip: Pre-booked meetings.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you measure event ROI?",
+"Pipeline and revenue from event leads versus cost."
+]
+}
+],
+[
+"Sales Alignment",
+"How do you align field marketing with sales?",
+"**Why they ask:** alignment.\n\n**Answer:**\n\"Plan with regional sales leaders, target their accounts, share results and adjust together.\"\n\nTip: Joint planning.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a field event?",
+"A local event like a dinner or workshop for target accounts."
+]
+}
+],
+[
+"Follow-up",
+"Why does event follow-up fail?",
+"**Why they ask:** execution.\n\n**Answer:**\n\"Slow follow-up, poor lead data and unclear owners. Fix with fast routing and agreed follow-up plans.\"\n\nTip: Speed.",
+"B",
+"E",
+null,
+{
+"f": [
+"How fast should leads be followed up?",
+"Within 24–48 hours."
+]
+}
+],
+[
+"Budget",
+"How do you manage an events budget?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Track costs by event, prioritize high-ROI events and negotiate with vendors.\"\n\nTip: Prioritize ROI.",
+"B",
+"E",
+null,
+{
+"f": [
+"Which costs surprise people?",
+"Shipping, drayage and venue fees."
+]
+}
+]
+]);

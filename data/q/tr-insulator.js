@@ -15,3 +15,50 @@ QB["tr-insulator"] = (QB["tr-insulator"] || []).concat([
 ["Teamwork", "How do you coordinate with other trades on a job site?", "**Why they ask:** insulation comes late and depends on other trades' work being ready and protected.\n\n**Answer:**\n\"Insulation usually follows the pipefitters, sheet-metal, and sometimes the painters, and it often can't start until systems are installed, pressure-tested, and any required pipe coating is done — you don't want to insulate a line that fails its test and has to be opened up. So I coordinate on sequencing: make sure testing is complete, surfaces are ready and clean, and there's access before I close everything in. I communicate about hangers and supports so they're the right type for insulated and especially cold lines, and about access needs for valves and components. I protect my finished work from damage by following trades, and I speak up if something's being installed in a way that'll make proper insulation impossible — like clearances too tight to get the specified thickness and jacketing in. Good coordination keeps me from either holding up the job or having to tear out and redo work.\"\n\nTip: Insulation follows fitters/sheet-metal after testing and any pipe coating — coordinate sequencing, access, and correct insulated hangers/supports, protect finished work, and flag tight clearances early so the specified thickness and jacketing actually fit.", "B", "M", null, {"f":["Why wait for pressure testing before insulating a line?","Because if the line fails its test you'd have to strip off the insulation to find and fix the leak — insulating first wastes material and labor, so you cover lines only after they've passed and any required coating is complete."]}],
 ["Closing", "Why this trade, and what makes someone good at mechanical insulation?", "**Why they ask:** motivation and fit for a skilled, often underappreciated trade.\n\n**Answer:**\n\"I like that it's genuinely skilled hands-on work with real impact — the energy and money a well-insulated plant saves is huge, and keeping surfaces safe and systems dry protects people and equipment. It's a trade where the fabrication craft shows, especially in fitting and jacketing work, and where understanding the why — vapor barriers, dew point, CUI, service temperatures — separates someone who really knows the trade from someone who just wraps pipe. Good insulators are precise, patient with the detail work at fittings and terminations, take moisture and asbestos safety seriously, and take pride in work that's neat and performs for decades even though most of it ends up hidden behind a jacket. I'd rather be the insulator whose cold lines never sweat and whose steam fittings are all covered than the fastest wrapper on the crew.\"\n\nTip: It's skilled, high-impact craft — big energy savings, personnel safety, moisture control — where understanding the why (vapor barrier, dew point, CUI, service temp) and precise fitting/jacketing work set a real insulator apart; rewards precision, patience, safety, and pride in hidden work that lasts.", "B", "E", null, {"f":["What separates a skilled insulator from a beginner?","Understanding the principles — vapor barriers and dew point on cold lines, CUI prevention, matching material to service temperature — plus clean fabrication of fittings and water-shedding jacketing, rather than just wrapping straight pipe and calling it done."]}]
 ]);
+
+// tr-insulator — deepen
+QB["tr-insulator"] = (QB["tr-insulator"] || []).concat([
+[
+"Materials",
+"Which insulation materials do you use?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Fiberglass, mineral wool, calcium silicate, foam glass and elastomeric foam, chosen by temperature and application.\"\n\nTip: Match temperature.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why insulate pipes?",
+"Energy savings, condensation control and personnel protection."
+]
+}
+],
+[
+"Safety",
+"How do you work safely with old insulation?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Treat suspect materials as asbestos until tested, stop work and follow abatement procedures.\"\n\nTip: Asbestos awareness.",
+"B",
+"M",
+null,
+{
+"f": [
+"When was asbestos common?",
+"In insulation installed before the 1980s."
+]
+}
+],
+[
+"Quality",
+"How do you ensure a good insulation job?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Correct thickness, sealed joints, vapor barriers on cold systems and neat jacketing.\"\n\nTip: Vapor barriers.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why are vapor barriers important on chilled lines?",
+"They prevent condensation inside insulation."
+]
+}
+]
+]);

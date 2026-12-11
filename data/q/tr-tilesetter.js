@@ -15,3 +15,50 @@ QB["tr-tilesetter"] = (QB["tr-tilesetter"] || []).concat([
 ["Scenario", "You're called back because tiles are cracking and sounding hollow a few months after install. How do you diagnose it?", "**Why they ask:** failure diagnosis tests whether you understand root causes.\n\n**Answer:**\n\"I'd work backward from the symptoms rather than just replacing tiles, because if I don't find the cause it'll come back. Hollow-sounding tiles point to poor coverage — tile bonded only partially, with voids underneath — so I'd sound the floor to map how widespread it is. Cracking in a straight line often means a movement issue: either a missing movement joint, or a crack or control joint in the substrate telegraphing up through the tile because no crack-isolation membrane was used. Cracking with a bouncy feel points to an under-built, flexing subfloor that doesn't meet the deflection limit. Random cracking could be point loads from voids under the tile. I'd pull a failed tile and look at the back — the coverage tells the story immediately — and check the substrate and joint layout. Then I'm honest with the customer about the cause, because the fix differs: poor coverage is a reset, but a flexing subfloor or a missing membrane means the real repair is structural or an assembly change, and resetting tile over the same problem just buys another callback.\"\n\nTip: Diagnose by symptom — hollow = poor coverage (sound it, pull a tile and inspect the back); straight-line cracks = missing movement joint or a substrate crack telegraphing through (no crack-isolation membrane); cracking with bounce = under-built flexing subfloor. Fix the root cause, not just the tile, and be honest about what's required.", "D", "X", null, {"t":1,"f":["Why does resetting the cracked tiles often fail to solve the problem?","Because if the real cause is a flexing subfloor, a telegraphing substrate crack, or a missing movement joint, the new tile faces the exact same stress and cracks again — the durable fix addresses the assembly (stiffen the floor, add crack isolation, cut in movement joints), not the tile."]}],
 ["Closing", "Why this trade, and what makes someone a skilled tile and marble setter?", "**Why they ask:** motivation and fit for a demanding craft trade.\n\n**Answer:**\n\"I like that it's a true craft — the result is permanent, visible, and either beautifully done or obviously not, and there's deep satisfaction in a floor or shower that's dead flat, perfectly laid out, and will outlast the people who installed it. The best setters pair hands-on skill — clean cuts, flat work, crisp joints — with real knowledge of the assembly: substrates, mortars, waterproofing, and the TCNA standards, because the invisible parts decide whether it lasts. It takes patience and planning, especially layout, and the discipline to prep properly and not set over a problem to save time, because shortcuts underneath always surface later as a callback. And a bit of an eye — balancing cuts, matching stone veining — that turns a functional install into a good-looking one. It's physically hard work, but a well-set stone floor is something you can point to for decades, and that lasting quality is what draws me to it.\"\n\nTip: It's a permanent, visible craft — rewarding hands-on skill (clean cuts, flat work, crisp joints), deep assembly knowledge (substrate, mortar, waterproofing, TCNA standards), patience and planning in layout, the discipline to prep right rather than shortcut, and an eye for balance and veining.", "B", "E", null, {"f":["What's the hardest part of the trade to master?","Usually layout and the judgment of the whole assembly — reading a space to balance cuts and sight lines, and knowing which substrate, mortar, and waterproofing a given job demands — because the setting itself becomes routine, but those decisions are what make an installation look right and last."]}]
 ]);
+
+// tr-tilesetter — deepen
+QB["tr-tilesetter"] = (QB["tr-tilesetter"] || []).concat([
+[
+"Layout",
+"How do you lay out a tile floor?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Find the center, snap reference lines, dry-lay to balance cuts at edges, and check square.\"\n\nTip: Balanced cuts.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"Why balance cuts?",
+"To avoid thin slivers at walls."
+]
+}
+],
+[
+"Substrate",
+"How do you prepare a substrate?",
+"**Why they ask:** prep.\n\n**Answer:**\n\"Ensure it's flat, clean and stable, use backer board or membranes, and check deflection limits.\"\n\nTip: Flatness.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is an uncoupling membrane?",
+"A layer that reduces cracking from substrate movement."
+]
+}
+],
+[
+"Waterproofing",
+"How do you waterproof a shower?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Use waterproof membranes, proper slope to the drain and flood test before tiling.\"\n\nTip: Flood test.",
+"B",
+"M",
+null,
+{
+"f": [
+"What slope does a shower floor need?",
+"Usually about 1/4 inch per foot to the drain."
+]
+}
+]
+]);

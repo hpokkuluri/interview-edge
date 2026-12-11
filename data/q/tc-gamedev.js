@@ -14,3 +14,64 @@ QB["tc-gamedev"] = (QB["tc-gamedev"] || []).concat([
 ["Scope", "How do you balance polish and ambition against shipping deadlines?", "**Why they ask:** scope management and pragmatism are essential; games are notorious for overruns.\n\n**Answer:**\n\"Games are infamous for scope creep and crunch, so I treat scope discipline as part of the job, not a compromise of craft. I prioritize ruthlessly around what actually matters to the player experience — the core loop and the things players touch most deserve polish, while rarely-seen or low-impact features can be cut or simplified. I favor getting features playable early and iterating, because you often learn a feature isn't fun and should be cut, and finding that late is expensive. I'm honest with producers and designers about cost and trade-offs so decisions are informed — 'we can do A polished or A and B rough' — rather than silently overcommitting and crunching. I build in a realistic buffer and distinguish must-haves from nice-to-haves explicitly. And I push back, respectfully, on adding scope late without cutting something, because unbounded ambition plus a fixed date equals crunch and bugs. The goal is to ship something cohesive and polished in the parts that count, which usually beats an ambitious game that's half-finished everywhere.\"\n\nTip: Prioritize polish on the core loop and high-touch features, get things playable early to cut what isn't fun, communicate trade-offs honestly, and resist late scope without cuts.", "B", "S", null, {"t":0,"f":["How do you decide what to cut?","By player impact and the core experience — polish what players touch most and what makes the game fun, and cut or simplify low-visibility or low-impact features; getting features playable early helps, because you can cut the ones that don't actually improve the experience before sinking more time in."]}],
 ["Why", "Why game development, and what makes someone a strong gameplay engineer?", "**Why they ask:** games pay less and demand more than many software jobs; motivation matters.\n\n**Answer:**\n\"I'm in game development because it's where engineering meets creativity and the output is something people experience and enjoy — there's a specific satisfaction in writing a system and then feeling it come alive as fun to play. I like the hard constraints too: the frame budget, the real-time demands, and the mix of math, physics, and systems design make it technically rich. What makes someone strong at it, beyond solid programming, is a feel for the player experience — caring whether something is fun and responsive, not just correct — and the ability to work tightly with designers and artists, translating subjective goals into code and iterating patiently. Performance-mindedness matters because of the frame budget, as does pragmatism about shipping under deadlines rather than chasing perfection. And you need resilience, because the field is demanding. I'm clear-eyed that games can mean long hours and lower pay than some software roles, so I come in with genuine passion for the craft and a professional, sustainable approach to the work.\"\n\nTip: Engineering-meets-creativity with rich real-time constraints; strong gameplay engineers pair solid coding with player-feel sense, design collaboration, performance focus, and shipping pragmatism.", "B", "E", null, {"t":0,"f":["What distinguishes a gameplay engineer from a general software engineer?","Optimizing for subjective 'feel' and the player experience under a real-time frame budget, and iterating hand-in-hand with designers — the code must be correct and fast, but it also has to be fun, and judging and tuning that fun through playtesting is a skill general software work doesn't require."]}]
 ]);
+
+// tc-gamedev — deepen
+QB["tc-gamedev"] = (QB["tc-gamedev"] || []).concat([
+[
+"Game Loop",
+"Explain the game loop.",
+"**Why they ask:** fundamentals.\n\n**Answer:**\n\"Each frame the game processes input, updates game state and physics, then renders. Using delta time keeps movement consistent across frame rates.\"\n\nTip: Delta time.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why use fixed timestep for physics?",
+"For stable, deterministic physics."
+]
+}
+],
+[
+"Performance",
+"How do you optimize game performance?",
+"**Why they ask:** optimization.\n\n**Answer:**\n\"Profile first, reduce draw calls, use LOD and culling, pool objects to avoid garbage collection spikes, and optimize hot code.\"\n\nTip: Profile first.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is object pooling?",
+"Reusing objects instead of creating and destroying them."
+]
+}
+],
+[
+"Engines",
+"Which engines have you used?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Unity with C# and Unreal with C++ and Blueprints, choosing based on project needs.\"\n\nTip: Know both.",
+"B",
+"E",
+null,
+{
+"f": [
+"When choose Unreal?",
+"High-end 3D graphics and large teams."
+]
+}
+],
+[
+"Collaboration",
+"How do you work with designers?",
+"**Why they ask:** teamwork.\n\n**Answer:**\n\"Build tools and parameters so designers can tune gameplay without code changes, and iterate on feedback.\"\n\nTip: Designer tools.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a gameplay prototype?",
+"A quick build to test if a mechanic is fun."
+]
+}
+]
+]);
