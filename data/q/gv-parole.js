@@ -16,3 +16,50 @@ QB["gv-parole"] = (QB["gv-parole"] || []).concat([
 ["Behavioral", "Tell me about a time you helped someone turn their situation around — or a difficult case.", "**Why they ask:** they want evidence of real-world judgment, empathy, and resilience.\n\n**Answer:**\n\"I'd describe a real case concretely: where the person started, what I assessed as the drivers, the plan and supports I put in place, how I held accountability and navigated setbacks, and the outcome — whether a genuine success or a hard case I managed responsibly even if it didn't end well. I'd be honest, because not every case succeeds, and part of this job is doing the right things consistently even when the outcome is outside your control. The structure is the situation, what I did and why, how I handled the hard moments, and the result and what I learned. What I'd want to show is that I combine genuine care with professional judgment, stay steady through setbacks, and keep both the person's success and public safety in view.\"\n\nTip: Situation → assessment and plan → accountability through setbacks → honest outcome and lesson; show care plus judgment.", "B", "M", null, {"f":["How do you stay motivated when cases fail or someone reoffends?","Focus on doing the work right consistently, recognize the wins, and accept you influence outcomes but don't fully control others' choices."]}],
 ["Closing", "Why do you want this role, and what makes someone good at it?", "**Why they ask:** motivation and fit for demanding, emotionally heavy public-service work.\n\n**Answer:**\n\"I'm drawn to a role that contributes to public safety by actually helping people change, not just monitoring them — the chance to be a turning point for someone while holding real accountability. Someone good at this balances firmness and empathy, has sound judgment under pressure, communicates and de-escalates well, stays organized under a heavy caseload, and is scrupulously fair and ethical because you hold power over people's lives. You need resilience, since the work is emotionally taxing and not every case succeeds, and the integrity to apply the rules consistently. I think I bring the mix of genuine care for people, level-headed judgment, and respect for the law and public safety that the job demands, and I find meaning in work that can break cycles of offending.\"\n\nTip: Pitch firmness-plus-empathy, sound judgment, organization, fairness, and resilience — serving safety by helping people change.", "B", "E", null, {"f":["What's the hardest part of the job emotionally?","Carrying real caseloads of people whose outcomes you can't fully control, and staying fair and caring through setbacks and the occasional failure."]}]
 ]);
+
+// gv-parole — deepen
+QB["gv-parole"] = (QB["gv-parole"] || []).concat([
+[
+"Supervision",
+"How do you supervise people on probation or parole?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Risk assessment, case plans, regular contact and monitoring, support for treatment and employment, and responses to violations.\"\n\nTip: Risk-based supervision.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a risk-needs assessment?",
+"A tool to estimate reoffending risk and identify needs."
+]
+}
+],
+[
+"Violations",
+"How do you handle a violation?",
+"**Why they ask:** judgment.\n\n**Answer:**\n\"Assess seriousness and risk, use graduated responses, document and report to the court or board when required.\"\n\nTip: Graduated responses.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are graduated sanctions?",
+"Responses that escalate with the seriousness of violations."
+]
+}
+],
+[
+"Safety",
+"How do you stay safe in field visits?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Plan visits, share locations, follow safety protocols, and leave if a situation is unsafe.\"\n\nTip: Share locations.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a home visit?",
+"Checking living conditions and compliance at a client's home."
+]
+}
+]
+]);

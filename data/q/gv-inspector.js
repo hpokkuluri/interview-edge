@@ -16,3 +16,50 @@ QB["gv-inspector"] = (QB["gv-inspector"] || []).concat([
 ["Behavioral", "Tell me about a time you had to enforce a code requirement that was unpopular.", "**Why they ask:** backbone and fairness under pressure.\n\n**Answer (example):**\n\"I inspected a nearly finished basement remodel where the bedroom had no egress window — no code-compliant way out in a fire. The owner had spent a lot and the fix meant cutting in an egress window well, which was expensive and disruptive, so they pushed back hard. I explained plainly that it's a life-safety requirement — someone has to be able to escape a fire from a sleeping room — showed the code section, and gave them the path and their appeal rights. It wasn't a comfortable conversation, but I couldn't waive it. They put in the egress window. Keeping it factual and about safety, not personal, is what got it resolved.\"\n\nTip: Pick a real safety call you held firm on, explained with the code and the reason, offered appeal rights, and resolved professionally.", "D", "M", null, {"f":["What if the owner had appealed your decision?","That's their right — I'd provide my documentation to the board of appeals and let the process decide; appeals are a healthy check, and a well-documented, code-based decision stands up."]}],
 ["Closing", "What makes a strong building inspector or code enforcement officer?", "**Why they ask:** self-awareness and fit.\n\n**Answer:**\n\"Strong technical knowledge of construction and codes so you catch real problems and can explain them. Impartiality and integrity, because the whole system depends on honest, consistent enforcement that isn't for sale or bent by pressure. Good judgment to weight hazards and distinguish a serious safety issue from a minor technicality. People skills and patience, since you're constantly explaining and sometimes delivering unwelcome news to homeowners and contractors. And thorough documentation, because your findings have to hold up. At the core it's remembering the job exists to keep people safe — the code is the tool, safety is the goal.\"\n\nTip: Technical knowledge + impartiality/integrity + hazard judgment + communication + documentation, all in service of safety.", "B", "E", null, {"f":["Why is consistency as important as knowledge?","Because fair, uniform enforcement is what makes the system legitimate and defensible; applying the code differently to different people erodes trust and invites legal challenge."]}]
 ]);
+
+// gv-inspector — deepen
+QB["gv-inspector"] = (QB["gv-inspector"] || []).concat([
+[
+"Inspections",
+"What do you check during a building inspection?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Compliance with approved plans and codes for foundations, framing, electrical, plumbing, mechanical, fire safety and accessibility at each stage.\"\n\nTip: Stage inspections.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a certificate of occupancy?",
+"Approval that a building is safe to occupy."
+]
+}
+],
+[
+"Enforcement",
+"How do you handle code violations?",
+"**Why they ask:** enforcement.\n\n**Answer:**\n\"Document, explain the code, give correction timelines, re-inspect and escalate if not fixed.\"\n\nTip: Explain the code.",
+"B",
+"M",
+null,
+{
+"f": [
+"When do you issue a stop work order?",
+"When work is unsafe or unpermitted."
+]
+}
+],
+[
+"Communication",
+"How do you deal with upset contractors?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Stay calm and professional, explain code requirements and options, and be consistent.\"\n\nTip: Consistency.",
+"B",
+"E",
+null,
+{
+"f": [
+"What if they argue about an interpretation?",
+"Explain the code basis and offer the appeal process."
+]
+}
+]
+]);

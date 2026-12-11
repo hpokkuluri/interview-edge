@@ -15,3 +15,50 @@ QB["gv-revenue"] = (QB["gv-revenue"] || []).concat([
 ["Behavioral", "Tell me about a time you had to deliver difficult news or a decision someone didn't like.", "**Why they ask:** the job routinely means telling people something unwelcome and holding firm.\n\n**Answer (example):**\n\"Pick a genuine example and structure it: the situation, that the outcome wasn't what the person wanted, and how you handled it. The qualities to highlight are that you were honest and direct rather than avoiding it, you explained the reasoning clearly and backed it with facts, you stayed respectful and let the person be heard, and you didn't cave just to avoid discomfort when you were correct. For instance, enforcing a policy or delivering an adverse decision where someone pushed back, and you held the line professionally while treating them well. If it turned out you were wrong on some point, say so — being willing to correct yourself is part of integrity, and interviewers respect that honesty.\"\n\nTip: Use a real STAR example showing honesty, clear reasoning, respect, and holding firm when correct — including correcting yourself if you were wrong.", "B", "E", null, {"f":["What if the person stayed angry despite your explanation?","You can't control their reaction, only your professionalism — I'd make sure they understood their options like appeal rights, document the interaction, and not let their anger push me off a correct, well-supported decision."]}],
 ["Closing", "Why do you want to work in tax administration?", "**Why they ask:** they're screening for durable motivation and fit for careful public-service work.\n\n**Answer:**\n\"I'm drawn to work that's analytical and detail-oriented but also has a clear public purpose. The tax system funds everything government does, and it only works if it's administered fairly and accurately — I like being part of making sure the rules are applied evenhandedly, so honest taxpayers aren't carrying people who cut corners. The work suits how I think: I enjoy digging into records, applying rules to facts, and getting to a correct, defensible answer. I also value the stability and the chance to build real expertise over a career in a field that's always evolving. And I take the integrity side seriously — I want a role where doing the job honestly and well is exactly what's expected.\"\n\nTip: Tie analytical interest to the public purpose of fair, accurate administration, and show you value the integrity and expertise the role demands.", "B", "E", null, {"f":["What's your accounting or tax background?","Answer honestly — accounting coursework or degree, bookkeeping or tax-prep experience, or relevant analytical work — and show willingness to keep building the technical knowledge the role requires."]}]
 ]);
+
+// gv-revenue — deepen
+QB["gv-revenue"] = (QB["gv-revenue"] || []).concat([
+[
+"Audits",
+"How do you conduct a tax examination?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Review returns and records, identify issues, request documentation, interview the taxpayer, apply law and propose adjustments with explanation.\"\n\nTip: Apply law fairly.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an IDR?",
+"An information document request."
+]
+}
+],
+[
+"Taxpayer Rights",
+"How do you respect taxpayer rights?",
+"**Why they ask:** fairness.\n\n**Answer:**\n\"Explain the process, be courteous and fair, keep information confidential and explain appeal rights.\"\n\nTip: Appeal rights.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is the Taxpayer Bill of Rights?",
+"A set of rights like being informed, quality service and appeal."
+]
+}
+],
+[
+"Fraud",
+"What signs suggest tax fraud?",
+"**Why they ask:** investigation.\n\n**Answer:**\n\"Unreported income, double books, large cash transactions, false deductions and concealment.\"\n\nTip: Concealment.",
+"D",
+"M",
+null,
+{
+"f": [
+"What happens if fraud is suspected?",
+"Refer to criminal investigation per procedures."
+]
+}
+]
+]);

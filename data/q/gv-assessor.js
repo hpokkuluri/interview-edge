@@ -15,3 +15,50 @@ QB["gv-assessor"] = (QB["gv-assessor"] || []).concat([
 ["Analytics", "How do you use sales data and analysis to keep values accurate and defensible?", "**Why they ask:** data analysis skill distinguishes a strong modern assessor.\n\n**Answer:**\n\"Sales are my market evidence, so I invest in getting them clean and using them well. I screen sales for validity — removing non-arm's-length transactions like family transfers, foreclosures, or related-party deals that don't reflect market value — because bad sales corrupt both the models and the ratio studies. I analyze sales by neighborhood, property type, and time to detect market trends and to calibrate and test the valuation models. I run ratio studies regularly to monitor level and uniformity and to find segments where assessments are drifting off, then I dig into why and adjust. I use mapping and stratification to spot geographic patterns and inequities. Good analysis is also what makes values defensible on appeal and to oversight agencies — I can show the sales, the trends, and the statistics behind a value rather than just asserting it. The mindset is evidence-driven: let validated market data, not assumptions, set and prove the values.\"\n\nTip: Screen sales for validity (drop non-arm's-length deals), analyze by neighborhood/type/time to spot trends and calibrate models, run ratio studies to monitor level and uniformity and find drift, and use mapping/stratification — evidence-driven analysis keeps values accurate and defensible.", "D", "S", null, {"f":["Why screen out non-arm's-length sales before using them?","Because sales like family transfers, foreclosures, and related-party deals don't reflect true market value — including them skews the models and ratio studies, producing inaccurate values and misleading quality statistics, so only validated open-market sales are used."]}],
 ["Closing", "Why this role, and what makes someone a good property assessor?", "**Why they ask:** motivation and fit for technical, public-trust work.\n\n**Answer:**\n\"I'm drawn to the mix of real analytical work and public service — it's appraisal and data analysis at scale, with a genuine fairness mission behind it, since how well I do the job decides whether the tax burden is distributed equitably across a community. The people who are good at it combine solid appraisal knowledge and comfort with data and models with real integrity and impartiality, because the authority to set values has to be exercised fairly and lawfully. You need attention to detail in the data, the analytical judgment to build and sanity-check models, and the people skills to deal with taxpayers who are often upset, explaining values honestly and respectfully. And you need a thick enough skin to stand on defensible values under pressure while staying open to correcting genuine errors. I like that it rewards being both technically rigorous and scrupulously fair — that combination is exactly what public trust in the system depends on.\"\n\nTip: It blends appraisal and data analysis at scale with a fairness mission — rewards appraisal knowledge, comfort with models/data, meticulous accuracy, integrity and impartiality under pressure, and the people skills to explain values honestly to upset taxpayers while correcting genuine errors.", "B", "E", null, {"f":["What's the hardest part of the job?","Balancing accuracy and uniformity across thousands of properties while standing up to pressure and handling upset taxpayers fairly — holding defensible values under scrutiny yet staying genuinely open to fixing real errors, and explaining a technical, emotional subject clearly and respectfully."]}]
 ]);
+
+// gv-assessor — deepen
+QB["gv-assessor"] = (QB["gv-assessor"] || []).concat([
+[
+"Valuation",
+"How do you assess property values?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Mass appraisal using sales comparison, cost and income approaches, market data and models, with field reviews.\"\n\nTip: Mass appraisal.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a sales ratio study?",
+"Comparing assessed values to sale prices to check accuracy."
+]
+}
+],
+[
+"Appeals",
+"How do you handle assessment appeals?",
+"**Why they ask:** appeals.\n\n**Answer:**\n\"Review evidence, explain the valuation, consider new information and adjust if warranted.\"\n\nTip: Fair review.",
+"B",
+"M",
+null,
+{
+"f": [
+"What evidence do owners provide?",
+"Recent appraisals, comparable sales or condition issues."
+]
+}
+],
+[
+"Exemptions",
+"What exemptions do you administer?",
+"**Why they ask:** programs.\n\n**Answer:**\n\"Homestead, senior, veteran and nonprofit exemptions per law.\"\n\nTip: Per law.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you verify eligibility?",
+"Applications with documentation."
+]
+}
+]
+]);

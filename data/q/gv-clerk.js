@@ -14,3 +14,50 @@ QB["gv-clerk"] = (QB["gv-clerk"] || []).concat([
 ["Service", "How do you handle a request you can't fulfill or that falls outside the rules?", "**Why they ask:** clerks must apply rules consistently.\n\n**Answer:**\n\"I explain clearly and courteously why I can't do what they're asking — the rule, the requirement, or that it's outside my authority — and, where I can, point them to what they can do or who can help (the right office, the proper process, or that they may need an attorney). I stay respectful and empathetic even if they're frustrated, but I apply the rules consistently and fairly to everyone and don't bend procedure or give legal advice I'm not permitted to give. People sometimes ask for things the rules don't allow, so handling it with clear explanation, helpfulness within my role, and consistent fairness — not just saying no, and not making exceptions — is the right approach.\"\n\nTip: Explain clearly and courteously, point them to the right path, apply rules consistently and fairly to all.", "D", "M", null, {"f":["Why apply the rules consistently to everyone?","Fairness and the integrity of the process require it; making exceptions for some invites favoritism, errors, and unequal treatment — consistent application protects everyone and the institution."]}],
 ["Closing", "Why court / administrative clerk work?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I like detailed, procedure-oriented work where accuracy genuinely matters, and the public-service aspect of helping people navigate the courts or government. I find satisfaction in keeping records and processes running correctly and in being the reliable, organized person the office and the public can count on. I value being part of how the legal and government systems function fairly — the behind-the-scenes accuracy that supports justice and public services. The combination of meticulous work, serving the public, and contributing to the integrity of these important institutions is what draws me.\"\n\nTip: Detail and accuracy, public service, supporting the integrity of courts/government.", "B", "E", null, {"f":["Where do you want to grow?","Toward senior clerk, a specialized or supervisory clerk role, or court/office administration — tailor to your stage and interests."]}]
 ]);
+
+// gv-clerk — deepen
+QB["gv-clerk"] = (QB["gv-clerk"] || []).concat([
+[
+"Records",
+"How do you manage court records accurately?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Follow procedures for filing, docketing and indexing, double-check case numbers and dates, and protect confidential records.\"\n\nTip: Double-check.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a docket?",
+"The official record of filings and actions in a case."
+]
+}
+],
+[
+"Public Service",
+"How do you help self-represented litigants?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Explain procedures and forms clearly without giving legal advice, and refer them to self-help resources.\"\n\nTip: No legal advice.",
+"B",
+"E",
+null,
+{
+"f": [
+"What counts as legal advice?",
+"Telling someone what they should do in their case."
+]
+}
+],
+[
+"Confidentiality",
+"Which records are confidential?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Juvenile, sealed, some family and protected personal information, handled per court rules.\"\n\nTip: Court rules.",
+"B",
+"M",
+null,
+{
+"f": [
+"What happens if confidential info is released?",
+"It can harm people and breach law; report it immediately."
+]
+}
+]
+]);

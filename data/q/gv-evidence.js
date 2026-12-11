@@ -15,3 +15,50 @@ QB["gv-evidence"] = (QB["gv-evidence"] || []).concat([
 ["Scenario", "A detective urgently needs an item released but the paperwork isn't fully in order. What do you do?", "**Why they ask:** they want to see whether you hold the line under pressure from someone senior.\n\n**Answer (example):**\n\"I'd be helpful but I wouldn't shortcut the process — the whole value of the chain is that it has no exceptions. I'd explain exactly what's missing and work quickly to get it corrected: the right authorization, the proper release documentation, the signatures. I'd never release an item off the books with a promise to 'fix the paperwork later', because that's precisely the kind of gap that gets evidence challenged and ends careers. If the detective pushes, I escalate to a supervisor so the decision and any exception is made and documented by someone with authority, not improvised by me under pressure. Being firm here actually protects the detective's case too.\"\n\nTip: Stay helpful but never release off-record; fix the documentation fast or escalate — no 'fix it later' exceptions.", "D", "M", null, {"t":1,"f":["How do you push back on a senior person without creating conflict?","Frame it as protecting the case and everyone involved, offer to resolve the paperwork immediately, and escalate the exception rather than making it yourself — it's about the process, not them."]}],
 ["Integrity", "This role depends on absolute trust. Why should we trust you with it?", "**Why they ask:** integrity is the single most important attribute for a property custodian.\n\n**Answer (example):**\n\"Because I understand that in this role integrity isn't a slogan — it's the product. The entire system depends on records being truthful and items being exactly where they're supposed to be, handled by people who'd never cut a corner even when no one's watching. I'm meticulous by nature, I document everything, and I'd rather report a problem I caused than hide it, because a concealed mistake is a career-ender and a disclosed one usually isn't. I take seriously that evidence I hold can decide whether someone is convicted or set free. That weight is exactly why I want the responsibility — I treat it as a duty to the people in those cases.\"\n\nTip: Show you treat integrity as the core deliverable and would disclose a mistake rather than conceal it.", "B", "M", null, {"f":["Would you report a colleague you suspected of mishandling evidence?","Yes — the integrity of the whole room depends on it, and staying silent would make me complicit; I'd report it through the proper channel with facts, not rumor."]}]
 ]);
+
+// gv-evidence — deepen
+QB["gv-evidence"] = (QB["gv-evidence"] || []).concat([
+[
+"Chain of Custody",
+"Why is chain of custody critical?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"It documents every transfer of evidence so it's admissible in court and its integrity is proven.\"\n\nTip: Document every transfer.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What breaks chain of custody?",
+"Undocumented gaps or improper storage."
+]
+}
+],
+[
+"Storage",
+"How do you store different evidence types?",
+"**Why they ask:** handling.\n\n**Answer:**\n\"Biological evidence refrigerated or frozen, drugs in secured vaults, firearms safely, and digital evidence protected from damage.\"\n\nTip: Type-specific.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is evidence purging?",
+"Disposing of evidence no longer needed per law and approvals."
+]
+}
+],
+[
+"Audits",
+"How do you audit an evidence room?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Regular inventories, random checks, access logs and reconciliation with records.\"\n\nTip: Access logs.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who should have access?",
+"Only authorized staff, with logged entry."
+]
+}
+]
+]);
