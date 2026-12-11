@@ -1,0 +1,145 @@
+// Oracle Fusion Security & SOD Consultant
+QB["ora-security"] = (QB["ora-security"] || []).concat([
+[
+"Role Overview",
+"What does an Oracle Fusion security consultant do?",
+"**Why they ask:** context.\n\n**Answer:**\n\"Designs and builds role-based security: job roles, duty roles, data access by business unit or ledger, user provisioning, SOD controls, and audits. The goal is users get exactly the access they need, no more.\"\n\nTip: Least privilege.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Which tools do you use?",
+"Security Console, role provisioning rules, data security policies, and Risk Management Cloud for SOD."
+]
+}
+],
+[
+"Role Model",
+"Explain job, abstract, duty and data roles in Fusion.",
+"**Why they ask:** core model.\n\n**Answer:**\n\"Job roles match job functions like AP Specialist; abstract roles cover general access like Employee; duty roles group privileges for tasks; data access defines what data a role sees, like specific business units. Users get job and abstract roles with data access assignments.\"\n\nTip: Job roles plus data access.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a privilege?",
+"The smallest unit of access, allowing a specific action."
+]
+}
+],
+[
+"Custom Roles",
+"When and how do you create custom roles?",
+"**Why they ask:** design.\n\n**Answer:**\n\"When seeded roles give too much or too little access. Copy the seeded role, remove or add duty roles and privileges, keep naming standards, and document changes. Avoid editing seeded roles directly.\"\n\nTip: Copy, don't edit seeded.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why copy instead of editing seeded roles?",
+"Seeded roles change with updates; copies keep your design stable."
+]
+}
+],
+[
+"Data Security",
+"How do you give an AP clerk access to only one business unit?",
+"**Why they ask:** data access.\n\n**Answer:**\n\"Assign the AP job role with a data access assignment for that business unit, using Manage Data Access for Users or auto-provisioning rules. Then test by logging in as the user.\"\n\nTip: Test as the user.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is auto-provisioning?",
+"Rules that assign roles automatically based on HR attributes like job or department."
+]
+}
+],
+[
+"SOD",
+"How do you manage segregation of duties?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Define SOD rules, like create supplier versus pay supplier, analyze roles and users for conflicts with tools like Risk Management Cloud, redesign roles to remove conflicts, and use mitigating controls where conflicts remain.\"\n\nTip: Mitigating controls.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is a mitigating control?",
+"A review or monitoring control that reduces risk when an SOD conflict can't be removed."
+]
+}
+],
+[
+"Audits",
+"How do you prepare for a security audit?",
+"**Why they ask:** SOX support.\n\n**Answer:**\n\"Provide user access lists, role definitions, change logs, access review evidence, and SOD reports. Quarterly access reviews with documented sign-off are key evidence.\"\n\nTip: Quarterly reviews.",
+"B",
+"M",
+null,
+{
+"f": [
+"What do auditors test most?",
+"User access appropriateness and timely removal of leavers."
+]
+}
+],
+[
+"Provisioning",
+"How do you handle joiners, movers and leavers?",
+"**Why they ask:** lifecycle.\n\n**Answer:**\n\"Automate with HR-driven provisioning where possible, require approvals for extra roles, remove access promptly for leavers, and review movers so they don't keep old access.\"\n\nTip: Movers keep old access.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is access creep?",
+"Users collecting more access over time as they change roles."
+]
+}
+],
+[
+"Troubleshooting",
+"A user can't see a menu item. What do you check?",
+"**Why they ask:** support.\n\n**Answer:**\n\"Check their roles in Security Console, whether the role has the needed privilege, data access assignments, and whether the role was recently provisioned and needs a refresh. Then compare with a working user.\"\n\nTip: Compare with a working user.",
+"B",
+"E",
+null,
+{
+"f": [
+"What job refreshes user roles?",
+"Import User and Role Application Security Data or a role sync process."
+]
+}
+],
+[
+"Reports",
+"Which security reports do you use?",
+"**Why they ask:** reporting.\n\n**Answer:**\n\"User role membership reports, role hierarchy reports, data access reports, user audit history and SOD conflict reports.\"\n\nTip: Role membership.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you find who has a specific privilege?",
+"Use the security reports or Security Console role analysis."
+]
+}
+],
+[
+"Why Security",
+"Why focus on ERP security?",
+"**Why they ask:** motivation.\n\n**Answer:**\n\"It protects the company's financial data and supports audits. Good security design is invisible to users but essential to trust in the numbers.\"\n\nTip: Trust in the numbers.",
+"B",
+"E",
+null,
+{
+"f": [
+"What makes security design hard?",
+"Balancing control with users being able to do their jobs."
+]
+}
+]
+]);

@@ -1,0 +1,131 @@
+// ora-datamig — generated from src/ora-datamig-*.js by tools/merge.js. Edit the src files, then run: node tools/merge.js
+// Oracle ERP Data Migration Lead
+QB["ora-datamig"] = (QB["ora-datamig"] || []).concat([
+[
+"Role Overview",
+"What does a data migration lead do on an Oracle program?",
+"**Why they ask:** context.\n\n**Answer:**\n\"Plans the conversion strategy, scope and objects, works with business owners on data cleansing and mapping, builds load processes with FBDI or APIs, runs mock conversions, reconciles results and leads cutover loads.\"\n\nTip: Mocks and reconciliation.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Which objects are hardest?",
+"Open transactions with dependencies, like open POs, invoices and projects."
+]
+}
+],
+[
+"Strategy",
+"How do you decide what to convert?",
+"**Why they ask:** scope decisions.\n\n**Answer:**\n\"Convert master data and open transactions needed to run the business; leave closed history in an archive or reporting store; convert GL balances by period as agreed. Less conversion means less risk.\"\n\nTip: Open items, not history.",
+"B",
+"M",
+null,
+{
+"f": [
+"How much GL history do you convert?",
+"Usually opening balances plus current-year or a few years of period balances."
+]
+}
+],
+[
+"Sequence",
+"What order do you load objects in?",
+"**Why they ask:** dependencies.\n\n**Answer:**\n\"Reference data first, then master data like customers and suppliers, then open transactions like POs, invoices and receipts, then balances. Dependencies drive the order.\"\n\nTip: Dependencies decide.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why load suppliers before invoices?",
+"Invoices need valid suppliers and sites to load."
+]
+}
+],
+[
+"Cleansing",
+"Who owns data cleansing?",
+"**Why they ask:** ownership.\n\n**Answer:**\n\"The business owns the data and its cleansing; the migration team provides tools, reports and rules. Without business ownership, quality suffers.\"\n\nTip: Business owns data.",
+"B",
+"M",
+null,
+{
+"f": [
+"What cleansing is typical?",
+"Removing duplicates, inactive records and fixing addresses or tax IDs."
+]
+}
+],
+[
+"Mocks",
+"Why run several mock conversions?",
+"**Why they ask:** risk reduction.\n\n**Answer:**\n\"Each mock tests mapping, load times, errors and reconciliation, improving quality and timing. Usually three or more, with the last as a dress rehearsal for cutover.\"\n\nTip: Dress rehearsal.",
+"B",
+"M",
+null,
+{
+"f": [
+"What do you measure in mocks?",
+"Error rates, load times and reconciliation differences."
+]
+}
+],
+[
+"Reconciliation",
+"How do you reconcile converted data?",
+"**Why they ask:** validation.\n\n**Answer:**\n\"Record counts and totals by key fields, compare to source reports, sample record checks, and sign-off by data owners for financial balances.\"\n\nTip: Sign-off by owners.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if totals don't match?",
+"Find the failed or filtered records, fix and reload before sign-off."
+]
+}
+],
+[
+"Tools",
+"Which tools have you used for Oracle conversions?",
+"**Why they ask:** tooling.\n\n**Answer:**\n\"FBDI templates, HDL for HCM, REST APIs, OIC for automation, spreadsheets and ADFdi, and ETL tools for transformation.\"\n\nTip: FBDI and HDL.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is HDL?",
+"HCM Data Loader for bulk HCM data."
+]
+}
+],
+[
+"Cutover",
+"How do you plan cutover loads?",
+"**Why they ask:** cutover.\n\n**Answer:**\n\"Detailed hour-by-hour plan with dependencies, freeze dates in legacy, extraction and transformation timing, loads, reconciliations and go/no-go checkpoints.\"\n\nTip: Freeze dates.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a legacy freeze?",
+"Stopping changes in the old system so data stays consistent."
+]
+}
+],
+[
+"Why Migration",
+"Why do you enjoy data migration work?",
+"**Why they ask:** motivation.\n\n**Answer:**\n\"It's where projects succeed or fail — clean, reconciled data builds trust in the new system from day one.\"\n\nTip: Trust from day one.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is your biggest lesson from a migration?",
+"Start cleansing early and get business ownership."
+]
+}
+]
+]);

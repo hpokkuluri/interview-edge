@@ -97,6 +97,9 @@ role banks automatically and are handled separately — not listed here.)
 - [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 18, add ~32) — added 2026-12-11
 - [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 20, add ~30) — added 2026-12-11
 - [ ] ora-epm — Oracle EPM Cloud Consultant (at 22, add ~28) — added 2026-12-11
+- [ ] ora-security — Oracle Fusion Security & SOD Consultant (at 10, add ~40) — added 2026-12-11
+- [ ] ora-datamig — Oracle ERP Data Migration Lead (at 9, add ~41) — added 2026-12-11
+- [ ] ora-pm — Oracle ERP Project Manager (at 10, add ~40) — added 2026-12-11
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)

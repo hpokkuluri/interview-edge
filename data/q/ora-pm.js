@@ -1,0 +1,145 @@
+// ora-pm — generated from src/ora-pm-*.js by tools/merge.js. Edit the src files, then run: node tools/merge.js
+// Oracle ERP Project Manager
+QB["ora-pm"] = (QB["ora-pm"] || []).concat([
+[
+"Role Overview",
+"What does an Oracle ERP project manager do?",
+"**Why they ask:** context.\n\n**Answer:**\n\"Plans and manages scope, schedule, budget, resources and risks across functional, technical and change workstreams, runs governance and status reporting, manages vendors and keeps business stakeholders aligned through go-live.\"\n\nTip: Governance and alignment.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How big were your projects?",
+"Give users, modules, team size, budget and duration."
+]
+}
+],
+[
+"Planning",
+"How do you build an ERP project plan?",
+"**Why they ask:** planning.\n\n**Answer:**\n\"Use the methodology phases — plan, design, build, test, deploy — with workstream plans for configuration, integrations, data, testing, training and cutover. Identify dependencies and critical path.\"\n\nTip: Critical path.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is usually on the critical path?",
+"Integrations, data conversion and testing."
+]
+}
+],
+[
+"Risks",
+"What are the top risks on ERP projects?",
+"**Why they ask:** risk management.\n\n**Answer:**\n\"Scope creep, data quality, integration delays, limited business availability, too much customization, weak testing and change resistance.\"\n\nTip: Business availability.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you manage business availability?",
+"Agree time commitments with leaders and backfill key users."
+]
+}
+],
+[
+"Status",
+"What does a good status report include?",
+"**Why they ask:** communication.\n\n**Answer:**\n\"Overall RAG status with reasons, milestones, key risks and issues with owners, decisions needed, and budget status. Short and honest.\"\n\nTip: Decisions needed.",
+"B",
+"E",
+null,
+{
+"f": [
+"When do you report red?",
+"As soon as a milestone or budget is at real risk."
+]
+}
+],
+[
+"Vendors",
+"How do you manage an implementation partner?",
+"**Why they ask:** vendor management.\n\n**Answer:**\n\"Clear SOW and deliverables, regular reviews, quality checks, change control, and joint governance. Build a partnership but hold them to commitments.\"\n\nTip: Clear SOW.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if the partner underperforms?",
+"Raise it with evidence, agree a recovery plan and escalate if needed."
+]
+}
+],
+[
+"Change Control",
+"How do you manage scope changes?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"Log requests, assess impact on time, cost and risk, decide through governance, and update plans. Many requests can be deferred to a later phase.\"\n\nTip: Defer to phase two.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who approves scope changes?",
+"The steering committee or project sponsor."
+]
+}
+],
+[
+"Testing",
+"How do you manage testing phases?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Plan test cycles with entry and exit criteria, track defects daily, ensure business testers are trained and available, and use defect triage to prioritize.\"\n\nTip: Daily defect triage.",
+"B",
+"M",
+null,
+{
+"f": [
+"What exit criteria do you use for UAT?",
+"No open critical defects and business sign-off."
+]
+}
+],
+[
+"Go-Live",
+"How do you decide to go live?",
+"**Why they ask:** decision making.\n\n**Answer:**\n\"Go/no-go criteria covering testing, data, training, support readiness and business readiness, reviewed with leaders and documented.\"\n\nTip: Documented criteria.",
+"B",
+"M",
+null,
+{
+"f": [
+"What if criteria aren't met?",
+"Delay, reduce scope or accept documented risks with sponsor approval."
+]
+}
+],
+[
+"Budget",
+"How do you control the project budget?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Track actuals and forecasts monthly by workstream and vendor, manage change requests, and watch burn rates against progress.\"\n\nTip: Burn rate.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is earned value?",
+"Measuring progress by value of work completed against plan and cost."
+]
+}
+],
+[
+"Why PM",
+"Why ERP project management?",
+"**Why they ask:** motivation.\n\n**Answer:**\n\"ERP projects change how whole companies work. Leading people, vendors and processes to a successful go-live is challenging and rewarding.\"\n\nTip: Company-wide impact.",
+"B",
+"E",
+null,
+{
+"f": [
+"What makes ERP PM different from other PM roles?",
+"Business process change and many integrations across functions."
+]
+}
+]
+]);
