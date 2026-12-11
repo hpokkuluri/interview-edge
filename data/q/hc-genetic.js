@@ -14,3 +14,50 @@ QB["hc-genetic"] = (QB["hc-genetic"] || []).concat([
 ["Cancer", "A woman has a strong family history of breast and ovarian cancer. How do you approach her hereditary cancer risk?", "**Why they ask:** hereditary cancer is one of the largest and most impactful areas of the field.\n\n**Answer:**\n\"I take a detailed cancer family history — who had what cancer, at what age, and on which side — because young ages of onset, multiple related cancers, and bilateral or male breast cancer raise the suspicion of a hereditary syndrome. Breast plus ovarian in a family points me toward hereditary breast and ovarian cancer, often associated with BRCA1/BRCA2, though there are other genes, so I'd consider a panel. I counsel that an informative starting point is testing an affected relative if one's available. If a pathogenic variant is confirmed, that's where I'm appropriately directive: I explain established risk-management options — enhanced surveillance like breast MRI, risk-reducing medication, and risk-reducing surgery — and the implications for relatives, who may also carry it. I also manage expectations that a negative in an untested family doesn't rule out hereditary risk; the family history itself still drives screening. The aim is turning risk information into a concrete, personalized prevention plan.\"\n\nTip: Red flags (young onset, multiple/bilateral cancers), consider a panel, test affected relative first, then directive risk-management.", "D", "S", null, {"t":1,"f":["If testing is negative but the family history is strong, what do you tell her?","That a negative doesn't necessarily clear her — the family may carry a variant we didn't test for or can't yet detect — so her management should still follow her family history, often meaning earlier or enhanced screening."]}],
 ["Why", "Why do you want to be a genetic counselor?", "**Why they ask:** they want authentic motivation for a demanding, emotionally heavy specialty.\n\n**Answer:**\n\"I'm drawn to the rare combination it requires — real scientific depth and genuine human connection in the same conversation. I find genetics intellectually fascinating, but what makes it meaningful is helping a specific person use that information to navigate a hard moment in their life and make decisions that are right for them. I like that I'm not just delivering a result but walking with someone through uncertainty, which takes patience, honesty, and respect for their autonomy. I'm honest that it carries emotional weight, so I protect my own well-being and use supervision and peer support, because I want to do this sustainably. I'd want to keep growing in a specialty area and stay current as genomics evolves fast. The mix of science, counseling, and ethics is exactly the kind of work I find worth doing well.\"\n\nTip: Tie together the science, the counseling, and autonomy; show self-awareness about emotional sustainability.", "B", "E", null, {"t":0,"f":["How do you keep up as genomics changes so quickly?","Continuing education, keeping current with variant reclassifications and new guidelines, engaging with the professional community and journals, and leaning on colleagues — the pace of change is real, so staying current is part of practicing safely."]}]
 ]);
+
+// hc-genetic — deepen
+QB["hc-genetic"] = (QB["hc-genetic"] || []).concat([
+[
+"Counseling",
+"How do you counsel a family about a genetic test result?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Explain the result in plain language, discuss what it means for the patient and relatives, address emotions, discuss options and next steps, and provide written summaries.\"\n\nTip: Plain language.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a variant of uncertain significance?",
+"A genetic change whose effect on health isn't yet known."
+]
+}
+],
+[
+"Testing",
+"How do you help patients decide on testing?",
+"**Why they ask:** informed consent.\n\n**Answer:**\n\"Discuss benefits, limits, possible results, costs, privacy and implications for family, so they can make an informed choice.\"\n\nTip: Informed choice.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is GINA?",
+"A US law limiting genetic discrimination in health insurance and employment."
+]
+}
+],
+[
+"Cascade Testing",
+"What is cascade testing?",
+"**Why they ask:** family impact.\n\n**Answer:**\n\"Testing relatives after a family member has a known pathogenic variant, to find others at risk.\"\n\nTip: Relatives at risk.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you encourage cascade testing?",
+"Provide family letters and support for sharing results."
+]
+}
+]
+]);

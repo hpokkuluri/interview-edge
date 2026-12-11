@@ -16,3 +16,50 @@ QB["hc-dialysis"] = (QB["hc-dialysis"] || []).concat([
 ["Patient Care", "How do you support patients who are on dialysis long-term?", "**Why they ask:** the human side is central to retention and outcomes.\n\n**Answer:**\n\"Chronic dialysis is hard — it's three days a week, fatigue, dietary restrictions, and a loss of control. I try to be consistent and genuinely present: learn their routines and preferences, explain what I'm doing, and respect their dignity. I encourage the things that help, like fluid and diet adherence and good access care, without lecturing, and I notice mood changes because depression is common and affects adherence. Small things matter — being on time, a steady hand with cannulation, remembering their life outside the chair. Over years you become part of their support system, and that relationship genuinely improves how they do.\"\n\nTip: Consistency, dignity, clear communication, gentle encouragement, and noticing mood — the relationship affects adherence and outcomes.", "B", "M", null, {"f":["Why does the technician's consistency matter clinically?","Trust improves adherence to fluid and diet limits and access care, and a familiar tech is more likely to spot subtle changes that signal a developing problem."]}],
 ["Closing", "Why do you want to work in dialysis?", "**Why they ask:** motivation and fit for a demanding, repetitive, high-stakes role.\n\n**Answer:**\n\"I like that it combines real technical skill with deep, ongoing patient relationships. The machine and the safety work appeal to the part of me that wants to do things precisely and right every time, and the long-term patients appeal to the part that wants my work to matter to real people. It's demanding and the stakes are high, but there's something meaningful about keeping someone well enough to live their life between treatments and being a steady presence they can count on. That mix of precision and care is exactly what I want from a job.\"\n\nTip: Precision plus long-term patient relationships — technical rigor and meaningful, steady care.", "B", "E", null, {"f":["What makes a strong dialysis tech over time?","Unwavering safety discipline, skilled cannulation, sharp observation for early problems, and the patience to build trust with patients over years."]}]
 ]);
+
+// hc-dialysis — deepen
+QB["hc-dialysis"] = (QB["hc-dialysis"] || []).concat([
+[
+"Treatment",
+"Walk me through a dialysis treatment.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Check patient weight and vitals, assess access, set up and prime the machine, start treatment, monitor closely and finish with safe needle removal.\"\n\nTip: Monitor closely.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is dry weight?",
+"The target weight without excess fluid."
+]
+}
+],
+[
+"Access",
+"How do you care for a fistula?",
+"**Why they ask:** access care.\n\n**Answer:**\n\"Check thrill and bruit, rotate needle sites, use proper technique and watch for infection.\"\n\nTip: Thrill and bruit.",
+"B",
+"M",
+null,
+{
+"f": [
+"What does a missing thrill mean?",
+"Possible clotting; notify the nurse."
+]
+}
+],
+[
+"Complications",
+"What complications do you watch for?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Low blood pressure, cramps, bleeding, air embolism and access problems.\"\n\nTip: Low blood pressure.",
+"B",
+"M",
+null,
+{
+"f": [
+"What do you do for hypotension?",
+"Follow protocol, often lowering fluid removal and notifying the nurse."
+]
+}
+]
+]);

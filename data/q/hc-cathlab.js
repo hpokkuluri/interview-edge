@@ -15,3 +15,50 @@ QB["hc-cathlab"] = (QB["hc-cathlab"] || []).concat([
 ["Scenario", "During a case the patient's blood pressure suddenly drops. What do you do?", "**Why they ask:** real-time problem-solving.\n\n**Answer:**\n\"I announce the change immediately — the whole team needs to know. Then I help work the differential fast: is it a vasovagal reaction, bleeding, tamponade from a perforation, an arrhythmia, a contrast reaction, or over-medication? I check the rhythm and waveform, confirm the reading isn't an artifact or damped line, and get emergency medications and equipment ready while the physician assesses. My job is rapid, clear communication and anticipating what's needed — fluids, pressors, pericardiocentesis setup, or ACLS — so the response is immediate rather than scrambling.\"\n\nTip: Announce it, help work the differential (vagal, bleed, tamponade, arrhythmia, reaction), verify it's real, and ready the likely interventions.", "D", "S", null, {"t":1,"f":["What is cardiac tamponade and why fear it here?","Blood accumulating in the pericardium — possible after a perforation — compresses the heart and drops output; it's a cath lab emergency needing rapid drainage."]}],
 ["Closing", "Why the cath lab as a career?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I thrive in a high-acuity, team-based environment where what we do has an immediate, visible impact — opening a blocked artery and watching the patient improve on the table is powerful. I like the blend of anatomy, physiology, technology, and quick decision-making, and the fact that I have to stay sharp because things can change in seconds. The teamwork is real: in an emergency everyone's role matters. That combination of skill, adrenaline, and genuinely saving lives is exactly the kind of work I want.\"\n\nTip: High-acuity teamwork with immediate, life-saving impact and a rich blend of anatomy, tech, and quick thinking.", "B", "M", null, {"f":["How do you stay sharp for rare emergencies?","Regular ACLS and mock-code practice, knowing my specific role cold, and keeping emergency equipment checked and ready every single case."]}]
 ]);
+
+// hc-cathlab — deepen
+QB["hc-cathlab"] = (QB["hc-cathlab"] || []).concat([
+[
+"Procedures",
+"Which procedures do you assist with?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"Cardiac catheterizations, angioplasty and stents, pacemakers and electrophysiology studies.\"\n\nTip: Name procedures.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is your role in a STEMI?",
+"Rapid room setup and team readiness for door-to-balloon targets."
+]
+}
+],
+[
+"Monitoring",
+"What do you monitor during cases?",
+"**Why they ask:** monitoring.\n\n**Answer:**\n\"Hemodynamics, ECG rhythms, oxygen saturation and patient comfort, and alert the physician to changes.\"\n\nTip: Hemodynamics.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is door-to-balloon time?",
+"Time from arrival to opening the blocked artery, target under 90 minutes."
+]
+}
+],
+[
+"Radiation",
+"How do you protect yourself from radiation?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Lead aprons and thyroid shields, distance, shields, dosimeters and minimizing fluoro time.\"\n\nTip: Dosimeters.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a dosimeter?",
+"A badge measuring radiation exposure."
+]
+}
+]
+]);

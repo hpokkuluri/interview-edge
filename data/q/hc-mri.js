@@ -15,3 +15,50 @@ QB["hc-mri"] = (QB["hc-mri"] || []).concat([
 ["Scenario", "A patient on the table says 'oh, I forgot I have a heart device.' What do you do?", "**Why they ask:** real safety decision under time pressure.\n\n**Answer:**\n\"I stop and get them off the table and out of Zone IV before anything else — no scanning until this is resolved. Then I identify the exact device: many modern pacemakers and ICDs are MR Conditional, but only under strict conditions, often requiring the device team to reprogram it and monitor the patient. I verify make, model, and labeling, confirm the scanner meets its conditions, and follow my facility's MRI-conditional-device protocol. If I can't confirm it's safe under the exact conditions, I don't scan and escalate. A guess here can be fatal.\"\n\nTip: Stop and exit the room, identify the exact device and its conditions, follow protocol — never scan an unverified cardiac device.", "D", "S", null, {"t":1,"f":["Can any pacemaker patient be scanned if labeled conditional?","Only under the device's specific conditions, which usually include reprogramming and monitoring by the cardiac device team — conditional is not 'cleared', it's 'cleared if exactly these conditions are met'."]}],
 ["Closing", "Why MRI as a specialty?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the mix of physics, technology, and direct patient care, and to how much MRI contributes to diagnosis without radiation. I like that it rewards precision and deep safety discipline — the stakes are real, and doing it right protects people. The imaging itself is fascinating; optimizing a sequence to answer a tough clinical question is genuinely satisfying. And the field keeps advancing, so there's always more to learn. That blend of responsibility, science, and helping patients is exactly why I chose it.\"\n\nTip: Physics + technology + patient care, no radiation, and a strong safety discipline that matters.", "B", "M", null, {"f":["What's the hardest part of the job?","Maintaining constant safety vigilance — the magnet is always on and complacency is the real danger, so every patient gets full screening every time."]}]
 ]);
+
+// hc-mri — deepen
+QB["hc-mri"] = (QB["hc-mri"] || []).concat([
+[
+"Safety",
+"How do you screen patients for MRI safety?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Use screening forms and interviews for implants, devices, metal fragments and pregnancy, and verify device MRI conditions before scanning.\"\n\nTip: Implants.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are MR-conditional devices?",
+"Devices safe in MRI under specific conditions."
+]
+}
+],
+[
+"Image Quality",
+"How do you reduce motion artifacts?",
+"**Why they ask:** technique.\n\n**Answer:**\n\"Explain the exam, make patients comfortable, use positioning aids, faster sequences and breath-hold instructions.\"\n\nTip: Comfort.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you help claustrophobic patients?",
+"Explain, use music, mirrors or prism glasses, and sedation if ordered."
+]
+}
+],
+[
+"Contrast",
+"What do you check before gadolinium contrast?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Kidney function for some patients, prior reactions, allergies and pregnancy status.\"\n\nTip: Kidney function.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is NSF?",
+"A rare condition linked to gadolinium in patients with severe kidney disease."
+]
+}
+]
+]);

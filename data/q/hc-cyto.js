@@ -15,3 +15,50 @@ QB["hc-cyto"] = (QB["hc-cyto"] || []).concat([
 ["Ethics", "A patient's prior Pap was signed out as negative but she now has cancer. How should the lab respond?", "**Why they ask:** tests integrity, honesty, and a non-punitive quality culture.\n\n**Answer:**\n\"First, this is exactly why retrospective review exists — when a case turns out malignant, the lab re-examines prior negative slides within the review window. The purpose is learning and quality, done in a blameless way: screening has an irreducible false-negative rate even when performed competently, because abnormal cells can be rare, obscured, or genuinely absent on that sample. If review shows the prior slide did contain abnormal cells that were missable, that's a learning case and may factor into QC and competency; if the cells simply weren't there, it reflects the limits of the test, not an error. Either way the response should be honest and systematic, not a hunt for someone to blame — a punitive culture makes people hide uncertainty, which is the opposite of what keeps patients safe.\"\n\nTip: Retrospective review is the designed process — re-examine the prior slide blamelessly, distinguish a missable abnormality from the test's inherent false-negative limit, feed it into QC, and keep the culture non-punitive so people surface uncertainty.", "D", "S", null, {"f":["Why does a blameless culture improve patient safety here?","Because fear of punishment makes screeners hide doubt and avoid referring borderline cases; a learning culture encourages flagging uncertainty, which catches more true abnormalities."]}],
 ["Closing", "Why did you choose cytotechnology, and what makes someone good at it?", "**Why they ask:** motivation and fit for a demanding, detail-driven role.\n\n**Answer:**\n\"I like that it combines deep visual pattern recognition with genuine clinical impact — I'm often the first person to see the sign of a cancer, early enough that it changes the patient's outcome. It suits people who can sustain intense focus, who are meticulous and consistent, and who are comfortable with the responsibility of a call that matters. The best cytotechs pair sharp morphology skills with real humility about uncertainty — they refer when they should, correlate with HPV and histology, and treat every discrepancy as a chance to get sharper rather than a blow to their ego. It's quiet work, but knowing that a careful read can catch a precancer before it becomes something far worse is what makes it meaningful to me.\"\n\nTip: It blends visual pattern recognition with early, life-changing detection — rewarding sustained focus, meticulousness, and humility about uncertainty, with correlation and feedback keeping skills sharp.", "B", "E", null, {"f":["What's the hardest part of the job to master?","The borderline calls — reliably telling true dysplasia and malignancy from reactive, atrophic, and repair mimics — which only comes with volume, correlation feedback, and a willingness to refer when unsure."]}]
 ]);
+
+// hc-cyto — deepen
+QB["hc-cyto"] = (QB["hc-cyto"] || []).concat([
+[
+"Screening",
+"What do cytotechnologists do?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Examine cell samples under the microscope to detect abnormal cells like cancer or infection, and refer abnormal cases to pathologists.\"\n\nTip: Refer abnormals.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a Pap test?",
+"A screening test for cervical cell changes."
+]
+}
+],
+[
+"Quality",
+"How do you maintain screening accuracy?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Workload limits, rescreening of negatives, correlation with histology and continuing education.\"\n\nTip: Rescreening.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why are workload limits important?",
+"Fatigue increases missed findings."
+]
+}
+],
+[
+"Technology",
+"How is AI used in cytology?",
+"**Why they ask:** technology.\n\n**Answer:**\n\"Imaging systems highlight suspicious cells for review, improving efficiency; cytotechnologists still make final calls.\"\n\nTip: Human review.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is digital cytology?",
+"Scanning slides to review on screens."
+]
+}
+]
+]);

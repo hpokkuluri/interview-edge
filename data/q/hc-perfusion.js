@@ -14,3 +14,50 @@ QB["hc-perfusion"] = (QB["hc-perfusion"] || []).concat([
 ["Behavioral", "Tell me about a difficult case and how you handled it.", "**Why they ask:** they want evidence of real competence under pressure.\n\n**Answer (example):**\n\"During a case the venous return dropped unexpectedly and the reservoir level began falling, which threatened both adequate flow and the risk of pumping air. I recognized it immediately, reduced pump flow to protect the reservoir, communicated clearly to the surgeon that I needed the venous cannula position checked, and we found it had kinked. The surgeon adjusted it, return was restored, and I brought flow back up — all within moments, no harm to the patient. What made it work was constant monitoring so I caught it early, a calm practiced response, and clear communication rather than silently struggling. It reinforced that vigilance and speaking up fast are what prevent a small problem from becoming a disaster.\"\n\nTip: Show you caught a developing problem early through monitoring, responded calmly per principle, communicated clearly, and prevented harm.", "D", "S", null, {"f":["Why reduce pump flow first when the reservoir drops?","To protect against pumping the reservoir dry and causing an air embolism — slowing flow buys time to find and fix the cause of the poor venous return without endangering the patient."]}],
 ["Closing", "Why did you choose perfusion?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the combination of deep physiology, hands-on technology, and life-or-death responsibility in a focused specialty. In perfusion I'm directly keeping a patient alive during the most critical part of their surgery, applying a real understanding of how the body works to a complex machine, with no room for error — that intensity and purpose suit me. I like being the calm, vigilant expert the team relies on, and the continuous problem-solving of matching the machine to the patient's physiology moment to moment. It's demanding and high-stakes, and that's exactly why I find it meaningful.\"\n\nTip: Physiology, technology, and life-or-death responsibility in a focused specialty — being the calm, vigilant expert the team relies on.", "B", "M", null, {"f":["What part of the role do you find most rewarding?","Pick one honestly — the physiology and problem-solving, being trusted to keep the patient alive during the critical phase, or the mastery of the technology — with a brief why."]}]
 ]);
+
+// hc-perfusion — deepen
+QB["hc-perfusion"] = (QB["hc-perfusion"] || []).concat([
+[
+"Bypass",
+"What does a perfusionist do during bypass?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Operate the heart-lung machine, manage blood flow, pressure, oxygenation, temperature and anticoagulation, and communicate closely with the surgeon and anesthesia.\"\n\nTip: Communication.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is ACT?",
+"Activated clotting time used to monitor heparin anticoagulation."
+]
+}
+],
+[
+"Emergencies",
+"How do you handle an emergency on bypass?",
+"**Why they ask:** crisis.\n\n**Answer:**\n\"Follow protocols, communicate immediately, use backup equipment and checklists, and stay calm.\"\n\nTip: Checklists.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is a common bypass emergency?",
+"Air in the circuit or oxygenator failure."
+]
+}
+],
+[
+"ECMO",
+"What is ECMO?",
+"**Why they ask:** advanced support.\n\n**Answer:**\n\"Extracorporeal membrane oxygenation provides heart or lung support for days or weeks in critical patients.\"\n\nTip: VA versus VV.",
+"D",
+"M",
+null,
+{
+"f": [
+"What's the difference between VA and VV ECMO?",
+"VA supports heart and lungs; VV supports lungs only."
+]
+}
+]
+]);

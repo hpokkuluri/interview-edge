@@ -15,3 +15,50 @@ QB["hc-surgassist"] = (QB["hc-surgassist"] || []).concat([
 ["Judgment", "When should you speak up during a case, and when should you stay quiet?", "**Why they ask:** tests surgical judgment, humility, and patient-safety instincts.\n\n**Answer:**\n\"I calibrate by stakes. Anything involving patient safety — a sterile break, a miscount, a bleeder the surgeon may not see from their angle, tension on a structure, a positioning concern — I say immediately and clearly, because silence there can cause harm. Routine preference or technique differences I keep to myself in the moment; it's the surgeon's case and my opinion on suture choice isn't worth interrupting flow. I try to phrase safety concerns as observations rather than challenges — 'I see some oozing at the lower pole' — which gives information without ego. And I read the room: a surgeon concentrating on a delicate step doesn't need chatter. The principle is simple: speak up without hesitation when safety is at stake, stay quiet on matters of mere preference.\"\n\nTip: Speak up instantly on anything touching safety — sterility, counts, bleeding, tension, positioning — phrased as observation not challenge; stay quiet on preference and technique, and read when the surgeon needs silence.", "D", "S", null, {"f":["How do you raise a safety concern without undermining the surgeon?","State the observation factually and briefly — what you see, not what they should do — so they get the information and keep ownership of the decision; it's informative, not a challenge."]}],
 ["Closing", "Why do you want to be a first assistant, and what makes someone good at it?", "**Why they ask:** motivation and fit for a demanding role that blends technical skill and selflessness.\n\n**Answer:**\n\"I like being genuinely in the work — not just supporting the procedure but helping make it happen, with the anatomy knowledge and operative skill that requires. It's a role where being reliable and anticipatory directly makes a case safer and smoother, and I find that satisfying. The people who are good at it combine real technical ability — steady hands, clean suturing, good exposure — with a kind of ego-less attentiveness: the whole point is to make the surgeon more effective, not to show off. You need composure under pressure, impeccable sterile discipline, strong anatomy, and the humility to adapt to each surgeon while still speaking up the instant safety is at stake. It's quiet, skilled teamwork in service of the patient, and that suits me.\"\n\nTip: It blends operative skill with ego-less attentiveness — steady hands, clean technique, strong anatomy, composure, sterile discipline, and the humility to adapt while speaking up on safety — all to make the surgeon and the case better for the patient.", "B", "E", null, {"f":["What's the hardest part of the role to master?","Anticipation — reading a surgeon and the procedure well enough to have exposure, suction, and the next instrument ready before being asked, which only comes with volume, anatomy depth, and attentiveness."]}]
 ]);
+
+// hc-surgassist — deepen
+QB["hc-surgassist"] = (QB["hc-surgassist"] || []).concat([
+[
+"Role",
+"What does a surgical first assistant do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Provides exposure, retraction, suction, hemostasis and wound closure under the surgeon's direction.\"\n\nTip: Exposure.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How is it different from a scrub tech?",
+"The first assistant performs hands-on surgical assistance beyond instrument handling."
+]
+}
+],
+[
+"Hemostasis",
+"How do you control bleeding?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Pressure, clamps, cautery and ties, coordinating with the surgeon.\"\n\nTip: Coordination.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is electrocautery?",
+"Using electric current to cut tissue and stop bleeding."
+]
+}
+],
+[
+"Closure",
+"How do you close wounds?",
+"**Why they ask:** skills.\n\n**Answer:**\n\"Choose suture or staples per surgeon preference, approximate tissue layers and ensure tension-free closure.\"\n\nTip: Tension-free.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a subcuticular stitch?",
+"A buried stitch that closes skin with minimal scarring."
+]
+}
+]
+]);

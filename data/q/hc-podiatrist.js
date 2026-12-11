@@ -14,3 +14,50 @@ QB["hc-podiatrist"] = (QB["hc-podiatrist"] || []).concat([
 ["Behavioral", "Tell me about a difficult case and how you handled it.", "**Why they ask:** they want real clinical judgment and communication.\n\n**Answer (example):**\n\"A diabetic patient came in with a foot ulcer that had been present for weeks and signs of early infection. I assessed it, found diminished pulses, and rather than just dressing it I got vascular involved urgently, started aggressive local management with debridement and offloading, controlled the infection, and coordinated the glucose and medical side with their physician. It was a close call, but the foot healed and we avoided amputation. What made the difference was treating it as an emergency, recognizing the perfusion problem early instead of focusing only on the wound, and pulling in the team fast. It reinforced for me that in the diabetic foot, speed and the whole-picture view save limbs.\"\n\nTip: Show you recognized urgency and the perfusion issue, coordinated a team, and saved the limb — judgment, speed, and collaboration.", "D", "S", null, {"f":["What would you have done differently if perfusion had been adequate?","With good circulation I could manage the ulcer more locally with debridement, offloading, and infection control — the poor perfusion is what raised the urgency and the need for vascular involvement."]}],
 ["Closing", "Why did you choose podiatry?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that podiatry combines medicine and surgery with hands-on problem-solving and real quality-of-life impact — feet are fundamental to mobility and independence, and helping someone walk without pain, or saving a limb in a diabetic patient, is genuinely meaningful. It offers a mix of conservative care, procedures, biomechanics, and surgery, with strong continuity and patient relationships, and good autonomy. The limb-salvage side especially appeals to me because the stakes are high and the outcomes matter enormously to the patient. It's a focused specialty where I can be a true expert and make a tangible difference.\"\n\nTip: Medicine plus surgery, hands-on, and high quality-of-life impact — mobility, biomechanics, and limb salvage make it meaningful.", "B", "E", null, {"f":["What part of podiatry do you find most rewarding?","Pick one honestly — the surgical correction, the limb-salvage and diabetic-foot work, or the biomechanics and getting an athlete back on their feet — with a brief why."]}]
 ]);
+
+// hc-podiatrist — deepen
+QB["hc-podiatrist"] = (QB["hc-podiatrist"] || []).concat([
+[
+"Diabetic Foot",
+"How do you manage diabetic foot care?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Regular exams for neuropathy, circulation and skin breakdown, education, proper footwear, and quick treatment of ulcers.\"\n\nTip: Prevention.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why are diabetic foot ulcers serious?",
+"They can lead to infection and amputation."
+]
+}
+],
+[
+"Surgery",
+"What foot surgeries do podiatrists perform?",
+"**Why they ask:** scope.\n\n**Answer:**\n\"Bunion correction, hammertoe repair, plantar fascia release and reconstructive procedures depending on training.\"\n\nTip: Training-based scope.",
+"B",
+"M",
+null,
+{
+"f": [
+"When is surgery recommended?",
+"When conservative treatment fails."
+]
+}
+],
+[
+"Biomechanics",
+"How do you treat plantar fasciitis?",
+"**Why they ask:** conservative care.\n\n**Answer:**\n\"Stretching, footwear changes, orthotics, rest, anti-inflammatories and sometimes injections.\"\n\nTip: Stretching.",
+"B",
+"E",
+null,
+{
+"f": [
+"What are custom orthotics?",
+"Shoe inserts made to correct foot mechanics."
+]
+}
+]
+]);

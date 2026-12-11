@@ -14,3 +14,50 @@ QB["hc-midwife"] = (QB["hc-midwife"] || []).concat([
 ["Behavioral", "Tell me about a challenging birth and how you handled it.", "**Why they ask:** they want real judgment under pressure.\n\n**Answer (example):**\n\"I was supporting a low-risk patient in labor who had wanted minimal intervention, when the fetal heart-rate pattern became concerning and labor wasn't progressing as expected. I stayed calm, tried the first-line measures — position change, hydration, and closer monitoring — and when the pattern didn't reassure, I consulted the OB promptly rather than waiting, keeping the patient informed the whole time. We co-managed and the baby was delivered safely. Afterward the patient thanked me for being honest and keeping her part of every decision even as the plan changed. The lesson was that respecting her preferences and recognizing when to escalate aren't in conflict — doing both, calmly and transparently, is exactly the job.\"\n\nTip: Show you tried first-line measures, escalated promptly when they didn't reassure, kept the patient informed, and achieved a safe outcome.", "D", "S", null, {"f":["How did you keep the patient's trust while changing the plan?","By explaining honestly what I was seeing and why each step mattered, and involving her in the decisions — so the shift from her original plan felt like us protecting her baby together, not being overruled."]}],
 ["Closing", "Why did you become a nurse midwife?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the combination of supporting one of the most significant experiences in people's lives and the clinical responsibility that comes with it. I value the relationship and continuity — walking with a patient through pregnancy, birth, and beyond — and the midwifery philosophy of treating birth as a normal, empowering process while being the vigilant clinician who keeps it safe. It's deeply human work that also demands real skill and judgment, and being present with families at such a meaningful time, advocating for them, is genuinely rewarding. That blend of relationship, autonomy, and high-stakes care is exactly what I wanted.\"\n\nTip: Relationship and continuity plus high-stakes clinical responsibility — supporting a profound life experience while keeping it safe.", "B", "E", null, {"f":["What do you find most meaningful about the work?","Pick one honestly — the continuity and trust with patients, supporting empowered physiologic birth, or being the calm expert who keeps a birth safe — with a brief why."]}]
 ]);
+
+// hc-midwife — deepen
+QB["hc-midwife"] = (QB["hc-midwife"] || []).concat([
+[
+"Care Model",
+"How do you describe midwifery care?",
+"**Why they ask:** philosophy.\n\n**Answer:**\n\"Partnership with the patient, evidence-based care, supporting normal birth, shared decision-making and collaborating with physicians when needed.\"\n\nTip: Shared decisions.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"When do you consult an obstetrician?",
+"For complications beyond midwifery scope."
+]
+}
+],
+[
+"Labor",
+"How do you support a patient in labor?",
+"**Why they ask:** clinical care.\n\n**Answer:**\n\"Monitor mother and baby, offer comfort measures and pain options, support positions and movement, and watch for warning signs.\"\n\nTip: Comfort and monitoring.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are warning signs in labor?",
+"Abnormal fetal heart patterns, heavy bleeding or high blood pressure."
+]
+}
+],
+[
+"Postpartum",
+"What do you cover in postpartum care?",
+"**Why they ask:** care.\n\n**Answer:**\n\"Recovery, bleeding, breastfeeding support, mood screening, contraception and newborn care.\"\n\nTip: Mood screening.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why screen for postpartum depression?",
+"It's common and treatable."
+]
+}
+]
+]);

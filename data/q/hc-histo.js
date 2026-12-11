@@ -15,3 +15,50 @@ QB["hc-histo"] = (QB["hc-histo"] || []).concat([
 ["Scenario", "Mid-run you realize two specimens from different patients may have been switched. What do you do?", "**Why they ask:** patient-safety integrity under pressure.\n\n**Answer:**\n\"I stop immediately and don't release anything from the affected run. A specimen mix-up is a serious patient-safety event — a wrong diagnosis could follow. I retrace the chain of identity from accessioning through cassettes, blocks, and slides to establish what actually happened, document it factually, and escalate to my supervisor and the pathologist right away per policy. I don't try to quietly guess and fix it. Depending on findings, the specimens may need re-verification or the patients re-sampled. Honesty and immediate escalation protect the patient; covering it up would be indefensible.\"\n\nTip: Stop, hold the run, retrace the chain of identity, document, and escalate immediately — never guess or conceal a possible mix-up.", "D", "S", null, {"t":1,"f":["Why escalate rather than quietly correct a suspected mix-up?","Because a wrong assumption could cement a wrong-patient diagnosis; transparent escalation and verification is the only safe path and is required by policy."]}],
 ["Closing", "Why histology as a career?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like precise, hands-on technical work that has a direct line to patient care even though I'm behind the scenes — the quality of the slide I make shapes the diagnosis. There's real craft in it: good microtomy and clean staining are skills you refine over years, and troubleshooting is genuinely satisfying. The field keeps growing with IHC and molecular work, so there's always more to learn. I take pride in knowing a pathologist can trust what I hand them, and that it matters for someone's treatment.\"\n\nTip: Precise craft with a direct line to diagnosis; rewarding troubleshooting and a growing IHC/molecular field.", "B", "M", null, {"f":["What makes a strong histotechnologist over time?","Consistent technique, sharp troubleshooting instincts, disciplined specimen-identity habits, and keeping current as IHC and molecular methods expand."]}]
 ]);
+
+// hc-histo — deepen
+QB["hc-histo"] = (QB["hc-histo"] || []).concat([
+[
+"Processing",
+"Walk me through tissue processing.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Fixation, grossing, processing through dehydration and clearing, embedding in paraffin, sectioning on a microtome and staining.\"\n\nTip: Fixation first.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why is fixation important?",
+"It preserves tissue structure."
+]
+}
+],
+[
+"Quality",
+"How do you ensure slide quality?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Proper fixation, sharp blades, correct section thickness, stain controls and checking slides before release.\"\n\nTip: Stain controls.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is H&E?",
+"Hematoxylin and eosin, the standard tissue stain."
+]
+}
+],
+[
+"Safety",
+"What safety risks exist in histology?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Chemical exposure to formalin and xylene, sharp blades and ergonomic strain; use fume hoods, PPE and safe handling.\"\n\nTip: Fume hoods.",
+"B",
+"E",
+null,
+{
+"f": [
+"How is formalin exposure monitored?",
+"Air monitoring and exposure limits."
+]
+}
+]
+]);

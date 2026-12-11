@@ -16,3 +16,50 @@ QB["hc-sleep"] = (QB["hc-sleep"] || []).concat([
 ["Scoring Standards", "Why does the AASM manual matter so much in scoring?", "**Why they ask:** standardization makes results comparable and defensible.\n\n**Answer:**\n\"The AASM Manual for the Scoring of Sleep and Associated Events defines exactly how to score stages, respiratory events, arousals, limb movements, and cardiac findings — so two technologists scoring the same study should land in close agreement, and results mean the same thing across labs. That consistency is what makes the AHI and the diagnosis credible, and it's tied to lab accreditation. I score to the current rules the lab has adopted rather than by personal habit, and when a case is ambiguous I apply the defined criteria instead of guessing. Standardized scoring is what turns a night of squiggles into a reliable clinical result.\"\n\nTip: AASM rules standardize scoring so results are consistent, comparable, and accreditation-compliant — score to the rules, not by habit.", "B", "M", null, {"f":["Why is inter-scorer agreement important?","It shows scoring is reliable and reproducible, not subjective — essential for diagnosis, research validity, and lab accreditation."]}],
 ["Closing", "Why did you choose sleep technology?", "**Why they ask:** fit for overnight, detail-heavy, patient-facing work.\n\n**Answer:**\n\"I like that it rewards both technical precision and genuine patient care, and that the overnight work has a clear, satisfying arc — set up carefully, watch closely, and produce data that actually changes someone's health. Diagnosing sleep apnea can transform a patient's energy, mood, and even cardiovascular risk, so the work matters. I enjoy the pattern-recognition side of reading the signals and the craft of getting a clean study, and I'm comfortable with the responsibility of being the one awake and watching while someone sleeps. It suits how I like to work.\"\n\nTip: Precision plus patient care, meaningful outcomes, and pattern-recognition craft — a good fit for detail-driven overnight work.", "B", "E", null, {"f":["What makes a strong sleep tech over time?","Fast, accurate artifact control and scoring, calm patient rapport at odd hours, and solid judgment about when to act or escalate during the night."]}]
 ]);
+
+// hc-sleep — deepen
+QB["hc-sleep"] = (QB["hc-sleep"] || []).concat([
+[
+"Study",
+"How do you set up a sleep study?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Apply EEG, EOG, EMG, ECG, airflow, effort belts and oximetry sensors, check impedances and calibrate before lights out.\"\n\nTip: Calibration.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is polysomnography?",
+"A comprehensive overnight sleep study."
+]
+}
+],
+[
+"CPAP",
+"How do you titrate CPAP?",
+"**Why they ask:** treatment.\n\n**Answer:**\n\"Increase pressure step by step to eliminate apneas, hypopneas and snoring, while monitoring comfort and mask fit.\"\n\nTip: Mask fit.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is AHI?",
+"Apnea-hypopnea index — events per hour of sleep."
+]
+}
+],
+[
+"Scoring",
+"How do you score sleep stages?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Use AASM rules to score wake, N1, N2, N3 and REM in 30-second epochs, plus respiratory events and arousals.\"\n\nTip: AASM rules.",
+"D",
+"M",
+null,
+{
+"f": [
+"What defines REM sleep?",
+"Rapid eye movements, low muscle tone and mixed EEG."
+]
+}
+]
+]);
