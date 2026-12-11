@@ -14,3 +14,107 @@ QB["tc-release"] = (QB["tc-release"] || []).concat([
 ["Culture", "How do you work with development and operations teams to improve releases?", "**Why they ask:** release engineering is cross-functional and about culture as much as tooling.\n\n**Answer:**\n\"Release engineering is partly technical and partly about how teams work, so I treat developers as my customers and ops as my partners. With developers, I make the right thing the easy thing: self-service pipelines, good templates, clear conventions, and fast reliable builds, so following the release process is less work than circumventing it. I pair tooling with light, enforced practices — trunk-based or short-lived branches, meaningful tests, and a culture that keeps the mainline green and treats a broken build as stop-and-fix. With ops I align on deployment safety, monitoring, and incident response, and I push the DevOps idea of shared ownership — developers see their code to production and share responsibility for its reliability, rather than throwing it over a wall. I also use data to drive improvement — the DORA metrics like deployment frequency, lead time, change-failure rate, and recovery time give an honest read on whether the delivery system is actually getting better. And I run blameless postmortems so failures improve the system instead of assigning blame. The throughline is lowering friction and raising safety together, so shipping often is both easy and low-risk.\"\n\nTip: Treat devs as customers (self-service, fast builds) and ops as partners (safety, monitoring); drive shared ownership, measure with DORA metrics, and run blameless postmortems.", "B", "M", null, {"t":0,"f":["What are the DORA metrics and why use them?","Deployment frequency, lead time for changes, change-failure rate, and mean time to recovery — they measure both speed and stability of software delivery, giving an objective, research-backed way to see whether your release process is actually improving rather than relying on anecdote."]}],
 ["Why", "Why release engineering, and what makes someone good at it?", "**Why they ask:** they want genuine interest in the infrastructure behind shipping software.\n\n**Answer:**\n\"I like release engineering because it's high-leverage, mostly invisible work — when I do it well, the whole team ships faster and more safely without thinking about the machinery, and I get satisfaction from turning a scary, manual release process into something boring and routine. It appeals to my temperament: I care about reliability, automation, and removing toil, and I like building the systems other engineers depend on rather than one feature. What makes someone good at it is a mix of strong engineering and automation skill, deep understanding of the whole delivery lifecycle from build to production, and an operations mindset — thinking about failure modes, rollback, and 'what happens at 2am.' You need to be detail-oriented and disciplined, because reproducibility and safety live in the details, but also pragmatic about balancing ideal pipelines against shipping. And it's a service role at heart — good collaboration and a developer-experience mindset, treating the engineers you support as customers. I enjoy being the person who makes shipping software reliable and low-drama, which is quietly one of the most impactful things in a software org.\"\n\nTip: High-leverage, invisible infrastructure work; strength comes from engineering/automation skill, full-lifecycle and ops mindset, disciplined attention to reproducibility and safety, and a developer-experience focus.", "B", "E", null, {"t":0,"f":["What's the most challenging part of the role?","Balancing safety and speed, and doing it across teams you don't control — you have to make releases both fast and low-risk while getting developers and ops to adopt good practices through influence and great tooling rather than mandate, all on infrastructure that has to keep working while you improve it."]}]
 ]);
+
+// tc-release — deepen
+QB["tc-release"] = (QB["tc-release"] || []).concat([
+[
+"Release Process",
+"Walk me through a release process you've managed.",
+"**Why they ask:** context.\n\n**Answer:**\n\"Code freeze or branch cut, build and automated tests, deployment to staging, regression and sign-off, change approval, production deployment in a window with a rollback plan, smoke tests, and post-release monitoring and communication.\"\n\nTip: Rollback plan always.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you decide go or no-go?",
+"Based on test results, open critical defects and readiness checklist."
+]
+}
+],
+[
+"Branching",
+"Which branching strategies have you used?",
+"**Why they ask:** version control.\n\n**Answer:**\n\"Trunk-based development with feature flags for frequent releases, and GitFlow with release branches for scheduled releases. Trunk-based reduces merge pain; release branches suit regulated or mobile releases.\"\n\nTip: Trade-offs.",
+"B",
+"M",
+null,
+{
+"f": [
+"What are feature flags?",
+"Switches that turn features on or off without deploying new code."
+]
+}
+],
+[
+"Deployment",
+"What deployment strategies reduce release risk?",
+"**Why they ask:** risk reduction.\n\n**Answer:**\n\"Blue-green deployments switch traffic between two environments; canary releases send a small share of traffic first; rolling updates replace instances gradually. Each allows fast rollback.\"\n\nTip: Canary for gradual exposure.",
+"D",
+"M",
+null,
+{
+"f": [
+"When would you use blue-green?",
+"When you need instant switch and rollback with full capacity on both sides."
+]
+}
+],
+[
+"Versioning",
+"How do you use semantic versioning?",
+"**Why they ask:** standards.\n\n**Answer:**\n\"MAJOR for breaking changes, MINOR for new backward-compatible features, PATCH for fixes. It tells consumers what changed and the risk of upgrading.\"\n\nTip: Breaking equals major.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is a release candidate?",
+"A build that may become the final release if testing passes."
+]
+}
+],
+[
+"Coordination",
+"How do you coordinate releases across many teams?",
+"**Why they ask:** coordination.\n\n**Answer:**\n\"Release calendar, dependency tracking, readiness reviews, clear owners, and a release train for shared timelines. Communication channels keep everyone aligned.\"\n\nTip: Release train.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a release train?",
+"A fixed schedule where teams ship what's ready on each train."
+]
+}
+],
+[
+"Hotfix",
+"How do you handle an urgent hotfix?",
+"**Why they ask:** incident.\n\n**Answer:**\n\"Assess severity, branch from the production version, make the minimal fix, run targeted tests and quick review, deploy with approval through the emergency change process, then merge back to main.\"\n\nTip: Merge back to main.",
+"B",
+"M",
+null,
+{
+"f": [
+"What's the risk of hotfixes?",
+"Skipping tests can introduce new problems."
+]
+}
+],
+[
+"Metrics",
+"Which release metrics do you track?",
+"**Why they ask:** DORA metrics.\n\n**Answer:**\n\"Deployment frequency, lead time for changes, change failure rate and time to restore service — the DORA metrics — plus release delays and rollback count.\"\n\nTip: DORA metrics.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is change failure rate?",
+"The share of deployments causing incidents or rollbacks."
+]
+}
+]
+]);

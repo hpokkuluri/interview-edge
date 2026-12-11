@@ -19,3 +19,92 @@ QB["tc-observ"] = (QB["tc-observ"] || []).concat([
 ["Behavioral", "Tell me about a time observability helped you find a non-obvious root cause.", "**Why they ask:** a behavioral check for real debugging experience and telemetry-driven thinking.\n\n**Answer:**\n\"I'd use a situation-action-result structure with a concrete, honest example. For instance: a service showed intermittent latency spikes that weren't obvious from its own metrics — the service looked healthy on average. The situation was intermittent tail-latency pain with no obvious cause; the action was using distributed tracing to examine the slow requests specifically, which revealed that the latency wasn't in the service itself but in a downstream dependency call that was occasionally slow, and slicing by a dimension showed it correlated with a particular condition — say certain requests or a specific instance. That let me localize it to the real culprit rather than the service everyone was staring at. The result was identifying and addressing the actual root cause — the downstream issue — instead of chasing the wrong service, and I'd often turn it into a lasting fix plus better alerting on that signal. I'd emphasize the method that generalizes: averages and the obvious service hid the problem; traces and high-cardinality slicing on the slow requests exposed it. If I don't have a dramatic story, I'll describe the everyday version — using traces to find which hop is slow, or correlation to tie an issue to a deploy — because that telemetry-driven narrowing is exactly the value, and I'd be honest about what the data actually showed.\"\n\nTip: Use situation-action-result to show telemetry exposed a non-obvious cause — e.g., tracing revealed the latency was in a downstream dependency, not the suspected service, and high-cardinality slicing pinpointed the condition; emphasize the generalizable method of narrowing with traces and dimensional analysis rather than guessing.", "B", "M", null, {"f":["Why do intermittent tail-latency problems often hide from a service's own aggregate metrics?","Because averages and even high-level per-service metrics smooth over a small fraction of slow requests and don't reveal that the time is spent in a downstream dependency; per-request traces and high-cardinality slicing on the slow requests are what expose the real culprit."]}],
 ["Closing", "Why do you want to work as an observability engineer?", "**Why they ask:** the closer — they want genuine interest in the discipline and an understanding of its leverage.\n\n**Answer:**\n\"I'm drawn to observability because it's where deep systems understanding, interesting data problems, and real reliability impact come together. I like the detective aspect — modern distributed systems are genuinely complex, and building the ability to understand and debug them, to answer questions nobody anticipated, is satisfying technical work. It's high-leverage platform engineering: the telemetry stack, SLOs, and tooling I build don't help one service, they make every team's systems more reliable and every incident shorter, which has outsized impact on the whole organization. There are rich technical challenges — scaling telemetry pipelines, managing cardinality and cost, high-cardinality analysis, instrumentation standards like OpenTelemetry — so it stays intellectually engaging. And it connects to outcomes that matter: reliability, faster incident resolution, and ultimately user experience. The field is also maturing fast with OTel and SLO-based practices becoming standard, so there's a lot to build and shape. Long term I'd like to deepen both the platform engineering and the reliability side, and help an organization reach the point where engineers can understand their systems instinctively. I want technically deep, high-leverage work that visibly makes systems better, and observability is exactly that.\"\n\nTip: Connect to the blend of deep systems understanding, interesting data/scale challenges (pipelines, cardinality, OTel), and high-leverage reliability impact (every team's systems more debuggable, every incident shorter); show genuine interest in the detective work and a path toward deeper platform and reliability expertise.", "B", "E", null, {"t":1,"f":["Where would you like to grow as an observability engineer?","Toward deeper expertise across both the platform side — scaling telemetry pipelines and instrumentation standards — and the reliability side — SLOs, incident response, and helping an org reach the point where engineers understand their systems instinctively."]}]
 ]);
+
+// tc-observ — deepen
+QB["tc-observ"] = (QB["tc-observ"] || []).concat([
+[
+"Pillars",
+"What are the three pillars of observability?",
+"**Why they ask:** basics.\n\n**Answer:**\n\"Metrics for numeric trends like latency and error rates, logs for detailed events, and traces for following a request across services. Together they help find and explain problems.\"\n\nTip: Plus events and profiles in modern stacks.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"When are traces most useful?",
+"Finding where latency comes from in microservices."
+]
+}
+],
+[
+"SLOs",
+"How do you define SLIs and SLOs?",
+"**Why they ask:** reliability targets.\n\n**Answer:**\n\"An SLI is a measure of user experience, like percentage of successful requests under 300 ms. An SLO is the target, like 99.9% over 30 days. The error budget is what's left to spend on risk.\"\n\nTip: Error budget.",
+"D",
+"M",
+null,
+{
+"f": [
+"What happens when the error budget is spent?",
+"Teams slow feature releases and focus on reliability."
+]
+}
+],
+[
+"Alerting",
+"How do you avoid alert fatigue?",
+"**Why they ask:** alert design.\n\n**Answer:**\n\"Alert on symptoms users feel, like SLO burn rate, not every cause; make alerts actionable with runbooks; route to the right team; and review noisy alerts regularly.\"\n\nTip: Symptom-based alerts.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is burn-rate alerting?",
+"Alerting when the error budget is being used up too fast."
+]
+}
+],
+[
+"OpenTelemetry",
+"What is OpenTelemetry and why use it?",
+"**Why they ask:** standards.\n\n**Answer:**\n\"An open standard and SDKs for collecting metrics, logs and traces, vendor-neutral. It avoids lock-in and gives consistent instrumentation across services.\"\n\nTip: Vendor-neutral.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a span?",
+"A single operation within a trace, with timing and attributes."
+]
+}
+],
+[
+"Cost",
+"How do you control observability costs?",
+"**Why they ask:** cost management.\n\n**Answer:**\n\"Sample traces, set log retention by value, drop noisy logs, aggregate metrics, and watch high-cardinality labels. Agree data value with teams.\"\n\nTip: Watch cardinality.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is high cardinality?",
+"Labels with many unique values, like user IDs, which explode metric storage."
+]
+}
+],
+[
+"Dashboards",
+"What makes a good service dashboard?",
+"**Why they ask:** design.\n\n**Answer:**\n\"Golden signals — latency, traffic, errors and saturation — at the top, linked to SLOs, with drill-downs to dependencies and recent deployments.\"\n\nTip: Golden signals.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why show deployments on dashboards?",
+"Many incidents follow changes, so it speeds diagnosis."
+]
+}
+]
+]);

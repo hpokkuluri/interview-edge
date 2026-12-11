@@ -16,3 +16,121 @@ QB["sec-aisec"] = (QB["sec-aisec"] || []).concat([
 ["Collaboration", "How do you work with ML and product teams without being the 'department of no'?", "**Why they ask:** AI security only works if it's embedded, not bolted on.\n\n**Answer:**\n\"I try to be an enabler who helps ship safely, not a gate that says no at the end. That means engaging early in design when changes are cheap, framing risks in terms of business impact and realistic likelihood rather than theoretical fear, and bringing concrete, workable mitigations instead of just objections. I prioritize — not every risk is worth blocking a launch, so I'm clear about what's a must-fix versus a monitor-and-improve. I also help teams build secure patterns and reusable guardrail components so security scales. Credibility comes from being pragmatic and right, and from understanding the product goals, not from vetoing things.\"\n\nTip: Engage early, frame risk by real impact, bring workable mitigations, prioritize must-fix vs monitor — enable safe shipping, don't just veto.", "D", "M", null, {"f":["How do you prioritize which AI risks to fix before launch?","By impact and likelihood: a plausible path to data leakage or an unauthorized consequential action is a must-fix; a low-impact or highly theoretical issue can be monitored and improved post-launch. Tie the call to real blast radius."]}],
 ["Closing", "Why AI security, and what makes someone effective at it?", "**Why they ask:** motivation and fit for a fast-moving field.\n\n**Answer:**\n\"It sits at the intersection of two things I care about — security and the way AI is reshaping software — and the problems are genuinely new, which I find energizing. Effective people here combine solid security fundamentals with real understanding of how models actually work, so they neither hand-wave the ML nor over-trust it. You need adversarial curiosity balanced with a builder's pragmatism, because the goal is to ship useful AI safely, not to stop it. And intellectual humility: the field changes monthly, defenses are imperfect, and anyone claiming a silver bullet is wrong. Staying curious, current, and honest about limits is what makes someone good at it.\"\n\nTip: Security fundamentals + real ML understanding + adversarial curiosity + pragmatism and humility in a fast-changing field.", "B", "M", null, {"f":["How do you stay current in such a fast-moving area?","Follow the research and incident write-ups, track evolving references like the OWASP LLM list and MITRE ATLAS, test new attack and defense ideas hands-on in a lab, and share learnings with the community — treating knowledge as perishable."]}]
 ]);
+
+// sec-aisec — deepen
+QB["sec-aisec"] = (QB["sec-aisec"] || []).concat([
+[
+"Prompt Injection",
+"What is prompt injection and how do you defend against it?",
+"**Why they ask:** top LLM risk.\n\n**Answer:**\n\"Prompt injection is when input text, from a user or from content the model reads, overrides the system's instructions — for example a web page telling an AI agent to send data elsewhere. Defenses include treating all external content as untrusted data, limiting tool permissions, requiring confirmation for sensitive actions, filtering outputs, and monitoring. There's no single complete fix, so you design for containment.\"\n\nTip: Design for containment.",
+"D",
+"S",
+null,
+{
+"t": 1,
+"f": [
+"What is indirect prompt injection?",
+"Malicious instructions hidden in content the model reads, like documents or emails, rather than typed by the user."
+]
+}
+],
+[
+"OWASP LLM",
+"Which risks are in the OWASP Top 10 for LLM applications?",
+"**Why they ask:** framework knowledge.\n\n**Answer:**\n\"Prompt injection, insecure output handling, training data poisoning, model denial of service, supply chain risks, sensitive information disclosure, insecure plugin design, excessive agency, overreliance and model theft. I use it as a checklist in design reviews.\"\n\nTip: Excessive agency matters for agents.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is excessive agency?",
+"Giving an AI system more permissions or autonomy than needed."
+]
+}
+],
+[
+"Data Leakage",
+"How do you prevent sensitive data leaking through AI tools?",
+"**Why they ask:** data protection.\n\n**Answer:**\n\"Classify data, define what can be sent to which AI services, use enterprise agreements with no training on our data, redact sensitive fields, apply access controls on retrieval sources, and log usage.\"\n\nTip: Policy plus technical controls.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why do RAG systems leak data?",
+"They may retrieve documents the user shouldn't see unless permissions are enforced at retrieval."
+]
+}
+],
+[
+"Red Teaming",
+"How do you red-team an AI application?",
+"**Why they ask:** testing.\n\n**Answer:**\n\"Define threats and misuse cases, test jailbreaks, prompt injection through every input channel, data extraction, harmful outputs and tool misuse, record results and retest after fixes. Combine manual creativity with automated attack suites.\"\n\nTip: Every input channel.",
+"D",
+"S",
+null,
+{
+"f": [
+"How often should you red-team?",
+"Before launch and after significant model or prompt changes."
+]
+}
+],
+[
+"Agents",
+"What extra risks do AI agents with tools bring?",
+"**Why they ask:** agentic security.\n\n**Answer:**\n\"Agents can take actions — send emails, change records, call APIs — so a manipulated agent causes real damage. Controls: least-privilege tools, human approval for high-impact actions, scoped credentials, rate limits, and audit logs of every action.\"\n\nTip: Human approval for high-impact actions.",
+"D",
+"S",
+null,
+{
+"t": 1,
+"f": [
+"What is a confused deputy problem?",
+"When an agent with privileges is tricked into acting for an attacker."
+]
+}
+],
+[
+"Governance",
+"How do you set up AI security governance?",
+"**Why they ask:** program building.\n\n**Answer:**\n\"Inventory AI use, risk-rate use cases, set policies for data and approved tools, require security reviews for new AI features, align with frameworks like NIST AI RMF, and train staff.\"\n\nTip: Inventory first.",
+"B",
+"S",
+null,
+{
+"f": [
+"What is NIST AI RMF?",
+"A framework for managing AI risks: govern, map, measure and manage."
+]
+}
+],
+[
+"Model Supply Chain",
+"What are model supply chain risks?",
+"**Why they ask:** supply chain.\n\n**Answer:**\n\"Downloaded models or datasets may contain malicious code, backdoors or poisoned data. Use trusted sources, scan model files, prefer safe formats, verify hashes and track versions.\"\n\nTip: Scan model files.",
+"D",
+"M",
+null,
+{
+"f": [
+"Why are pickle files risky?",
+"They can execute code when loaded."
+]
+}
+],
+[
+"Monitoring",
+"What would you monitor in a production AI system?",
+"**Why they ask:** detection.\n\n**Answer:**\n\"Unusual prompts and patterns, policy violations, tool calls, data access, cost spikes, and output filtering hits. Alerts route to the security team with context.\"\n\nTip: Tool calls and data access.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why monitor cost?",
+"Spikes can indicate abuse or denial-of-wallet attacks."
+]
+}
+]
+]);

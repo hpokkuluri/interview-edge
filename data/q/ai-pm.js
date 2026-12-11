@@ -16,3 +16,92 @@ QB["ai-pm"] = (QB["ai-pm"] || []).concat([
 ["Behavioral", "Tell me about an AI feature you shipped and what you learned.", "**Why they ask:** they want evidence of real AI product judgment, including honest lessons.\n\n**Answer:**\n\"I'd describe it concretely: the user problem, why AI was the right fit, how I validated feasibility and quality with evals, the key tradeoffs — like cost versus quality or autonomy versus safety — and the measured outcome in user and business terms. Then the honest lessons: maybe users trusted it less than expected and I had to redesign for transparency, or edge cases needed more guardrails, or cost forced a model change. The structure is problem, approach, tradeoffs, outcome, and what I'd do differently. What I want to show is that I treated it as a product grounded in evaluation and user trust, learned from how it behaved in the real world, and adapted — not that it was flawless.\"\n\nTip: Problem → why AI → evals and tradeoffs → outcome → honest lessons on trust, cost, or edge cases.", "B", "M", null, {"f":["What's a common surprise when AI features hit real users?","Users trust and use them differently than in testing — real inputs are messier and trust must be earned, so you often redesign for transparency and control."]}],
 ["Closing", "Why AI product management, and what makes someone good at it?", "**Why they ask:** motivation and fit for a role blending product, data, and emerging tech.\n\n**Answer:**\n\"I'm drawn to it because AI genuinely changes what products can do, and the PM sits right at the intersection of real user problems and a fast-moving, powerful technology. A good AI PM pairs solid product fundamentals — user empathy, prioritization, judgment — with enough technical literacy to reason about models, data, and evals, plus comfort with ambiguity and probabilistic systems. You need rigor about measurement, because it's easy to be fooled by a good demo, and a strong sense of responsibility, because these systems can cause real harm if built carelessly. I like building things that are genuinely useful under uncertainty, earning user trust in a system that isn't perfect, and doing it thoughtfully. That mix of product craft, technical depth, and responsibility is exactly what I enjoy.\"\n\nTip: Product fundamentals plus technical literacy, measurement rigor, comfort with ambiguity, and responsibility.", "B", "M", null, {"f":["What separates a great AI PM from an average one?","Not being fooled by a slick demo — insisting on evals, real-world validation, and honest handling of failure and trust."]}]
 ]);
+
+// ai-pm — deepen
+QB["ai-pm"] = (QB["ai-pm"] || []).concat([
+[
+"Discovery",
+"How do you decide if a problem needs AI?",
+"**Why they ask:** judgment.\n\n**Answer:**\n\"Start with the user problem and data. If rules or simple software solve it reliably, use them. AI fits when patterns are complex, data exists, and some errors are acceptable or can be handled by humans.\"\n\nTip: Not everything needs AI.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What's a sign AI is the wrong tool?",
+"When you need 100% accuracy with no human review."
+]
+}
+],
+[
+"Evaluation",
+"How do you evaluate an LLM feature before launch?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Build an evaluation set from real use cases, define metrics like accuracy, helpfulness and safety, use human review plus automated graders, compare versions, and set launch thresholds.\"\n\nTip: Eval set first.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is an LLM-as-judge?",
+"Using a model to score outputs against criteria, checked with human samples."
+]
+}
+],
+[
+"Metrics",
+"Which metrics would you track after launch?",
+"**Why they ask:** product metrics.\n\n**Answer:**\n\"Adoption, task success, user ratings, time saved, escalation or override rates, cost per request, latency and safety incidents.\"\n\nTip: Task success over usage.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why track override rates?",
+"They show when users don't trust or accept AI output."
+]
+}
+],
+[
+"Cost",
+"How do you manage the cost of an AI feature?",
+"**Why they ask:** economics.\n\n**Answer:**\n\"Choose the smallest model that meets quality, cache results, limit context size, batch requests, and monitor cost per user. Price the feature to cover cost.\"\n\nTip: Smallest model that works.",
+"D",
+"M",
+null,
+{
+"f": [
+"How does context length affect cost?",
+"More tokens per request means higher cost and latency."
+]
+}
+],
+[
+"Trust",
+"How do you design for user trust in AI?",
+"**Why they ask:** UX.\n\n**Answer:**\n\"Show sources, express uncertainty, allow easy correction and feedback, keep humans in control for important actions, and explain limitations.\"\n\nTip: Show sources.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is human-in-the-loop?",
+"A design where people review or approve AI actions."
+]
+}
+],
+[
+"Roadmap",
+"How do you plan a roadmap when AI models change so fast?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Focus on user problems and data advantages, design model-agnostic architecture, run quick experiments, and revisit plans quarterly.\"\n\nTip: Model-agnostic.",
+"D",
+"S",
+null,
+{
+"f": [
+"What is a durable advantage in AI products?",
+"Proprietary data, workflows and distribution, not the model alone."
+]
+}
+]
+]);
