@@ -16,3 +16,50 @@ QB["hr-dei"] = (QB["hr-dei"] || []).concat([
 ["Scenario", "How do you keep DEI going when budgets are cut or priorities shift?", "**Why they ask:** resilience and embedding DEI into the business.\n\n**Answer:**\n\"The most durable DEI is embedded in how the business already runs — fair hiring and promotion processes, manager accountability, inclusive practices — rather than sitting in standalone programs that get cut first. So I focus on building it into core people processes and on the business case: the talent, retention, and decision-quality benefits. When budgets tighten, I prioritize the structural changes that cost little and protect the ones with measurable impact, and I'm realistic rather than pretending nothing changed.\"\n\nTip: Embed into core processes so it survives budget swings; lead with measurable impact.", "D", "S", null, {"f":["Why is embedded DEI more durable than standalone programs?","Standalone programs are easy line items to cut; changes baked into hiring and promotion processes keep working regardless of budget."]}],
 ["Closing", "Why DEI work, and what makes someone effective at it?", "**Why they ask:** motivation and self-awareness.\n\n**Answer:**\n\"I believe organizations make better decisions and keep more good people when they're genuinely fair and inclusive, and I like the mix of data, strategy, and human judgment the work takes. Effective DEI practitioners are credible with the business, evidence-driven rather than ideological, legally grounded, resilient under criticism, and pragmatic about what actually works. It's a role where you have to influence without authority and stay honest about impact — including admitting when something didn't work.\"\n\nTip: Business credibility, evidence over ideology, legal grounding, resilience.", "B", "E", null, {"f":["What's the biggest trap in this role?","Mistaking activity and good intentions for impact — running programs that feel good but don't change outcomes or that outrun legal footing."]}]
 ]);
+
+// hr-dei — deepen
+QB["hr-dei"] = (QB["hr-dei"] || []).concat([
+[
+"Strategy",
+"How do you build an inclusion strategy tied to business goals?",
+"**Why they ask:** strategy.\n\n**Answer:**\n\"Use data on hiring, promotion and engagement, set focused goals, embed inclusive practices into talent processes, and measure progress, all within legal requirements.\"\n\nTip: Embed in processes.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Which data do you start with?",
+"Representation, hiring funnel, promotions and engagement by group."
+]
+}
+],
+[
+"Hiring",
+"How do you make hiring more inclusive?",
+"**Why they ask:** practices.\n\n**Answer:**\n\"Structured interviews, clear criteria, diverse sourcing and trained interviewers.\"\n\nTip: Structured interviews.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why use structured interviews?",
+"They reduce bias and improve prediction."
+]
+}
+],
+[
+"Legal",
+"What legal considerations apply to inclusion programs?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Programs must comply with anti-discrimination laws; avoid quotas or preferences, focus on fair processes and equal access, and review programs with counsel as legal guidance evolves.\"\n\nTip: Review with counsel.",
+"D",
+"M",
+null,
+{
+"f": [
+"What is adverse impact?",
+"When a practice disproportionately affects a protected group."
+]
+}
+]
+]);

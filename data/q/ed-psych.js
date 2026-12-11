@@ -15,3 +15,50 @@ QB["ed-psych"] = (QB["ed-psych"] || []).concat([
 ["Collaboration", "How do you work with families, especially when there's disagreement?", "**Why they ask:** parents are equal partners on the team and conflicts arise.\n\n**Answer:**\n\"I treat families as experts on their child and partners, not obstacles. When there's disagreement — say a parent doesn't accept an evaluation result — I listen first to understand their concern, explain findings in plain language without jargon, and acknowledge what's valid in their view. I focus on shared goals for the student and look for common ground on next steps. If we still disagree, I'm clear about their procedural rights under IDEA, because respecting those rights builds trust even in conflict. Defensiveness ends partnerships; curiosity and honesty keep them going.\"\n\nTip: Listen first, use plain language, respect procedural rights — partnership survives disagreement.", "B", "M", null, {"f":["What procedural safeguards do parents have under IDEA?","Rights like informed consent, access to records, an independent educational evaluation, prior written notice, and due process to resolve disputes."]}],
 ["Closing", "Why did you choose school psychology?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I'm drawn to the mix of analytical work and real human impact — using assessment and data to understand a student, then actually changing their experience of school for the better. I like that the role is preventive and systemic, not just reactive, and that I get to collaborate with teachers and families rather than work in isolation. The moment a struggling kid starts to feel capable because the right supports clicked into place — that's why I do it. It's meaningful, varied, and genuinely helps children.\"\n\nTip: Connect analytical skill to human impact and the preventive, collaborative nature of the work.", "B", "E", null, {"f":["What part of the job energizes you most?","Pick one honestly — the detective work of assessment, the counseling relationships, or building school-wide systems — and give a brief example."]}]
 ]);
+
+// ed-psych — deepen
+QB["ed-psych"] = (QB["ed-psych"] || []).concat([
+[
+"Assessment",
+"How do you conduct a psychoeducational evaluation?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Review records, interview parents and teachers, observe, and give standardized cognitive, academic and behavioral assessments, then interpret and recommend supports.\"\n\nTip: Multiple sources.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a comprehensive evaluation?",
+"An assessment covering all suspected areas of disability."
+]
+}
+],
+[
+"Crisis",
+"What is your role in a school crisis?",
+"**Why they ask:** crisis response.\n\n**Answer:**\n\"Assess risk, support students and staff, follow threat assessment protocols, and connect families with services.\"\n\nTip: Threat assessment.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a suicide risk assessment?",
+"A structured evaluation of risk and protective factors."
+]
+}
+],
+[
+"MTSS",
+"How do you support MTSS?",
+"**Why they ask:** prevention.\n\n**Answer:**\n\"Help design tiered interventions, analyze data, and consult with teachers on academic and behavior supports.\"\n\nTip: Data-based decisions.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is MTSS?",
+"A multi-tiered system of supports for students."
+]
+}
+]
+]);

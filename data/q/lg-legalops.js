@@ -15,3 +15,50 @@ QB["lg-legalops"] = (QB["lg-legalops"] || []).concat([
 ["Judgment", "How do you balance efficiency with legal risk and quality?", "**Why they ask:** legal ops can over-optimize for speed and cost at the expense of the department's actual purpose.\n\n**Answer:**\n\"I keep in mind that legal's job is managing risk, so efficiency can never come at the cost of getting the law wrong — a fast, cheap process that lets through real legal risk is a false economy. So I apply proportionality: streamline and even self-serve the low-risk, high-volume work aggressively — standard NDAs, routine renewals — while making sure genuinely risky or novel matters still get full lawyer attention. I design processes with the lawyers so the risk thresholds and escalation points reflect their judgment, not mine. I also measure quality and risk, not just speed and cost, so I'd notice if faster cycle times were producing more disputes or errors. And I'm honest with leadership about trade-offs rather than overselling savings. The goal is to free lawyers from the routine so they have more capacity for the work that actually needs legal judgment — efficiency in service of better risk management, not instead of it.\"\n\nTip: Proportionality — streamline low-risk/high-volume work, protect lawyer attention for real risk, and measure quality alongside speed and cost.", "D", "S", null, {"t":1,"f":["How do you decide what's safe to automate or self-serve?","By risk and standardization — high-volume, low-risk, well-templated work like standard NDAs is safe to self-serve, while novel, high-value, or unusual-risk matters keep full legal review; I set those thresholds with the attorneys so the line reflects real legal judgment."]}],
 ["Why", "Why legal operations, and what makes someone good at it?", "**Why they ask:** they want authentic motivation for a hybrid business-and-legal role.\n\n**Answer:**\n\"I'm drawn to legal ops because it sits at the intersection of law, business, technology, and process — I get to make a function measurably better rather than just do the work, and I like turning something that runs on gut feel into something run on data and good process. What makes someone good at it is a blend that's a little unusual: enough understanding of legal work to earn lawyers' trust and not oversimplify their risk judgment, plus genuine operational and analytical skill — process design, financial management, project and change management, and comfort with data and technology. You need to be a strong communicator and influencer, because you often drive change without direct authority over the attorneys. And you need pragmatism: the best solution people will actually use beats the perfect one they won't. I enjoy being the person who lets a legal team do more, better, with the same resources — that leverage is what makes the role satisfying.\"\n\nTip: Intersection of law, business, tech, and process; strong ops/analytics plus enough legal fluency and influence to drive change without authority.", "B", "E", null, {"t":0,"f":["What's the hardest part of the role?","Driving change across skeptical, busy attorneys without direct authority — you succeed by influence, credibility, and solving their real pain, not by mandate, and that takes patience and relationship-building as much as operational skill."]}]
 ]);
+
+// lg-legalops — deepen
+QB["lg-legalops"] = (QB["lg-legalops"] || []).concat([
+[
+"Spend",
+"How do you manage outside counsel spend?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Panel firms with negotiated rates, budgets per matter, e-billing with guidelines, invoice review and alternative fee arrangements.\"\n\nTip: E-billing.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is an alternative fee arrangement?",
+"Pricing other than hourly, like fixed fees."
+]
+}
+],
+[
+"Technology",
+"Which legal technology do you implement?",
+"**Why they ask:** tools.\n\n**Answer:**\n\"Matter management, e-billing, contract lifecycle management, document automation and AI review tools.\"\n\nTip: CLM.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is CLM?",
+"Contract lifecycle management software."
+]
+}
+],
+[
+"Metrics",
+"Which legal ops metrics matter?",
+"**Why they ask:** measurement.\n\n**Answer:**\n\"Spend versus budget, cycle times for contracts, matter volumes, and internal customer satisfaction.\"\n\nTip: Cycle times.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you reduce contract cycle time?",
+"Templates, playbooks and self-service for low-risk contracts."
+]
+}
+]
+]);

@@ -15,3 +15,50 @@ QB["cs-cos"] = (QB["cs-cos"] || []).concat([
 ["Behavioral", "Describe a time you managed something highly ambiguous with little direction.", "**Why they ask:** the role is defined by ambiguity; they want evidence you thrive in it.\n\n**Answer (example):**\n\"I was handed a vague mandate to 'fix how we plan.' There was no process and no clear owner. I talked to people across teams to understand the real pain, proposed a lightweight planning cadence, piloted it with one group, adjusted based on what broke, and then rolled it out. I didn't wait for perfect instructions — I formed a hypothesis, tested it, and iterated. Comfort with ambiguity and the initiative to create structure where there's none is exactly what this role demands, and it's where I do my best work.\"\n\nTip: Show you create structure and act without waiting for perfect direction.", "D", "S", null, {"t":1,"f":["How do you avoid building process for its own sake?","Start as lightweight as possible, tie every bit of structure to a real pain it solves, and cut anything that isn't earning its keep."]}],
 ["Why", "Why do you want to be a chief of staff?", "**Why they ask:** fit and motivation — it's a selfless, behind-the-scenes role.\n\n**Answer (example):**\n\"I'm energized by making a whole organization work better, and this role gives you an unmatched vantage point — you see strategy, operations, and people all at once and you get to touch the things that matter most. I'm comfortable having impact without the spotlight, I like solving messy cross-functional problems, and I value the trust of working closely with a leader I respect. It's also a phenomenal way to learn how a company really runs. I'm drawn to the breadth and the leverage, not the title.\"\n\nTip: Breadth, leverage, and impact without the spotlight — genuine motivation.", "B", "S", null, {"f":["Is chief of staff a stepping stone for you or a destination?","Be honest — many use it to learn broadly before an operating or exec role; what matters is being fully committed to serving the leader while you're in it."]}]
 ]);
+
+// cs-cos — deepen
+QB["cs-cos"] = (QB["cs-cos"] || []).concat([
+[
+"Role",
+"What does a chief of staff do?",
+"**Why they ask:** role.\n\n**Answer:**\n\"Extends the executive's capacity: runs priorities and operating cadence, prepares meetings and decisions, drives cross-functional projects and handles sensitive issues.\"\n\nTip: Capacity multiplier.",
+"B",
+"S",
+null,
+{
+"t": 1,
+"f": [
+"How do you measure success?",
+"Leader focus on top priorities and execution of key initiatives."
+]
+}
+],
+[
+"Priorities",
+"How do you manage an executive's priorities?",
+"**Why they ask:** focus.\n\n**Answer:**\n\"Align calendar to top goals, filter requests, prepare decisions and track follow-ups.\"\n\nTip: Calendar reflects priorities.",
+"B",
+"S",
+null,
+{
+"f": [
+"How do you say no for the executive?",
+"Redirect requests to the right owner with context."
+]
+}
+],
+[
+"Trust",
+"How do you build trust with the leadership team?",
+"**Why they ask:** relationships.\n\n**Answer:**\n\"Be discreet, fair and helpful, represent the executive accurately, and don't act as a gatekeeper for its own sake.\"\n\nTip: Discretion.",
+"B",
+"S",
+null,
+{
+"f": [
+"What is the risk in a chief of staff role?",
+"Being seen as a gatekeeper rather than an enabler."
+]
+}
+]
+]);

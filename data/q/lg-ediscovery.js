@@ -15,3 +15,50 @@ QB["lg-ediscovery"] = (QB["lg-ediscovery"] || []).concat([
 ["Tools", "What platforms and skills does the role require?", "**Why they ask:** they want to gauge hands-on capability with the toolset.\n\n**Answer:**\n\"On the platform side, fluency with a review and processing tool — Relativity is the dominant one, and there are others — for workflows, searching, analytics, productions and reporting. I understand collection and forensic tools and chain-of-custody, the data sources that matter today including email, chat, mobile and cloud, and search methodology. Beyond tools, the role needs project management to run matters to deadline and budget, communication to translate between lawyers and technologists, and enough legal literacy to understand relevance, privilege and the rules. I lead with the process and defensibility; the tools are how I execute it, and I stay current because the data sources keep changing.\"\n\nTip: Review-platform fluency (e.g., Relativity), collection and forensic basics, plus project management and legal literacy.", "B", "M", null, {"f":["What's a modern data source people underestimate?","Collaboration and chat tools, texts and mobile data — a lot of relevant communication now lives there, not in email."]}],
 ["Closing", "Why eDiscovery, and what makes someone good at it?", "**Why they ask:** motivation and fit for a role blending law, technology and project management.\n\n**Answer:**\n\"I like that eDiscovery sits where law, technology and operations meet — every matter is a puzzle of getting the right data, defensibly and efficiently, under real deadlines and stakes. What makes someone good is a blend: technical fluency with data and the platforms, understanding of the legal rules and what defensibility requires, strong project management under pressure, and the judgment to be proportional rather than boil the ocean. Attention to detail matters enormously because small errors in holds, privilege or production have big consequences. I enjoy being the person who makes a complex, high-stakes process run cleanly.\"\n\nTip: Technical fluency, legal literacy, project management under pressure, and a detail obsession — defensibility is the throughline.", "B", "M", null, {"f":["What's the trait that most protects against disaster in this role?","Rigorous attention to detail and documentation — small lapses in holds, privilege or production create outsized legal consequences."]}]
 ]);
+
+// lg-ediscovery — deepen
+QB["lg-ediscovery"] = (QB["lg-ediscovery"] || []).concat([
+[
+"EDRM",
+"Explain the EDRM model.",
+"**Why they ask:** framework.\n\n**Answer:**\n\"Identification, preservation, collection, processing, review, analysis, production and presentation of electronic information.\"\n\nTip: Stages.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is processing?",
+"Extracting text and metadata and deduplicating data for review."
+]
+}
+],
+[
+"TAR",
+"What is technology-assisted review?",
+"**Why they ask:** review.\n\n**Answer:**\n\"Using machine learning to prioritize or classify documents based on reviewer decisions, reducing review volume with validation.\"\n\nTip: Validation.",
+"D",
+"M",
+null,
+{
+"f": [
+"How do you validate TAR?",
+"Statistical sampling for recall and precision."
+]
+}
+],
+[
+"Privilege",
+"How do you protect privileged documents?",
+"**Why they ask:** privilege.\n\n**Answer:**\n\"Privilege searches and review, logs, clawback agreements and quality checks before production.\"\n\nTip: Clawback.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a clawback agreement?",
+"An agreement to return inadvertently produced privileged documents."
+]
+}
+]
+]);
