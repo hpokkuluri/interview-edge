@@ -92,17 +92,15 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] qa-sfdc — Salesforce Tester (at 42, add ~8)
-- [ ] qa-a11y — Accessibility Tester (at 46, add ~4)
-- [ ] qa-sap — SAP Tester (at 46, add ~4)
-- [ ] qa-mobile — Mobile App Tester (at 47, add ~3)
-- [ ] qa-vp — Head of QA / VP Quality Engineering (at 47, add ~3)
-- [ ] qa-data — Data / ETL Tester (at 48, add ~2)
-- [ ] qa-api — API / Microservices Tester (at 49, add ~1)
-- [ ] qa-arch — Test Architect (at 49, add ~1)
+- [ ] ora-support — Oracle ERP Production Support Analyst (at 16, add ~34) — added 2026-12-11
+- [ ] et-reports — Oracle Fusion Reporting Developer (at 16, add ~34) — added 2026-12-11
+- [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 18, add ~32) — added 2026-12-11
+- [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 20, add ~30) — added 2026-12-11
+- [ ] ora-epm — Oracle EPM Cloud Consultant (at 22, add ~28) — added 2026-12-11
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
+- [x] qa-sfdc, qa-a11y, qa-sap, qa-mobile, qa-vp, qa-data, qa-api, qa-arch — topped up to 50 on 2026-12-11
 - [x] it-meddev — Medical Device Software V&V Engineer — 2026-12-10 (40 → 53)
 - [x] it-pay — Banking & Payments Tester — 2026-12-10 (40 → 52)
 - [x] it-telecom — Telecom / Network Test Engineer — 2026-12-10 (40 → 52)
