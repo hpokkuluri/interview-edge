@@ -16,3 +16,50 @@ QB["hs-crebroker"] = (QB["hs-crebroker"] || []).concat([
 ["Behavioral", "Tell me about a complex deal you worked and how you got it done.", "**Why they ask:** real deal-making ability and persistence.\n\n**Answer (example):**\n\"I worked a tenant-rep deal for a growing company that needed to expand but was mid-lease. I ran the numbers on staying versus relocating, used a credible relocation alternative as leverage, and negotiated with their current landlord for expansion space plus a blend-and-extend that improved their rate. It took coordinating their leadership, the landlord, and attorneys and keeping momentum over months when it nearly stalled twice. In the end they got the space and better economics without the disruption of moving. It reinforced that the analysis and the leverage — having a real alternative — are what actually move a negotiation.\"\n\nTip: Pick a real multi-party deal; show analysis, leverage, coordination, and persistence through stalls to a client-favorable outcome.", "D", "M", null, {"f":["What is a 'blend and extend'?","Renegotiating an existing lease before it expires — blending the current and new rate and extending the term — often to improve the tenant's rate or add space while giving the landlord a longer commitment."]}],
 ["Closing", "What makes a strong commercial real estate broker?", "**Why they ask:** self-awareness and fit.\n\n**Answer:**\n\"Strong financial and analytical skills, because commercial deals are decided on the numbers and clients rely on you to underwrite and advise. Deep market and asset-class knowledge so your advice is credible. Negotiation skill and the discipline to prospect relentlessly, since the pipeline is the business. Integrity and a long-term view — the industry runs on reputation and referrals, so honest advice beats winning one deal with a bad number. And resilience: it's commission-based with a long ramp and plenty of deals that fall through, so you need persistence and the financial runway to get established. The best brokers genuinely solve their clients' real estate problems.\"\n\nTip: Analytical skill + market expertise + negotiation + relentless prospecting + integrity and resilience.", "B", "E", null, {"f":["Why is reputation so important in this business?","Commercial real estate is relationship-driven and repeat-and-referral based; one dishonest or sloppy deal travels fast in a tight market, while a track record of straight dealing compounds into a career."]}]
 ]);
+
+// hs-crebroker — deepen
+QB["hs-crebroker"] = (QB["hs-crebroker"] || []).concat([
+[
+"Prospecting",
+"How do you build a CRE client base?",
+"**Why they ask:** business development.\n\n**Answer:**\n\"Focus on a market niche, cold calling, networking, market reports and long-term relationships with owners and tenants.\"\n\nTip: Niche focus.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why specialize?",
+"Expertise builds credibility and referrals."
+]
+}
+],
+[
+"Leasing",
+"How do you represent a tenant in a lease?",
+"**Why they ask:** negotiation.\n\n**Answer:**\n\"Understand needs, survey the market, compare options, negotiate rent, concessions and terms like tenant improvements.\"\n\nTip: Tenant improvements.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a TI allowance?",
+"Money from the landlord for tenant build-out."
+]
+}
+],
+[
+"Sales",
+"How do you market a property for sale?",
+"**Why they ask:** marketing.\n\n**Answer:**\n\"Prepare an offering memorandum, set pricing with financial analysis, market to targeted buyers and manage offers.\"\n\nTip: Offering memorandum.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a cap rate?",
+"NOI divided by property value."
+]
+}
+]
+]);

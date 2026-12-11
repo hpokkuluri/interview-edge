@@ -14,3 +14,50 @@ QB["hs-travel"] = (QB["hs-travel"] || []).concat([
 ["Service", "How do you handle a demanding client with high expectations?", "**Why they ask:** travel clients can be exacting.\n\n**Answer:**\n\"I set realistic expectations upfront, communicate clearly and proactively, and deliver meticulous service so there are few surprises. For a demanding client, I listen carefully to understand exactly what they want, pay attention to every detail, and stay responsive and calm. High expectations are an opportunity — if I exceed them, I earn a loyal, often high-value client and referrals. I don't overpromise to win them, because under-delivering on a big promise is worse than setting honest expectations. Managing a demanding client well — through attentiveness, communication, flawless execution, and honesty about what's possible — turns a high-maintenance relationship into a valuable, loyal one.\"\n\nTip: Set honest expectations, communicate proactively, meticulous service; exceeding high expectations earns loyalty.", "D", "M", null, {"f":["Why not overpromise to win a demanding client?","Under-delivering on a big promise disappoints more than honest expectations would, and high-expectation clients remember failures sharply — honesty plus flawless delivery builds trust better than overselling."]}],
 ["Closing", "Why travel and tourism?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love travel and helping people have experiences they'll remember — there's real joy in crafting the right trip and seeing clients come back thrilled. It blends my passion for destinations with the satisfaction of great service, problem-solving, and relationships. I enjoy the variety, the continuous learning about the world, and being the person clients trust with something as special as their travel. Turning people's travel dreams into smooth, memorable realities, and the relationships built along the way, are what make the work genuinely rewarding to me.\"\n\nTip: Passion for travel, crafting memorable experiences, service and relationships.", "B", "E", null, {"f":["Where do you want to grow?","Toward a specialty (luxury, corporate, a region), managing an agency or team, or destination/tourism marketing — tailor to your stage and interests."]}]
 ]);
+
+// hs-travel — deepen
+QB["hs-travel"] = (QB["hs-travel"] || []).concat([
+[
+"Planning",
+"How do you build a travel package?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Understand the customer, combine flights, hotels, transfers and activities, check supplier reliability, price with margin and clear terms.\"\n\nTip: Supplier reliability.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a net rate?",
+"A supplier rate before markup."
+]
+}
+],
+[
+"Disruptions",
+"How do you handle travel disruptions?",
+"**Why they ask:** service.\n\n**Answer:**\n\"Monitor issues, contact affected travelers fast, rebook or offer alternatives and keep them informed.\"\n\nTip: Proactive contact.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why sell travel insurance?",
+"It protects travelers from costly disruptions."
+]
+}
+],
+[
+"Trends",
+"Which travel trends matter now?",
+"**Why they ask:** industry knowledge.\n\n**Answer:**\n\"Experiential travel, sustainability, flexible bookings and digital self-service.\"\n\nTip: Experiences.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you stand out from online booking sites?",
+"Personal service and expertise."
+]
+}
+]
+]);

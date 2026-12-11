@@ -14,3 +14,50 @@ QB["hs-spa"] = (QB["hs-spa"] || []).concat([
 ["Scenario", "A therapist calls out and you have a full day of bookings. How do you handle it?", "**Why they ask:** staffing disruptions are common.\n\n**Answer:**\n\"I'd act fast to minimize guest impact — try to cover the appointments by calling in another qualified therapist, shifting the schedule, or having available staff absorb what they can, and reach out to affected guests proactively to rebook or adjust rather than leaving them to arrive to a cancellation. I'd handle it graciously, perhaps with a gesture for the inconvenience, to protect the relationship. Then I'd look at whether better cross-training, on-call coverage, or scheduling buffers could reduce the impact next time. Staffing gaps happen, so handling them quickly and gracefully to protect both the guests and the revenue, while learning to cushion future disruptions, is part of running the operation.\"\n\nTip: Cover fast, proactively rebook affected guests graciously, then improve coverage/cross-training for next time.", "D", "M", null, {"f":["Why contact affected guests proactively?","Letting a guest arrive to a surprise cancellation damages the relationship badly; a proactive call to rebook or adjust, handled graciously, preserves goodwill and often the booking."]}],
 ["Closing", "Why spa and wellness management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I enjoy creating experiences that help people relax, feel cared for, and improve their wellbeing — there's real satisfaction in that. I like the blend of hospitality, team leadership, and running a business, and the challenge of balancing a serene guest experience with sound operations and profitability. I'm drawn to the wellness space and to leading a skilled team that delivers genuine care. Building a spa where guests leave feeling restored and staff love working, while keeping it a healthy business, is work I find both enjoyable and meaningful.\"\n\nTip: Creating wellbeing experiences, hospitality + leadership + business, the wellness mission.", "B", "E", null, {"f":["Where do you want to grow?","Toward managing a larger or luxury spa, multi-location or resort spa roles, or spa/wellness operations leadership — tailor to your stage."]}]
 ]);
+
+// hs-spa — deepen
+QB["hs-spa"] = (QB["hs-spa"] || []).concat([
+[
+"Operations",
+"How do you run a profitable spa?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Optimize treatment room utilization, therapist schedules, retail sales and memberships, and control product costs.\"\n\nTip: Utilization.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is room utilization?",
+"Percentage of available treatment time booked."
+]
+}
+],
+[
+"Service",
+"How do you ensure a consistent guest experience?",
+"**Why they ask:** quality.\n\n**Answer:**\n\"Service standards, training, guest feedback and quality checks.\"\n\nTip: Standards.",
+"B",
+"E",
+null,
+{
+"f": [
+"How do you handle a complaint about a treatment?",
+"Listen, apologize and offer a fix like a redo or credit."
+]
+}
+],
+[
+"Safety",
+"What hygiene standards do spas follow?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Sanitizing tools and rooms, laundry standards, and licensing rules.\"\n\nTip: Licensing.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why do therapists need licenses?",
+"State rules protect client safety."
+]
+}
+]
+]);

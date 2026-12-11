@@ -14,3 +14,50 @@ QB["hs-casino"] = (QB["hs-casino"] || []).concat([
 ["Behavioral", "Tell me about a time you had to enforce a rule that cost the business money.", "**Why they ask:** they want proof you'll hold the line on compliance under revenue pressure.\n\n**Answer (example):**\n\"A high-value regular was making a series of cash transactions in a way that looked like structuring to stay under the reporting threshold. There was pressure to keep him happy because of his play, but I followed the AML procedure — we filed the report, didn't tip him off, and I made sure staff handled it by the book. He was annoyed and played less for a while. But the alternative was exposing the property to federal penalties and risking the license over one player. I'd make the same call every time. Protecting the operation's integrity is worth more than any single patron's action.\"\n\nTip: Show you'll follow compliance procedure even when it costs a valuable player, because the license outweighs any one guest.", "B", "S", null, {"f":["How do you keep staff from caving to pressure from big players?","Make the rules clear and non-negotiable, back staff when they enforce them, and remove the judgment call where possible so it's 'the procedure,' not a personal refusal."]}],
 ["Closing", "Why do you want to manage casino operations?", "**Why they ask:** fit for a high-pressure, 24/7, heavily regulated hospitality environment.\n\n**Answer:**\n\"I like the pace and the mix — it's hospitality, operations, finance, and compliance all at once, in real time, with no two shifts the same. I'm energized by running a floor well: capturing demand, keeping guests happy, developing a sharp team, and doing it all inside rules I genuinely respect because they protect the business. I take pride in integrity under pressure, which this industry demands constantly. The combination of a live P&L, people leadership, and a high-stakes compliance environment is exactly the kind of challenge I want to own.\"\n\nTip: Connect the real-time operational mix and people leadership to genuine respect for the compliance framework.", "B", "M", null, {"f":["What's the hardest part of a 24/7 gaming operation?","Answer honestly — e.g., sustaining consistent standards and staffing across all shifts, since problems and big decisions don't wait for daytime management."]}]
 ]);
+
+// hs-casino — deepen
+QB["hs-casino"] = (QB["hs-casino"] || []).concat([
+[
+"Compliance",
+"Which regulations affect casino operations?",
+"**Why they ask:** compliance.\n\n**Answer:**\n\"Gaming commission rules, AML and BSA reporting like CTRs and SARs, responsible gaming and internal controls.\"\n\nTip: AML.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What is a CTR?",
+"A Currency Transaction Report for cash over $10,000."
+]
+}
+],
+[
+"Surveillance",
+"How do surveillance and operations work together?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Surveillance monitors games and cash handling, reports issues, and operations acts on findings.\"\n\nTip: Independence.",
+"B",
+"M",
+null,
+{
+"f": [
+"Why must surveillance be independent?",
+"To prevent collusion."
+]
+}
+],
+[
+"Guest Experience",
+"How do you balance guest experience with controls?",
+"**Why they ask:** balance.\n\n**Answer:**\n\"Train staff to be friendly while following procedures, and explain rules politely.\"\n\nTip: Friendly and firm.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is responsible gaming?",
+"Programs that help prevent and address problem gambling."
+]
+}
+]
+]);

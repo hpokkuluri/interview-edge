@@ -14,3 +14,50 @@ QB["hs-exechousekeeper"] = (QB["hs-exechousekeeper"] || []).concat([
 ["Reviews", "How do you use guest feedback and cleanliness scores to improve?", "**Why they ask:** connecting the operation to measurable guest satisfaction is a senior-leader skill.\n\n**Answer:**\n\"Guest feedback is my scoreboard, so I watch cleanliness scores, review comments, and any brand or audit results closely. I look for patterns rather than reacting to a single comment — if bathroom cleanliness or a specific amenity keeps coming up, that's a training, process, or product issue I can fix systemically. I share the feedback with the team, celebrate the wins because recognition matters, and turn the misses into specific coaching and standard adjustments. I correlate complaints with the operation — were we short-staffed those days, is one shift or section weaker, is an aging product the real issue rather than cleaning. Negative reviews about cleanliness get a fast, genuine response and a root-cause fix, because cleanliness scores move the hotel's overall rating and bookings. I treat the data as a continuous-improvement loop: measure, find the pattern, fix the cause, retrain, and watch the score move. It keeps the operation honest and pointed at what guests actually experience.\"\n\nTip: Track cleanliness scores, reviews, and audits for patterns (not one-offs), share and celebrate with the team, convert misses into targeted coaching and standard fixes, correlate complaints to staffing/shifts/product, respond to cleanliness reviews with root-cause fixes — a measure-find-fix-retrain improvement loop tied to the hotel's rating.", "D", "M", null, {"f":["Why focus on patterns in feedback rather than individual comments?","Because a single comment may be an outlier or personal preference, but a recurring theme reveals a real systemic issue — a weak process, training gap, or aging product — that you can fix at the root to move scores, rather than chasing every one-off complaint.", ]}],
 ["Closing", "Why do you want this role, and what makes someone a great director of housekeeping?", "**Why they ask:** motivation and fit for a demanding operations-leadership role.\n\n**Answer:**\n\"I like that it's a big, real operation with a direct line to the guest experience — running the largest team in the hotel, solving a fresh logistics puzzle every single day with occupancy, and knowing that the clean, welcoming room a guest walks into is something my team and I delivered. It genuinely combines people leadership, operations, and cost management, which suits me. The great ones lead from the floor and treat a hard-working, often underappreciated team with real respect, because that's what drives both quality and retention. They're organized and calm under the daily pressure of staffing to a moving occupancy number, they hold a high standard without losing the human touch, and they manage cost without cutting the corners that show up in reviews. And they never forget the room is the product — that attention to detail is what protects the hotel's reputation. It's demanding, but delivering a spotless experience at scale, through a team that feels valued, is genuinely satisfying to me.\"\n\nTip: It's a large operation tied directly to guest experience — blending people leadership, logistics, and cost control; the best lead from the floor with respect (driving quality and retention), stay organized and calm staffing to moving occupancy, hold a high standard with a human touch, and never forget the room is the product.", "B", "E", null, {"f":["What's the hardest part of the job?","Consistently staffing a large, high-turnover team to a constantly changing occupancy number while holding a high cleanliness standard and controlling cost — all three pull against each other daily, so the craft is balancing labor, quality, and budget without letting any one slip."]}]
 ]);
+
+// hs-exechousekeeper — deepen
+QB["hs-exechousekeeper"] = (QB["hs-exechousekeeper"] || []).concat([
+[
+"Standards",
+"How do you maintain cleanliness standards?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Clear standards, room checklists, inspections, training and guest feedback tracking.\"\n\nTip: Inspections.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"How many rooms does a housekeeper clean?",
+"Often 12 to 16 per shift depending on the hotel."
+]
+}
+],
+[
+"Labor",
+"How do you manage housekeeping labor?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Schedule to occupancy forecasts, track minutes per room and cross-train.\"\n\nTip: Minutes per room.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is a room attendant quota?",
+"Target number of rooms per shift."
+]
+}
+],
+[
+"Inventory",
+"How do you control linen and supplies?",
+"**Why they ask:** cost control.\n\n**Answer:**\n\"Par levels, regular counts and tracking losses.\"\n\nTip: Par levels.",
+"B",
+"E",
+null,
+{
+"f": [
+"What is linen par?",
+"Number of linen sets per bed in circulation."
+]
+}
+]
+]);

@@ -16,3 +16,50 @@ QB["hs-lp"] = (QB["hs-lp"] || []).concat([
 ["Behavioral", "Tell me about a difficult investigation or ethical call.", "**Why they ask:** integrity and judgment.\n\n**Answer (example):**\n\"I had strong suspicion about a long-tenured, well-liked employee based on refund anomalies. It would have been easy to either ignore it out of loyalty or move too aggressively. Instead I let the evidence lead — gathered the exception data and video quietly, confirmed the pattern, and conducted a professional, non-coercive interview with a witness. The facts were clear and the matter was handled by policy. The lesson I carry is that fairness and rigor protect everyone: the company, honest employees, and even the subject's right to due process.\"\n\nTip: Let evidence lead regardless of who's involved; rigor and fairness protect everyone.", "D", "S", null, {"f":["Why not act on suspicion alone, even when strong?","Accusing someone without solid evidence risks a wrongful claim, destroys trust, and can be legally and personally devastating if you're wrong — the facts must carry it."]}],
 ["Closing", "Why loss prevention as a career?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that it blends investigation, data, operations, and people, and that it has a clear bottom-line impact — every dollar of shrink I prevent flows straight to profit. I enjoy solving puzzles from evidence, improving processes so loss never happens in the first place, and keeping stores safe for the people who work and shop there. It rewards integrity, curiosity, and calm judgment under pressure, and it keeps evolving with new threats like ORC and e-commerce fraud. That mix of impact and problem-solving is what draws me.\"\n\nTip: Investigation + data + operations + people, with direct profit and safety impact.", "B", "M", null, {"f":["What's the most satisfying part?","Fixing the root cause so a loss stops recurring — prevention beats recovery every time."]}]
 ]);
+
+// hs-lp — deepen
+QB["hs-lp"] = (QB["hs-lp"] || []).concat([
+[
+"Shrink",
+"How do you reduce shrink?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Analyze shrink data, target high-loss items and stores, use controls like cameras and tags, train staff and investigate patterns.\"\n\nTip: Data-driven.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"What are shrink sources?",
+"External theft, internal theft, vendor fraud and errors."
+]
+}
+],
+[
+"Investigations",
+"How do you investigate internal theft?",
+"**Why they ask:** investigation.\n\n**Answer:**\n\"Use data like POS exceptions and video, document evidence, interview per policy and involve HR and legal.\"\n\nTip: POS exceptions.",
+"D",
+"M",
+null,
+{
+"f": [
+"What are POS exceptions?",
+"Unusual transactions like many refunds or voids."
+]
+}
+],
+[
+"Safety",
+"How do you keep staff safe during shoplifting incidents?",
+"**Why they ask:** safety.\n\n**Answer:**\n\"Follow policy, avoid physical confrontation, observe and report, and prioritize safety over merchandise.\"\n\nTip: Safety first.",
+"B",
+"E",
+null,
+{
+"f": [
+"Why avoid confrontation?",
+"Injuries and liability outweigh merchandise value."
+]
+}
+]
+]);

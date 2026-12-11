@@ -15,3 +15,50 @@ QB["hs-fnb"] = (QB["hs-fnb"] || []).concat([
 ["Leadership", "How do you lead and retain F&B teams in an industry known for high turnover?", "**Why they ask:** people are the operation, and turnover is one of the biggest hidden costs in F&B.\n\n**Answer:**\n\"Turnover is expensive and corrosive — every departure is re-hiring, re-training and a dip in service — so retention is a real financial strategy, not a soft one. I start with the basics people actually leave over: fair and predictable scheduling, respect, getting paid correctly and on time, and managers who don't run the floor by yelling. I invest in training and a path — a server who can become a lead, a lead who can become a manager — because people stay where they're growing. I recognize good work specifically and in the moment, and I handle problems fairly and consistently so the team trusts the standards apply to everyone. Culture is set by the managers under me, so I spend real time developing them, since a good team usually reflects a good leader and a bad turnover spot usually traces to one. And I'm honest in interviews: this work is demanding, nights and weekends, so I hire people who want it rather than overselling.\"\n\nTip: Retain F&B teams with fair, predictable scheduling, correct pay, respectful managers, real training and a growth path, and specific recognition — develop the managers under you, since culture and turnover trace back to leadership.", "B", "S", null, {"f":["Why treat retention as a financial strategy?","Because turnover costs real money in recruiting, training and lost productivity, and shows up immediately as weaker, less consistent service — reducing it protects both margin and the guest experience at the same time."]}],
 ["Closing", "Why do you want to be an F&B Director, and what makes someone good at it?", "**Why they ask:** motivation and fit for a demanding role that blends hospitality, operations and finance.\n\n**Answer:**\n\"I like that the job sits exactly where hospitality meets business. I genuinely enjoy the guest-facing side — a great room full of people having a good night is the reward — but I also like owning the numbers and building something that's both excellent and profitable, which a lot of pure-operations people shy away from. The people who are good at it combine three things: real hospitality instinct, financial discipline to protect margin without cheapening the experience, and the leadership to run through strong managers rather than micromanaging floors. You need stamina for the hours, composure when a busy service or a big event goes sideways, and the honesty to hold cost and quality standards at the same time. It's a hard, physical, high-variable job, and I want it because I'm good at holding the guest experience and the P&L in the same hand.\"\n\nTip: It blends hospitality instinct, financial discipline and leadership through managers — plus stamina, composure under pressure, and the ability to hold guest experience and margin in the same hand; want it for that balance, not just one side.", "B", "M", null, {"f":["What's the hardest tension in the role?","Balancing guest experience against cost — it's easy to delight guests by overspending or to protect margin by cheapening the product; the skill is doing both at once, cutting cost in ways guests never feel."]}]
 ]);
+
+// hs-fnb — deepen
+QB["hs-fnb"] = (QB["hs-fnb"] || []).concat([
+[
+"P&L",
+"How do you manage F&B profitability?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Control food, beverage and labor costs, menu engineering, pricing, upselling and strong banquet sales.\"\n\nTip: Banquets.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Why are banquets so profitable?",
+"Predictable volumes and set menus."
+]
+}
+],
+[
+"Beverage",
+"How do you control beverage cost?",
+"**Why they ask:** controls.\n\n**Answer:**\n\"Standard pours, inventory counts, POS reconciliation and staff training.\"\n\nTip: Standard pours.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is pour cost?",
+"Beverage cost as a percentage of beverage sales."
+]
+}
+],
+[
+"Teams",
+"How do you lead multiple outlets?",
+"**Why they ask:** leadership.\n\n**Answer:**\n\"Strong outlet managers, shared standards, regular reviews and clear goals.\"\n\nTip: Standards.",
+"B",
+"M",
+null,
+{
+"f": [
+"How do you keep consistency across outlets?",
+"Recipes, training and audits."
+]
+}
+]
+]);

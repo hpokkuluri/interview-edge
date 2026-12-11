@@ -14,3 +14,50 @@ QB["hs-frontoffice"] = (QB["hs-frontoffice"] || []).concat([
 ["Technology", "How do you use the property management system and front-office technology?", "**Why they ask:** the front desk runs on systems.\n\n**Answer:**\n\"The front desk runs on the property management system — reservations, room status, guest profiles, billing, and reporting — so I ensure the team is trained to use it efficiently and accurately, since errors (a wrong charge, a double-booking, a lost reservation) directly hit the guest. I use it to manage room inventory and assignments, track guest preferences and history for personalized service, and pull the reports I need to run the operation. I also handle integrations (online booking, keycards, guest apps) and keep manual backup procedures ready for outages. Strong, accurate use of the front-office technology is essential to smooth check-ins, correct billing, and the data that drives good service and decisions.\"\n\nTip: Train accurate PMS use (reservations, room status, billing, profiles); keep manual backups for outages.", "D", "M", null, {"f":["Why keep manual backup procedures for the PMS?","Systems go down, and the front desk can't stop — manual check-in and record procedures let you keep serving guests during an outage rather than grinding to a halt."]}],
 ["Closing", "Why front office / guest services management?", "**Why they ask:** motivation.\n\n**Answer:**\n\"I love being at the heart of the guest experience — the energy of the front desk, the direct interaction, and the satisfaction of making guests feel welcomed and taken care of. I enjoy leading a team, solving problems in real time, and the immediate feedback of a guest's smile or a smooth operation. It blends hospitality, people leadership, and operations. Creating great first and last impressions, turning problems into recovered loyal guests, and leading the team that makes it happen is work I find genuinely rewarding and energizing.\"\n\nTip: Heart of the guest experience, team leadership, real-time problem-solving, immediate impact.", "B", "E", null, {"f":["Where do you want to grow?","Toward rooms division or assistant general manager, larger properties, or general manager — tailor to your stage and ambitions."]}]
 ]);
+
+// hs-frontoffice — deepen
+QB["hs-frontoffice"] = (QB["hs-frontoffice"] || []).concat([
+[
+"Check-in",
+"How do you handle a busy check-in rush?",
+"**Why they ask:** operations.\n\n**Answer:**\n\"Prepare arrivals in advance, use pre-assigned rooms and keys, add staff at peak times and keep guests informed.\"\n\nTip: Prepare in advance.",
+"B",
+"E",
+null,
+{
+"t": 1,
+"f": [
+"What is a pre-registration?",
+"Preparing check-in details before guests arrive."
+]
+}
+],
+[
+"Upselling",
+"How do you upsell rooms?",
+"**Why they ask:** revenue.\n\n**Answer:**\n\"Offer relevant upgrades with clear benefits at check-in, without pressure.\"\n\nTip: Relevant offers.",
+"B",
+"E",
+null,
+{
+"f": [
+"Which upgrades sell best?",
+"Better views, larger rooms or late checkout."
+]
+}
+],
+[
+"Overbooking",
+"What do you do if the hotel is overbooked?",
+"**Why they ask:** problem solving.\n\n**Answer:**\n\"Apologize, arrange a comparable nearby hotel, pay for transport and the first night per policy, and follow up.\"\n\nTip: Walk with care.",
+"B",
+"M",
+null,
+{
+"f": [
+"Who gets walked first?",
+"Usually guests on short stays without loyalty status, per policy."
+]
+}
+]
+]);

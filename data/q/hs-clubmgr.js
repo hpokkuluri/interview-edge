@@ -14,3 +14,50 @@ QB["hs-clubmgr"] = (QB["hs-clubmgr"] || []).concat([
 ["Metrics", "What metrics tell you the club is healthy?", "**Why they ask:** they want to confirm you manage a club by the right, member-centric numbers.\n\n**Answer:**\n\"The headline health metric is membership: total members against capacity, the retention or attrition rate, the recruitment pipeline and waitlist, and the age and demographic mix, because a shrinking or aging membership is an existential problem no matter how good this year's P&L looks. Financially I watch dues revenue, the operating result against budget, F&B performance, non-dues revenue, and crucially the capital reserve and deferred-maintenance picture, since under-reserving is a slow-motion crisis. On experience I track member engagement — how many members actually use the club and attend events — plus satisfaction surveys and the themes in complaints and resignations. Staff turnover matters because it shows up in service. I'd rather a board judge me on retention and member engagement trends over a few years than on one quarter's numbers, because a club's health is fundamentally about whether members value belonging enough to stay and bring friends.\"\n\nTip: Lead with membership metrics (count vs capacity, retention/attrition, pipeline, age mix), then financials (dues, operating result, F&B, capital reserves/deferred maintenance), member engagement and satisfaction, and staff turnover — judging health over years, not one quarter.", "D", "M", null, {"f":["Why is the capital reserve or deferred-maintenance figure so important?","Because clubhouses, courses and equipment age and must eventually be reinvested in; chronically under-reserving hides the cost until it erupts as a crisis and a painful special assessment, so a healthy reserve is a key sign of responsible long-term management."]}],
 ["Closing", "Why this role, and what makes a great club GM?", "**Why they ask:** motivation and fit for a role that blends hospitality, business and diplomacy over the long term.\n\n**Answer:**\n\"I'm drawn to the relationship and the stewardship. Unlike transient hospitality, a club lets you build something lasting with the same community over years, and I like that the measure of success is whether people feel it's their home and want to stay. It also uses every muscle — operations across many departments, real financial and capital stewardship, and the diplomacy of working with a volunteer board and a membership. The GMs who are great at it combine genuine hospitality warmth with business discipline and political emotional intelligence: they can run a complex P&L, lead strong department heads, read and manage a board without being either a pushover or a bulldozer, and hold standards fairly across a membership of owners. It takes patience, continuity and thick skin, because everyone has an opinion and they own the place. That blend of hospitality, business and diplomacy is exactly what I enjoy.\"\n\nTip: It blends multi-department operations, financial and capital stewardship, and board/member diplomacy over the long term; great club GMs pair hospitality warmth with business discipline and political EQ, holding standards fairly for member-owners with patience and thick skin.", "B", "S", null, {"f":["What's the hardest skill to develop for this role?","Managing the volunteer board and membership politics — being honest and influential without being adversarial, executing decisions you argued against, and holding standards fairly for people who own the place; the operational side is learnable, but that diplomatic judgment takes real maturity."]}]
 ]);
+
+// hs-clubmgr — deepen
+QB["hs-clubmgr"] = (QB["hs-clubmgr"] || []).concat([
+[
+"Members",
+"How do you keep members satisfied?",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Know members, deliver consistent service, listen through committees and surveys, and keep facilities excellent.\"\n\nTip: Know members.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"How do you measure member satisfaction?",
+"Surveys, usage and retention rates."
+]
+}
+],
+[
+"Board",
+"How do you work with the club board?",
+"**Why they ask:** governance.\n\n**Answer:**\n\"Provide clear reports, recommend strategy, implement board decisions and keep roles clear.\"\n\nTip: Clear roles.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is the COO model?",
+"The GM runs all operations reporting to the board."
+]
+}
+],
+[
+"Finance",
+"How do you manage club finances?",
+"**Why they ask:** finance.\n\n**Answer:**\n\"Budgets for dues and operations, capital reserves and planning, and cost control.\"\n\nTip: Capital reserves.",
+"B",
+"M",
+null,
+{
+"f": [
+"What funds capital projects?",
+"Dues, assessments or capital reserves."
+]
+}
+]
+]);

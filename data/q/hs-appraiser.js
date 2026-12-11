@@ -16,3 +16,50 @@ QB["hs-appraiser"] = (QB["hs-appraiser"] || []).concat([
 ["Scenario", "Your three best comps all come in below the contract price. How do you handle it?", "**Why they ask:** real-world judgment and honesty.\n\n**Answer:**\n\"First I double-check my work — did I miss a recent sale, misjudge condition, or mis-adjust? I widen the search appropriately in distance or time if the immediate data is thin, and reconsider whether the subject has features the comps lack. But if, after a thorough and honest search, the supported value is genuinely below the contract price, I report that value. A low appraisal isn't a mistake to fix; it's information. I never add unsupported adjustments to reach a number. I document my reasoning clearly so the conclusion is defensible.\"\n\nTip: Re-verify thoroughly, but if the evidence is below contract, report it honestly — don't manufacture adjustments.", "D", "S", null, {"f":["What's a reconsideration of value request?","A formal request, often with additional comps, asking the appraiser to review the value; I'll consider genuinely relevant new data but won't change a supported conclusion without cause."]}],
 ["Closing", "Why appraisal as a career?", "**Why they ask:** motivation and fit.\n\n**Answer:**\n\"I like that it combines fieldwork, analysis, and judgment, and that independence is built into the role — my job is to be right and impartial, not to please anyone. Every property is a small puzzle: what is this really worth, and can I prove it? I enjoy the research, the local-market knowledge that compounds over years, and the responsibility that comes with people relying on an honest number. It rewards curiosity and integrity, which is exactly the kind of work I want to do.\"\n\nTip: Fieldwork + analysis + built-in independence; an honest, defensible answer to 'what's it worth?'.", "B", "M", null, {"f":["What makes a strong appraiser over time?","Deep local-market knowledge, disciplined data habits, and an unshakeable commitment to supporting every conclusion with evidence."]}]
 ]);
+
+// hs-appraiser — deepen
+QB["hs-appraiser"] = (QB["hs-appraiser"] || []).concat([
+[
+"Approaches",
+"Explain the three approaches to value.",
+"**Why they ask:** core skill.\n\n**Answer:**\n\"Sales comparison uses recent comparable sales; cost approach uses replacement cost minus depreciation plus land; income approach capitalizes or discounts income.\"\n\nTip: Three approaches.",
+"B",
+"M",
+null,
+{
+"t": 1,
+"f": [
+"Which approach for a single-family home?",
+"Mainly sales comparison."
+]
+}
+],
+[
+"Standards",
+"What standards govern appraisers?",
+"**Why they ask:** ethics.\n\n**Answer:**\n\"USPAP requires independence, competence and credible reports.\"\n\nTip: USPAP.",
+"B",
+"M",
+null,
+{
+"f": [
+"What is appraiser independence?",
+"Not being influenced by lenders or parties to reach a value."
+]
+}
+],
+[
+"Adjustments",
+"How do you make adjustments to comparables?",
+"**Why they ask:** analysis.\n\n**Answer:**\n\"Adjust for differences like size, condition, location and features using market data, keeping adjustments supported.\"\n\nTip: Market-supported.",
+"D",
+"M",
+null,
+{
+"f": [
+"What makes a good comparable?",
+"Recent, nearby and similar property."
+]
+}
+]
+]);
