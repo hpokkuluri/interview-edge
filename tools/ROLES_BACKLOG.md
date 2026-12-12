@@ -92,17 +92,17 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] ora-support — Oracle ERP Production Support Analyst (at 24, add ~26) — added 2026-12-11
-- [ ] et-reports — Oracle Fusion Reporting Developer (at 24, add ~26) — added 2026-12-11
-- [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 18, add ~32) — added 2026-12-11
-- [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 20, add ~30) — added 2026-12-11
-- [ ] ora-epm — Oracle EPM Cloud Consultant (at 34, add ~16) — added 2026-12-11
-- [ ] ora-security — Oracle Fusion Security & SOD Consultant (at 27, add ~23) — added 2026-12-11
-- [ ] ora-datamig — Oracle ERP Data Migration Lead (at 25, add ~25) — added 2026-12-11
-- [ ] ora-pm — Oracle ERP Project Manager (at 26, add ~24) — added 2026-12-11
+- [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 28, add ~22) — added 2026-12-11
+- [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 30, add ~20) — added 2026-12-11
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
+- [x] ora-support — Oracle ERP Production Support Analyst — 2026-12-12 (24 → 52)
+- [x] et-reports — Oracle Fusion Reporting Developer — 2026-12-12 (24 → 52)
+- [x] ora-datamig — Oracle ERP Data Migration Lead — 2026-12-12 (25 → 52)
+- [x] ora-pm — Oracle ERP Project Manager — 2026-12-12 (26 → 52)
+- [x] ora-security — Oracle Fusion Security & SOD Consultant — 2026-12-12 (27 → 53)
+- [x] ora-epm — Oracle EPM Cloud Consultant — 2026-12-12 (34 → 52)
 - [x] qa-sfdc, qa-a11y, qa-sap, qa-mobile, qa-vp, qa-data, qa-api, qa-arch — topped up to 50 on 2026-12-11
 - [x] it-meddev — Medical Device Software V&V Engineer — 2026-12-10 (40 → 53)
 - [x] it-pay — Banking & Payments Tester — 2026-12-10 (40 → 52)
@@ -188,6 +188,44 @@ role banks automatically and are handled separately — not listed here.)
 > `cl-plat`, `tc-mobile-dev`≈`swe-mob`, `tc-dba`≈`inf-dba`, `tc-network`≈`inf-net`, `tc-scrum`≈`pd-sm`,
 > `tc-tpm`≈ Technical Program/Project Manager). **Skip all of it** — build the Fresh batch (2026-11-07)
 > below instead, which is verified NOT in the catalog.
+
+### Fresh batch (added 2026-12-12) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building (the clean buildable queue had dropped to 0 after this run's new roles, so this replenishes it)
+
+Technology & Product (field `tech`) — cubes `swe` / `cloud` / `sec`:
+- [ ] tc-blockchain — Blockchain / Smart Contract Engineer (Solidity/EVM, consensus, gas, wallets/keys, contract security and audits, oracles, testing)
+- [ ] tc-devex — Developer Experience / Platform DevEx Engineer (internal platforms, CI/CD and build speed, golden paths, self-service, DX metrics)
+
+Healthcare & Allied Health (field `health`) — cubes `health-clin` / `hcare`:
+- [ ] hc-ophthalmic — Ophthalmic Technician / Technologist (visual acuity, refractometry, tonometry, imaging/OCT, assisting the ophthalmologist, sterilization)
+- [ ] hc-patientaccess — Patient Access / Registration Specialist (registration, insurance verification and eligibility, prior auth, point-of-service collections, HIPAA)
+- [ ] hc-mammography — Mammography Technologist (positioning/compression, MQSA, 2D/3D tomo, image quality/QC, ALARA, patient care) — check vs `hc-radtech`
+- [ ] hc-lactation — Lactation Consultant / IBCLC (latch and positioning, supply issues, counseling, documentation, scope and referral)
+
+Finance & Accounting (field `fin`) — cube `accops`:
+- [ ] fa-lease — Lease Accountant (ASC 842) (lease classification, ROU assets/liabilities, remeasurement, disclosures, lease software)
+- [ ] fa-fixedasset — Fixed Asset Accountant (capitalization policy, depreciation methods, CIP, disposals, reconciliations, fixed-asset systems)
+
+Engineering & Construction (field `eng`) — cube `engcore` / `en-spec`:
+- [ ] en-mining — Mining Engineer (mine planning, ground control, ventilation, drill-and-blast, haulage, MSHA safety, reserves)
+- [ ] en-corrosion — Corrosion Engineer (electrochemistry, cathodic protection, coatings, material selection, inspection/NACE, CUI)
+- [ ] en-acoustical — Acoustical Engineer (sound/vibration, STC/IIC, room acoustics, noise control, codes, measurement)
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-rigger — Rigger / Signal Person (load weight/center of gravity, slings and hitches, rigging hardware, hand signals, crane coordination, OSHA)
+- [ ] tr-drywall — Drywall Finisher / Taper (hanging, taping and mudding, levels of finish, texture, corner bead, sanding/dust control)
+- [ ] tr-floorlayer — Floor Covering Installer (subfloor prep/moisture, resilient/LVT, carpet, hardwood/laminate, adhesives, seams, transitions) — check vs `tr-tilesetter`
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-elections — Elections Administrator / Clerk (voter rolls, ballot handling/chain of custody, poll workers, certification, security, transparency)
+- [ ] gv-animalcontrol — Animal Control Officer (enforcement, impoundment, bite/rabies protocol, cruelty investigation, public safety, de-escalation)
+- [ ] gv-foia — Public Records / FOIA Officer (records requests, exemptions/redaction, timelines, retention, appeals, transparency vs privacy)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-pastry — Pastry Chef / Baker (baking science, mise en place, production scheduling, costing, plating, sanitation) — check vs `hs-chef`
+- [ ] hs-golfpro — Golf Professional / Director of Golf (instruction, pro shop/merchandising, tournaments, member relations, PGA, agronomy coordination) — check vs `hs-clubmgr`
+
+Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
+- [ ] trn-portops — Port / Terminal Operations Manager (vessel/yard planning, gate and crane throughput, labor/ILWU, drayage, safety, TOS systems)
 
 ### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
@@ -335,14 +373,14 @@ Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
 - [x] tr-tilesetter — Tile & Marble Setter — 2026-12-08 (built — placed in `trades-core`: substrate prep and deflection (L/360 vs L/720), mortar selection (modified vs unmodified, medium-bed), wet-area waterproofing (ANSI A118.10) and shower detailing, layout and balanced cuts, mortar coverage and back-buttering, large-format/lippage control, movement joints (TCNA EJ171), grout types, natural stone, silica safety, failure diagnosis — see Done)
 - [x] tr-lowvolt — Low Voltage / Telecom Technician — 2026-12-08 (built — placed in `trades-core`: structured cabling (TIA-568, 100m channel), copper categories and termination (T568A/B, untwist), fiber types (SM vs MM) and fusion/mechanical splicing, testing/certification (wire map, NEXT, insertion loss, OTDR/OLTS), pathways and rack dressing, TIA/BICSI/NEC standards, plenum vs riser ratings, safety — see Done)
-- [ ] tr-concrete — Concrete Finisher (placement, screeding and floating, finishing, forms, curing, flatwork tolerances, safety)
+- [x] tr-concrete — Concrete Finisher / Cement Mason — 2026-12-12 (built, ~52 q — see Done)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
 - [x] gv-gis — GIS Analyst / Specialist — 2026-12-06 (built — vector vs raster, projections/datums and define-vs-reproject, geoprocessing (buffer/overlay/spatial join), ArcGIS/QGIS/PostGIS/Python automation, data quality and topology, cartography and normalization, geocoding pitfalls, web maps/dashboards, ethics/privacy — see Done)
-- [ ] gv-correctional — Correctional Officer (security and supervision, de-escalation, contraband, counts, reports, use-of-force policy)
+- [x] gv-correctional — Correctional Officer — 2026-12-12 (built, ~53 q — see Done)
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
-- [ ] hs-escrow — Escrow / Title Officer (title search and exam, settlement, closing disclosure, disbursement, trust accounting, compliance)
+- [x] hs-escrow — Escrow / Title Officer — 2026-12-12 (built, ~53 q — see Done)
 
 ### Fresh batch (added 2026-11-07) — verified NOT in catalog; build these first
 
@@ -567,6 +605,9 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] tr-concrete — Concrete Finisher / Cement Mason — 2026-12-12 (placed in `trades-core` cube; distinct from `tr-mason`/`tr-tilesetter` — concrete flatwork: slump/air entrainment, placement/consolidation, screeding/bull-floating, bleed-water timing, troweling and broom finish, control/construction/isolation joints and dowels, curing, flatness FF/FL, cold/hot-weather practice, defects (scaling/crazing/dusting/curling), decorative/polished, silica safety)
+- [x] gv-correctional — Correctional Officer — 2026-12-12 (placed in `gov-core` cube — care/custody/control: counts and security checks, searches and contraband, de-escalation and the use-of-force continuum, PREA, report writing, classification, key/tool control, manipulation and professional boundaries, emergencies (fights/medical/riot/escape/hostage), restraints, cell extraction, inmate rights and discipline, mental health awareness, control room/perimeter, integrity)
+- [x] hs-escrow — Escrow / Title Officer — 2026-12-12 (placed in `hosp-core` cube; distinct from `hs-realestate`/`hs-property` — title search/exam, chain of title, defects/clouds, title commitment Schedule A/B, owner vs lender title insurance, lien priority, easements, deed types, recording, neutral escrow role and instructions, earnest money, trust-account/three-way reconciliation, TRID/Closing Disclosure 3-day rule, settlement statement, prorations, good funds, funding/recording, payoffs, FIRPTA, HOA demand, CPL, gap coverage, wire-fraud and seller-impersonation prevention)
 - [x] hs-fnb — Food & Beverage Director — 2026-12-11 (placed in `hosp-core` cube; distinct from `hs-restaurant`/`hs-chef`/`hs-event` — multi-outlet F&B P&L leadership, cost/pour control, menu engineering, banquets/BEOs, responsible alcohol service)
 - [x] hs-clubmgr — Private Club / Golf Club General Manager — 2026-12-11 (placed in `hosp-core` cube — member-owned club GM/COO model, board/committee governance, membership retention, club finances/capital, amenities through dept heads)
 - [x] trn-avionics — Avionics Technician — 2026-12-11 (placed in `trans-core` cube; distinct from `tl-avmaint` general A&P — aircraft electrical/electronic systems, EWIS wiring, 91.411/91.413 certs, ADS-B, ESD/EMI, TSO/STC installs, return to service)
