@@ -192,21 +192,21 @@ role banks automatically and are handled separately — not listed here.)
 ### Fresh batch (added 2026-12-12) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building (the clean buildable queue had dropped to 0 after this run's new roles, so this replenishes it)
 
 Technology & Product (field `tech`) — cubes `swe` / `cloud` / `sec`:
-- [ ] tc-blockchain — Blockchain / Smart Contract Engineer (Solidity/EVM, consensus, gas, wallets/keys, contract security and audits, oracles, testing)
+- [x] tc-blockchain — Blockchain / Smart Contract Engineer — 2026-12-13 (built — placed in `swe`: Solidity/EVM, consensus PoW/PoS, gas/storage, key management, security (reentrancy etc.) and audits, oracles/flash-loans, token standards, L2 scaling, honest use cases — see Done)
 - [ ] tc-devex — Developer Experience / Platform DevEx Engineer (internal platforms, CI/CD and build speed, golden paths, self-service, DX metrics)
 
 Healthcare & Allied Health (field `health`) — cubes `health-clin` / `hcare`:
-- [ ] hc-ophthalmic — Ophthalmic Technician / Technologist (visual acuity, refractometry, tonometry, imaging/OCT, assisting the ophthalmologist, sterilization)
+- [x] hc-ophthalmic — Ophthalmic Technician / Technologist — 2026-12-13 (built — placed in `health-clin`: visual acuity/pinhole, tonometry/IOP, refraction/lensometry, pupils/RAPD, OCT and visual fields, diagnostic drops, infection control, patient care, scope within the eye-care team — see Done)
 - [ ] hc-patientaccess — Patient Access / Registration Specialist (registration, insurance verification and eligibility, prior auth, point-of-service collections, HIPAA)
 - [ ] hc-mammography — Mammography Technologist (positioning/compression, MQSA, 2D/3D tomo, image quality/QC, ALARA, patient care) — check vs `hc-radtech`
 - [ ] hc-lactation — Lactation Consultant / IBCLC (latch and positioning, supply issues, counseling, documentation, scope and referral)
 
 Finance & Accounting (field `fin`) — cube `accops`:
-- [ ] fa-lease — Lease Accountant (ASC 842) (lease classification, ROU assets/liabilities, remeasurement, disclosures, lease software)
+- [x] fa-lease — Lease Accountant (ASC 842) — 2026-12-13 (built — placed in `accops`: ASC 842 principle, finance vs operating classification, ROU asset/liability measurement and discount rate, lease term judgment, ongoing entries, modifications/remeasurement, short-term and embedded leases, disclosures, systems/controls — see Done)
 - [ ] fa-fixedasset — Fixed Asset Accountant (capitalization policy, depreciation methods, CIP, disposals, reconciliations, fixed-asset systems)
 
 Engineering & Construction (field `eng`) — cube `engcore` / `en-spec`:
-- [ ] en-mining — Mining Engineer (mine planning, ground control, ventilation, drill-and-blast, haulage, MSHA safety, reserves)
+- [x] en-mining — Mining Engineer — 2026-12-13 (built — placed in `engcore`: surface vs underground, mine planning/sequencing, ground control/rock mechanics, ventilation, drill-and-blast, haulage economics, resources vs reserves and cutoff grade, MSHA safety, environment/reclamation, project economics — see Done)
 - [ ] en-corrosion — Corrosion Engineer (electrochemistry, cathodic protection, coatings, material selection, inspection/NACE, CUI)
 - [ ] en-acoustical — Acoustical Engineer (sound/vibration, STC/IIC, room acoustics, noise control, codes, measurement)
 
@@ -216,7 +216,7 @@ Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
 - [ ] tr-floorlayer — Floor Covering Installer (subfloor prep/moisture, resilient/LVT, carpet, hardwood/laminate, adhesives, seams, transitions) — check vs `tr-tilesetter`
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-elections — Elections Administrator / Clerk (voter rolls, ballot handling/chain of custody, poll workers, certification, security, transparency)
+- [x] gv-elections — Elections Administrator / Clerk — 2026-12-13 (built — placed in `gov-core`: nonpartisan administration, voter rolls/NVRA, chain of custody, poll-worker training, physical/cyber security and paper records, mail-ballot verification, accessibility, canvass/certification, risk-limiting audits, public trust — see Done)
 - [ ] gv-animalcontrol — Animal Control Officer (enforcement, impoundment, bite/rabies protocol, cruelty investigation, public safety, de-escalation)
 - [ ] gv-foia — Public Records / FOIA Officer (records requests, exemptions/redaction, timelines, retention, appeals, transparency vs privacy)
 
@@ -225,7 +225,7 @@ Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 - [ ] hs-golfpro — Golf Professional / Director of Golf (instruction, pro shop/merchandising, tournaments, member relations, PGA, agronomy coordination) — check vs `hs-clubmgr`
 
 Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
-- [ ] trn-portops — Port / Terminal Operations Manager (vessel/yard planning, gate and crane throughput, labor/ILWU, drayage, safety, TOS systems)
+- [x] trn-portops — Port / Terminal Operations Manager — 2026-12-13 (built — placed in `trans-core`: berth/stowage planning, container yard and stacking/rehandles, crane and gate throughput and bottlenecks, TOS, longshore labor, safety, drayage/truck turn times, dwell/productivity metrics, disruption and congestion handling — see Done)
 
 ### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
@@ -605,6 +605,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] trn-portops — Port / Terminal Operations Manager — 2026-12-13 (placed in `trans-core` cube)
+- [x] tc-blockchain — Blockchain / Smart Contract Engineer — 2026-12-13 (placed in `swe` cube)
+- [x] en-mining — Mining Engineer — 2026-12-13 (placed in `engcore` cube)
+- [x] gv-elections — Elections Administrator / Clerk — 2026-12-13 (placed in `gov-core` cube)
+- [x] fa-lease — Lease Accountant (ASC 842) — 2026-12-13 (placed in `accops` cube)
+- [x] hc-ophthalmic — Ophthalmic Technician / Technologist — 2026-12-13 (placed in `health-clin` cube)
 - [x] tr-concrete — Concrete Finisher / Cement Mason — 2026-12-12 (placed in `trades-core` cube; distinct from `tr-mason`/`tr-tilesetter` — concrete flatwork: slump/air entrainment, placement/consolidation, screeding/bull-floating, bleed-water timing, troweling and broom finish, control/construction/isolation joints and dowels, curing, flatness FF/FL, cold/hot-weather practice, defects (scaling/crazing/dusting/curling), decorative/polished, silica safety)
 - [x] gv-correctional — Correctional Officer — 2026-12-12 (placed in `gov-core` cube — care/custody/control: counts and security checks, searches and contraband, de-escalation and the use-of-force continuum, PREA, report writing, classification, key/tool control, manipulation and professional boundaries, emergencies (fights/medical/riot/escape/hostage), restraints, cell extraction, inmate rights and discipline, mental health awareness, control room/perimeter, integrity)
 - [x] hs-escrow — Escrow / Title Officer — 2026-12-12 (placed in `hosp-core` cube; distinct from `hs-realestate`/`hs-property` — title search/exam, chain of title, defects/clouds, title commitment Schedule A/B, owner vs lender title insurance, lien priority, easements, deed types, recording, neutral escrow role and instructions, earnest money, trust-account/three-way reconciliation, TRID/Closing Disclosure 3-day rule, settlement statement, prorations, good funds, funding/recording, payoffs, FIRPTA, HOA demand, CPL, gap coverage, wire-fraud and seller-impersonation prevention)

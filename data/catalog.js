@@ -185,7 +185,8 @@ window.CATALOG = [
       { id: 'fa-grant', title: 'Grant / Fund Accountant (Nonprofit & Government)', level: 'Entry → Senior', blurb: 'Fund accounting, donor-restricted net assets (ASC 958), Uniform Guidance (2 CFR 200), allowable and indirect costs, time and effort, drawdowns and SF-425 reporting, match, Single Audit, grant closeout.' },
       { id: 'fa-sysanalyst', title: 'Financial Systems Analyst', level: 'Mid → Senior', blurb: 'ERP finance modules, chart of accounts design, close automation and reconciliations, system integrations and mapping, SOX controls and segregation of duties, financial reporting, implementations and data migration, troubleshooting.' },
       { id: 'fa-paymentsops', title: 'Payments Operations Specialist', level: 'Entry → Mid', blurb: 'Moving and reconciling money across rails — ACH/NACHA and returns, wires and BEC fraud controls, cards/interchange/chargebacks, instant payments (RTP/FedNow), settlement and reconciliation, fraud prevention, and OFAC/AML/PCI compliance.' },
-      { id: 'fa-billing', title: 'Billing / Invoicing Manager', level: 'Mid → Senior', blurb: 'The invoicing engine of order-to-cash — billing accuracy and revenue leakage, billing models (recurring/usage/milestone), the revenue-recognition handoff (ASC 606/deferred revenue), disputes and short-pays, DSO, billing systems and migrations, and controls over credits and adjustments.' }
+      { id: 'fa-billing', title: 'Billing / Invoicing Manager', level: 'Mid → Senior', blurb: 'The invoicing engine of order-to-cash — billing accuracy and revenue leakage, billing models (recurring/usage/milestone), the revenue-recognition handoff (ASC 606/deferred revenue), disputes and short-pays, DSO, billing systems and migrations, and controls over credits and adjustments.' },
+      { id: 'fa-lease', title: 'Lease Accountant (ASC 842)', level: 'Mid → Senior', blurb: 'Lease accounting under ASC 842 — finance vs operating classification, right-of-use assets and lease liabilities, discount rates and lease term, modifications and remeasurement, short-term and embedded leases, disclosures, and lease software/controls.' }
     ]
   },
   {
@@ -287,7 +288,8 @@ window.CATALOG = [
       { id: 'swe-staff', title: 'Staff / Principal Engineer', level: 'Staff · Principal', blurb: 'Technical strategy, cross-team architecture, influence, reliability, mentoring.' },
       { id: 'tc-gamedev', title: 'Game Developer / Gameplay Engineer', level: 'Mid → Senior', blurb: 'Game loop, delta time, frame budget, physics and collision, ECS, game feel, networking, optimization.' },
       { id: 'tc-devrel', title: 'Developer Advocate / DevRel', level: 'Mid → Senior', blurb: 'Developer experience, docs and demos, community, feedback loop to product, activation metrics, talks, authenticity.' },
-      { id: 'tc-fde', title: 'Forward Deployed Engineer', level: 'Mid → Senior', blurb: 'Customer-embedded implementation and integrations, discovery and quick wins, messy-data ingestion, scope management, prototyping vs hardening, stakeholder judgment, handoff and runbooks, product feedback loop, and cross-system debugging.' }
+      { id: 'tc-fde', title: 'Forward Deployed Engineer', level: 'Mid → Senior', blurb: 'Customer-embedded implementation and integrations, discovery and quick wins, messy-data ingestion, scope management, prototyping vs hardening, stakeholder judgment, handoff and runbooks, product feedback loop, and cross-system debugging.' },
+      { id: 'tc-blockchain', title: 'Blockchain / Smart Contract Engineer', level: 'Mid → Senior', blurb: 'Smart contracts on EVM chains — Solidity, gas and storage, consensus (PoW/PoS), wallets and key management, contract security (reentrancy and common vulns), testing and audits, oracles, token standards, L2 scaling, and honest use cases.' }
     ]
   },
   {
@@ -492,7 +494,8 @@ window.CATALOG = [
       { id: 'hc-cyto', title: 'Cytotechnologist', level: 'Entry → Senior', blurb: 'Pap test screening and the Bethesda System, cell recognition and N:C ratio, HPV co-testing, non-gyn specimens (effusions, urine, FNA/ROSE), specimen adequacy, CLIA workload limits and rescreening QC, reactive vs malignant.' },
       { id: 'hc-eeg', title: 'Neurodiagnostic / EEG Technologist', level: 'Entry → Senior', blurb: 'The international 10-20 system and electrode placement, bipolar vs referential montages and phase reversal, normal rhythms and the posterior dominant rhythm, epileptiform discharges and seizures, artifact recognition, activation procedures (HV, photic, sleep), routine/ambulatory/LTM/ICU cEEG, evoked potentials, impedance and infection control, and seizure safety.' },
       { id: 'hc-bmet', title: 'Biomedical Equipment Technician (BMET)', level: 'Entry → Senior', blurb: 'Medical device preventive maintenance and repair, electrical safety testing and leakage current (NFPA 99/IEC 62353), incoming/acceptance inspection, systematic troubleshooting, recalls and hazard alerts (FDA/ECRI), work orders and the CMMS, regulatory framework (Joint Commission/CMS/AAMI/AEM), networked-device cybersecurity, test-equipment calibration, and device-incident response.' },
-      { id: 'hc-surgassist', title: 'Surgical First Assistant', level: 'Mid → Senior', blurb: 'Operative-field assisting — exposure and retraction, tissue handling, hemostasis, suturing and closure; sterile technique, counts, positioning, anatomy, and working under the surgeon.' }
+      { id: 'hc-surgassist', title: 'Surgical First Assistant', level: 'Mid → Senior', blurb: 'Operative-field assisting — exposure and retraction, tissue handling, hemostasis, suturing and closure; sterile technique, counts, positioning, anatomy, and working under the surgeon.' },
+      { id: 'hc-ophthalmic', title: 'Ophthalmic Technician / Technologist', level: 'Entry → Senior', blurb: 'Eye-care clinical support — visual acuity, tonometry (IOP), refraction and lensometry, pupils and motility, OCT, visual fields and imaging, diagnostic drops, infection control and instrument care, patient care, and scope within the eye-care team.' }
     ]
   },
   {
@@ -531,7 +534,8 @@ window.CATALOG = [
       { id: 'en-geotech', title: 'Geotechnical Engineer', level: 'Mid → Senior', blurb: 'Soil mechanics, site investigation, bearing capacity, settlement, slope stability, retaining walls, liquefaction, foundations.' },
       { id: 'en-fire', title: 'Fire Protection Engineer', level: 'Mid → Senior', blurb: 'NFPA 13 sprinklers, egress and NFPA 101, fire alarm, smoke control, hydraulics, fire modeling, performance-based design.' },
       { id: 'en-mep', title: 'MEP / Building Systems Engineer', level: 'Mid → Senior', blurb: 'HVAC loads and systems, electrical distribution, plumbing design, energy codes (ASHRAE 90.1), ventilation, coordination, commissioning.' },
-      { id: 'en-cad', title: 'Design Drafter / CAD Designer', level: 'Entry → Senior', blurb: 'AutoCAD, Civil 3D and Revit, CAD and drawing standards (NCS), model vs paper space and scale, construction drawing sets, detailing, blocks and xrefs, 2D vs BIM and clash detection, dimensioning, revisions and coordination.' }
+      { id: 'en-cad', title: 'Design Drafter / CAD Designer', level: 'Entry → Senior', blurb: 'AutoCAD, Civil 3D and Revit, CAD and drawing standards (NCS), model vs paper space and scale, construction drawing sets, detailing, blocks and xrefs, 2D vs BIM and clash detection, dimensioning, revisions and coordination.' },
+      { id: 'en-mining', title: 'Mining Engineer', level: 'Mid → Senior', blurb: 'Safe, economic extraction — surface vs underground methods, mine planning and sequencing, ground control and rock mechanics, ventilation, drill-and-blast, haulage economics, reserves and cutoff grade, MSHA safety, and environment/reclamation.' }
     ]
   },
   {
@@ -735,7 +739,8 @@ window.CATALOG = [
       { id: 'gv-inspector', title: 'Building Inspector / Code Enforcement Officer', level: 'Entry → Senior', blurb: 'ICC model codes (IBC/IRC/NEC), permits and plan review, staged construction inspections, life-safety and egress, zoning, violations and due process, unpermitted work, ICC certification, impartiality and documentation.' },
       { id: 'gv-gis', title: 'GIS Analyst / Specialist', level: 'Entry → Senior', blurb: 'Spatial data and geodatabases, ArcGIS Pro and QGIS, projections and datums, geoprocessing and spatial analysis, cartography and map design, geocoding and data quality, public-facing web maps, Python/SQL, metadata and governance.' },
       { id: 'gv-assessor', title: 'Property Assessor / Appraisal Specialist', level: 'Entry → Senior', blurb: 'Mass appraisal for property tax — three approaches to value, CAMA models, ratio studies (median/COD/PRD), reappraisal, exemptions and use-value, highest and best use, appeals, equity, and impartiality.' },
-      { id: 'gv-correctional', title: 'Correctional Officer', level: 'Entry → Senior', blurb: 'Custody and supervision in jails and prisons — inmate counts, searches and contraband control, de-escalation and the use-of-force continuum, PREA, incident reports and documentation, emergency response, key and tool control, classification, ethics and professional boundaries, and officer safety.' }
+      { id: 'gv-correctional', title: 'Correctional Officer', level: 'Entry → Senior', blurb: 'Custody and supervision in jails and prisons — inmate counts, searches and contraband control, de-escalation and the use-of-force continuum, PREA, incident reports and documentation, emergency response, key and tool control, classification, ethics and professional boundaries, and officer safety.' },
+      { id: 'gv-elections', title: 'Elections Administrator / Clerk', level: 'Entry → Senior', blurb: 'Nonpartisan election administration — voter rolls and NVRA, ballot chain of custody, poll-worker training, physical and cyber security, mail-ballot verification, accessibility, the canvass and certification, audits (risk-limiting), and public trust.' }
     ]
   },
   {
@@ -801,7 +806,8 @@ window.CATALOG = [
       { id: 'tl-marine', title: 'Marine / Ship Captain (Merchant Mariner)', level: 'Mid → Senior', blurb: 'COLREGs, ECDIS/radar, BRM, SOLAS/MARPOL/STCW, stability (GM), emergencies.' },
       { id: 'tl-marineeng', title: "Marine Engineer / Ship's Engineer", level: 'Mid → Senior', blurb: 'Propulsion, auxiliaries, watchkeeping, MARPOL/OWS, blackout recovery, planned maintenance.' },
       { id: 'trn-avionics', title: 'Avionics Technician', level: 'Entry → Senior', blurb: "Aircraft electrical and electronic systems — comm/nav/surveillance (ADS-B), flight instruments and autopilots, systematic troubleshooting, EWIS wiring practices, 91.411/91.413 certifications, ESD handling, EMI/bonding, installations (TSO/STC), documentation and return to service." },
-      { id: 'trn-loadplanner', title: 'Transportation / Load Planner', level: 'Entry → Mid', blurb: 'Network optimization of freight — cost vs service trade-offs, consolidation and LTL vs truckload, mode selection (intermodal), capacity and routing guides, driver hours-of-service, load building (weight/cube/axle), backhauls and deadhead, TMS, and cost-per-mile/OTIF metrics.' }
+      { id: 'trn-loadplanner', title: 'Transportation / Load Planner', level: 'Entry → Mid', blurb: 'Network optimization of freight — cost vs service trade-offs, consolidation and LTL vs truckload, mode selection (intermodal), capacity and routing guides, driver hours-of-service, load building (weight/cube/axle), backhauls and deadhead, TMS, and cost-per-mile/OTIF metrics.' },
+      { id: 'trn-portops', title: 'Port / Terminal Operations Manager', level: 'Mid → Senior', blurb: 'Running a marine terminal — vessel berth and stowage planning, container yard and stacking, crane and gate throughput, TOS systems, longshore labor, truck turn times and drayage, safety, and dwell/productivity metrics.' }
     ]
   }
 ];
