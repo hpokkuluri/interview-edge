@@ -193,21 +193,21 @@ role banks automatically and are handled separately — not listed here.)
 
 Technology & Product (field `tech`) — cubes `swe` / `cloud` / `sec`:
 - [x] tc-blockchain — Blockchain / Smart Contract Engineer — 2026-12-13 (built — placed in `swe`: Solidity/EVM, consensus PoW/PoS, gas/storage, key management, security (reentrancy etc.) and audits, oracles/flash-loans, token standards, L2 scaling, honest use cases — see Done)
-- [ ] tc-devex — Developer Experience / Platform DevEx Engineer (internal platforms, CI/CD and build speed, golden paths, self-service, DX metrics)
+- [x] tc-devex — Developer Experience / Platform DevEx Engineer — 2026-12-14 (built — placed in `swe` — see Done)
 
 Healthcare & Allied Health (field `health`) — cubes `health-clin` / `hcare`:
 - [x] hc-ophthalmic — Ophthalmic Technician / Technologist — 2026-12-13 (built — placed in `health-clin`: visual acuity/pinhole, tonometry/IOP, refraction/lensometry, pupils/RAPD, OCT and visual fields, diagnostic drops, infection control, patient care, scope within the eye-care team — see Done)
-- [ ] hc-patientaccess — Patient Access / Registration Specialist (registration, insurance verification and eligibility, prior auth, point-of-service collections, HIPAA)
-- [ ] hc-mammography — Mammography Technologist (positioning/compression, MQSA, 2D/3D tomo, image quality/QC, ALARA, patient care) — check vs `hc-radtech`
-- [ ] hc-lactation — Lactation Consultant / IBCLC (latch and positioning, supply issues, counseling, documentation, scope and referral)
+- [x] hc-patientaccess — Patient Access / Registration Specialist — 2026-12-14 (built — placed in `hcare` — see Done)
+- [x] hc-mammography — Mammography Technologist — 2026-12-14 (built — placed in `health-clin`, distinct from `hc-radtech` — see Done)
+- [x] hc-lactation — Lactation Consultant / IBCLC — 2026-12-14 (built — placed in `health-clin` — see Done)
 
 Finance & Accounting (field `fin`) — cube `accops`:
 - [x] fa-lease — Lease Accountant (ASC 842) — 2026-12-13 (built — placed in `accops`: ASC 842 principle, finance vs operating classification, ROU asset/liability measurement and discount rate, lease term judgment, ongoing entries, modifications/remeasurement, short-term and embedded leases, disclosures, systems/controls — see Done)
-- [ ] fa-fixedasset — Fixed Asset Accountant (capitalization policy, depreciation methods, CIP, disposals, reconciliations, fixed-asset systems)
+- [x] fa-fixedasset — Fixed Asset Accountant — 2026-12-14 (built — placed in `accops` — see Done)
 
 Engineering & Construction (field `eng`) — cube `engcore` / `en-spec`:
 - [x] en-mining — Mining Engineer — 2026-12-13 (built — placed in `engcore`: surface vs underground, mine planning/sequencing, ground control/rock mechanics, ventilation, drill-and-blast, haulage economics, resources vs reserves and cutoff grade, MSHA safety, environment/reclamation, project economics — see Done)
-- [ ] en-corrosion — Corrosion Engineer (electrochemistry, cathodic protection, coatings, material selection, inspection/NACE, CUI)
+- [x] en-corrosion — Corrosion Engineer — 2026-12-14 (built — placed in `en-spec` — see Done)
 - [ ] en-acoustical — Acoustical Engineer (sound/vibration, STC/IIC, room acoustics, noise control, codes, measurement)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
@@ -226,6 +226,40 @@ Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
 
 Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
 - [x] trn-portops — Port / Terminal Operations Manager — 2026-12-13 (built — placed in `trans-core`: berth/stowage planning, container yard and stacking/rehandles, crane and gate throughput and bottlenecks, TOS, longshore labor, safety, drayage/truck turn times, dwell/productivity metrics, disruption and congestion handling — see Done)
+
+### Fresh batch (added 2026-12-14) — in-demand real titles, good salaries across varied verticals; the clean buildable fresh queue had dropped below 12, so this replenishes it. Run the catalog/src novelty check and skip any semantic duplicate before building.
+
+Healthcare & Allied Health (field `health`) — cubes `health-clin` / `hcare`:
+- [ ] hc-orthotist — Orthotist / Prosthetist (O&P) (patient assessment, casting/scanning, device design and fit, gait, materials, follow-up, scope)
+- [ ] hc-dosimetrist — Medical Dosimetrist (radiation treatment planning, dose calculation, IMRT/VMAT optimization, DVHs, QA, working with physicist/oncologist) — check vs `hc-radther`
+- [ ] hc-childlife — Child Life Specialist (developmental assessment, procedural preparation, therapeutic play, coping support, family-centered care)
+- [ ] hc-anesthtech — Anesthesia Technician (machine setup and checks, airway and monitoring equipment, supplies, sterile technique, troubleshooting) — check vs `hc-crna`
+- [ ] hc-telemetry — Telemetry / Cardiac Monitor Technician (ECG rhythm recognition, arrhythmia detection and escalation, lead placement, documentation)
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-locksmith — Locksmith / Access Hardware Technician (lock mechanisms, rekeying/master keying, access control, safes, codes/egress hardware)
+- [ ] tr-appliance — Appliance Repair Technician (diagnostics, electrical/gas/refrigeration basics, parts, EPA 608 for sealed systems, customer service)
+- [ ] tr-poolspa — Pool & Spa Service Technician (water chemistry, circulation/filtration, pumps/heaters, maintenance, safety/CPO)
+- [ ] tr-septic — Septic System Installer / Service Technician (soil/perc, tank and drainfield, pumping, inspection, permits/codes, troubleshooting)
+- [ ] tr-garagedoor — Garage Door Installer / Technician (springs and torsion safety, openers, tracks/rollers, balancing, repair, safety hazards)
+
+Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
+- [ ] trn-aircraftdispatch — Aircraft Dispatcher (Part 121) (flight planning, weather, fuel, weight/balance, operational control shared with captain, FARs) — check vs `tl-dispatch`
+- [ ] trn-drone — Commercial Drone / UAS Pilot (Part 107, airspace, weather, mission planning, payload/sensors, maintenance, data capture)
+- [ ] trn-marinesurvey — Marine Surveyor (hull/machinery survey, condition and valuation, damage/claims, standards, report writing)
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-911 — 911 Dispatcher / Emergency Telecommunicator (call triage, protocols/EMD, multitasking under stress, CAD, radio, de-escalation) — check vs `gv-emergency`
+- [ ] gv-parkranger — Park Ranger / Conservation Officer (visitor safety and education, resource protection, enforcement, search and rescue, interpretation)
+- [ ] gv-librarian — Public Librarian (reference and readers' advisory, collection development, programming, information literacy, intellectual freedom, community)
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-sommelier — Sommelier / Beverage Manager (wine knowledge and service, pairing, list curation, inventory/cost, staff training) — check vs `hs-fnb`
+- [ ] hs-cruisedirector — Cruise Director / Shipboard Entertainment Manager (guest experience, programming, staff, announcements, safety, logistics)
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-lighting — Lighting Designer / Illumination Engineer (photometrics, lighting calcs, fixture selection, energy codes/Title 24, controls, daylighting)
+- [ ] en-elevatordesign — Vertical Transportation (Elevator) Consultant (traffic analysis, code A17.1/ASME, modernization, specs, due diligence) — check vs `tr-elevator`
 
 ### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
 
@@ -605,6 +639,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] tc-devex — Developer Experience / Platform DevEx Engineer — 2026-12-14 (placed in `swe` cube; distinct from `tc-devrel` DevRel and `cl-plat` platform infra — internal developer as customer, inner vs outer loop, golden paths, self-service, IDP/Backstage, CI speed, cognitive load, DORA/SPACE/DevEx metrics, onboarding time, prioritizing by leverage, earning adoption)
+- [x] hc-patientaccess — Patient Access / Registration Specialist — 2026-12-14 (placed in `hcare` cube; front-end revenue cycle, distinct from `hc-rcm`/`hc-claims` — registration accuracy, eligibility (270/271), prior authorization, coordination of benefits/birthday rule, point-of-service collections and estimates, pre-registration, HIPAA, EMTALA in the ER, No Surprises Act good-faith estimate, front-end denial prevention)
+- [x] hc-mammography — Mammography Technologist — 2026-12-14 (placed in `health-clin` cube; distinct from `hc-radtech` general radiography — CC/MLO positioning, compression, MQSA/EQUIP regulation and QC, 2D vs 3D tomosynthesis and synthesized 2D, image quality/artifacts, ALARA, breast density, diagnostic workup views (spot/magnification/Eklund), compassionate patient care)
+- [x] hc-lactation — Lactation Consultant / IBCLC — 2026-12-14 (placed in `health-clin` cube; latch assessment, supply/demand physiology, sore nipples, tongue-tie assessed functionally, newborn intake/weight, pumping/flange fit, supplementation, LactMed/medications, NICU/preemie and multiples, non-judgmental counseling, scope and referral)
+- [x] fa-fixedasset — Fixed Asset Accountant — 2026-12-14 (placed in `accops` cube; PP&E lifecycle, distinct from `fa-acct`/`fa-lease` — capitalize vs expense, depreciation methods, useful life/salvage changes, CIP and when depreciation starts, disposals/gain-loss/ghost assets, subledger-to-GL reconciliation and rollforwards, impairment, ROU/leasehold improvements, physical inventory, controls, systems)
+- [x] en-corrosion — Corrosion Engineer — 2026-12-14 (placed in `en-spec` cube; electrochemistry (anode/cathode/electrolyte/path), forms of corrosion, galvanic series/area ratio, cathodic protection (sacrificial vs ICCP, −850 mV), coatings and surface prep, material selection (NACE MR0175), inspection/monitoring (RBI/UT/coupons), CUI, AMPP/NACE and API 510/570/653 standards, inhibitors, failure analysis, CP shielding)
 - [x] trn-portops — Port / Terminal Operations Manager — 2026-12-13 (placed in `trans-core` cube)
 - [x] tc-blockchain — Blockchain / Smart Contract Engineer — 2026-12-13 (placed in `swe` cube)
 - [x] en-mining — Mining Engineer — 2026-12-13 (placed in `engcore` cube)
