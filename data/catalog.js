@@ -35,6 +35,7 @@ window.CATALOG = [
       { id: 'ora-datamig', title: 'Oracle ERP Data Migration Lead', level: 'Senior', blurb: 'Conversion strategy, cleansing ownership, FBDI/HDL loads, mock conversions, reconciliation and cutover.' },
       { id: 'ora-pm', title: 'Oracle ERP Project Manager', level: 'Senior', blurb: 'Plans, risks, governance, vendor management, testing phases, go/no-go and budget control.' },
       { id: 'fin-sys-po', title: 'Finance Systems Product Owner (ERP, EPM, BlackLine)', level: 'Senior', blurb: 'Product vision and backlog for ERP, EPM and close tools: user stories, prioritization, BlackLine reconciliations, matching and close transformation.' },
+      { id: 'ora-ppl-fin', title: 'Oracle Financials Package Project Lead (GL, AP, AR, Assets)', level: 'Lead', blurb: 'Hands-on lead consultant: delivery planning, CRPs, BPM invoice approvals, 1099, EBTax, Fixed Assets, integrations, conversions, OTBI/BIP/OAC.' },
       { id: 'ora-hcm', title: 'Oracle HCM Cloud Lead', level: '5–10 yrs', blurb: 'Core HR, Payroll, Absence, Talent, security and HDL.' },
       { id: 'ora-assoc-dir', title: 'Associate Director, ERP', level: 'Assoc. Director', blurb: 'Leads a functional team and workstreams; delivery, people and stakeholders.' },
       { id: 'ora-dir', title: 'Director, Oracle ERP', level: 'Director', blurb: 'Runs ERP delivery and support; programs, governance, vendors and team growth.' },
