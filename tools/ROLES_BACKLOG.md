@@ -92,7 +92,7 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] ora-ppl-fin — Oracle Financials Package Project Lead (at 32, add ~18) — added 2026-12-15
+- [ ] ora-ppl-fin — Oracle Financials Package Project Lead (at 57, add ~0; deepen hands-on depth only) — added 2026-12-15
 - [ ] fin-sys-po — Finance Systems Product Owner (ERP, EPM, BlackLine) (at 30, add ~20) — added 2026-12-15
 - [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 28, add ~22) — added 2026-12-11
 - [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 30, add ~20) — added 2026-12-11
