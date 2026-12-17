@@ -92,13 +92,14 @@ questions by adding `src/<id>-N.js` files (don't duplicate existing question tex
 these before adding brand-new roles. The hw-* (Hardware Engineering, added 2026-11-04 at the owner's request) go first. (Module banks `ora-mod-*` aggregate questions from the Oracle
 role banks automatically and are handled separately — not listed here.)
 
-- [ ] ora-ppl-fin — Oracle Financials Package Project Lead (at 57, add ~0; deepen hands-on depth only) — added 2026-12-15
-- [ ] fin-sys-po — Finance Systems Product Owner (ERP, EPM, BlackLine) (at 30, add ~20) — added 2026-12-15
-- [ ] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant (at 28, add ~22) — added 2026-12-11
-- [ ] et-oic — Oracle Integration Cloud (OIC) Developer (at 30, add ~20) — added 2026-12-11
+(None currently — the queue was fully cleared on 2026-12-17. Add any banks found below 50 here, lowest first.)
 
 ## Topped up
 (Existing roles brought to 50+ get moved here by the daily task.)
+- [x] fin-sys-po — Finance Systems Product Owner (ERP, EPM, BlackLine) — 2026-12-17 (30 → 52)
+- [x] ora-ppm-fc — Oracle Fusion Projects (PPM) Consultant — 2026-12-17 (28 → 52)
+- [x] et-oic — Oracle Integration Cloud (OIC) Developer — 2026-12-17 (30 → 52)
+- [x] ora-ppl-fin — Oracle Financials Package Project Lead — 2026-12-17 (already 57, confirmed 50+; deepened hands-on depth)
 - [x] ora-support — Oracle ERP Production Support Analyst — 2026-12-12 (24 → 52)
 - [x] et-reports — Oracle Fusion Reporting Developer — 2026-12-12 (24 → 52)
 - [x] ora-datamig — Oracle ERP Data Migration Lead — 2026-12-12 (25 → 52)
@@ -191,6 +192,44 @@ role banks automatically and are handled separately — not listed here.)
 > `tc-tpm`≈ Technical Program/Project Manager). **Skip all of it** — build the Fresh batch (2026-11-07)
 > below instead, which is verified NOT in the catalog.
 
+### Fresh batch (added 2026-12-17) — in-demand real titles, good salaries across varied verticals; the clean buildable fresh queue had dropped to ~10 after this run's 6 new roles, so this replenishes it. Run the catalog/src novelty check and skip any semantic duplicate before building.
+
+Technology & Product (field `tech`) — cubes `cloud` / `prod` / `data`:
+- [ ] tc-finops — Cloud FinOps / Cloud Cost Engineer (cost allocation/showback-chargeback, rightsizing, commitments/RIs/savings plans, unit economics, forecasting, tooling) — check vs `cl-plat`/`da-analyst`
+- [ ] tc-aigov — AI Governance / Responsible AI Lead (policy and risk frameworks, model inventory/impact assessments, bias/fairness, transparency, NIST AI RMF/EU AI Act, model oversight) — check vs `sec-aisec`/`da-gov`
+
+Healthcare & Allied Health (field `health`) — cube `health-clin`:
+- [ ] hc-orthotech — Orthopedic Technologist / Cast Technician (casting and splinting, fracture/cast care, traction, DVT/compartment awareness, cast saw safety, patient education)
+- [ ] hc-hyperbaric — Hyperbaric Technologist (HBO chamber operation, treatment protocols, pressure/decompression, oxygen-fire safety, patient monitoring, contraindications) — check vs `hc-rt`
+- [ ] hc-navigator — Patient Navigator / Oncology Nurse Navigator (care coordination, barriers to care, survivorship, psychosocial support, multidisciplinary teams) — check vs `hc-casemgr`
+- [ ] hc-interpreter — Medical Interpreter (CMI/CHI, consecutive/simultaneous interpreting, medical terminology, transparency/accuracy, confidentiality, cultural mediation, scope)
+
+Finance & Accounting (field `fin`) — cubes `accops` / `finspec`:
+- [ ] fa-transferpricing — Transfer Pricing Analyst (intercompany pricing, arm's-length methods, OECD/BEPS, documentation (master/local file), APAs, audits) — check vs `fa-tax`
+- [ ] fa-ir — Investor Relations Analyst (earnings cycle, guidance, analyst/shareholder engagement, Reg FD, messaging, consensus modeling) — check vs `fa-secrep`
+
+Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
+- [ ] en-facade — Facade / Building Envelope Engineer (curtain wall and cladding, water/air/thermal/vapor control, thermal bridging, testing (AAMA/ASTM), condensation, performance mockups) — check vs `en-mep`
+- [ ] en-tunnel — Tunnel / Underground Engineer (ground conditions, TBM vs drill-and-blast, support and lining, groundwater, settlement, ventilation, NATM) — check vs `en-geotech`
+- [ ] en-pavement — Pavement / Materials Engineer (flexible vs rigid design, subgrade/CBR, asphalt and concrete mix, traffic loading/ESALs, distress and rehab, QA testing)
+
+Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
+- [ ] tr-autobody — Auto Body / Collision Repair Technician (structural vs cosmetic repair, frame straightening, welding, filler and sanding, refinishing/color match, ADAS calibration, estimating)
+- [ ] tr-wwoperator — Water / Wastewater Treatment Plant Operator (treatment processes, sampling and lab, pumps and SCADA, chemical dosing, permits/compliance, certification/licensing) — check vs `en-water`
+- [ ] tr-indelectrician — Industrial Electrician (motor controls, PLCs and VFDs, three-phase power, conduit and wiring per NEC, troubleshooting, lockout-tagout) — check vs `tr-instrument`
+
+Government & Public Sector (field `gov`) — cube `gov-core`:
+- [ ] gv-cbp — Customs & Border Protection Officer (inspections, interviewing, contraband/trade enforcement, law and authority, document fraud, use-of-force policy)
+- [ ] gv-phnurse — Public Health Nurse (community health, immunizations, communicable disease follow-up, maternal-child health, health education, population focus) — check vs `gv-epi`/`hc-rn`
+
+Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
+- [ ] hs-banquet — Banquet / Catering Operations Manager (BEOs and event execution, room sets and timelines, banquet staffing, F&B service standards, costing and billing, client coordination) — check vs `hs-event`/`hs-fnb`
+- [ ] hs-themepark — Theme Park / Attractions Operations Manager (ride operations and safety, throughput and queues, labor, guest flow, crowd/weather contingency, standards)
+
+Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
+- [ ] trn-atc — Air Traffic Controller (separation, radar/tower/approach, phraseology, traffic flow, emergencies, situational awareness under pressure) — check vs `trn-aircraftdispatch`
+- [ ] trn-railconductor — Railroad Conductor / Locomotive Engineer (train operations and air brakes, signals and GCOR rules, switching, hazmat placarding, safety and fatigue)
+
 ### Fresh batch (added 2026-12-12) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building (the clean buildable queue had dropped to 0 after this run's new roles, so this replenishes it)
 
 Technology & Product (field `tech`) — cubes `swe` / `cloud` / `sec`:
@@ -236,31 +275,31 @@ Healthcare & Allied Health (field `health`) — cubes `health-clin` / `hcare`:
 - [x] hc-dosimetrist — Medical Dosimetrist — 2026-12-16 (built — placed in `health-clin`, distinct from `hc-radther` delivery — see Done)
 - [x] hc-childlife — Child Life Specialist — 2026-12-16 (built — placed in `health-clin` — see Done)
 - [x] hc-anesthtech — Anesthesia Technician — 2026-12-16 (built — placed in `health-clin`, distinct from `hc-crna` provider — see Done)
-- [ ] hc-telemetry — Telemetry / Cardiac Monitor Technician (ECG rhythm recognition, arrhythmia detection and escalation, lead placement, documentation)
+- [x] hc-telemetry — Telemetry / Cardiac Monitor Technician — 2026-12-17 (built, 52 q — placed in `health-clin` — see Done)
 
 Skilled Trades & Field Services (field `trades`) — cube `trades-core`:
-- [ ] tr-locksmith — Locksmith / Access Hardware Technician (lock mechanisms, rekeying/master keying, access control, safes, codes/egress hardware)
+- [x] tr-locksmith — Locksmith / Access Hardware Technician — 2026-12-17 (built, 52 q — placed in `trades-core` — see Done)
 - [ ] tr-appliance — Appliance Repair Technician (diagnostics, electrical/gas/refrigeration basics, parts, EPA 608 for sealed systems, customer service)
 - [ ] tr-poolspa — Pool & Spa Service Technician (water chemistry, circulation/filtration, pumps/heaters, maintenance, safety/CPO)
 - [ ] tr-septic — Septic System Installer / Service Technician (soil/perc, tank and drainfield, pumping, inspection, permits/codes, troubleshooting)
 - [ ] tr-garagedoor — Garage Door Installer / Technician (springs and torsion safety, openers, tracks/rollers, balancing, repair, safety hazards)
 
 Transportation, Logistics & Aviation (field `trans`) — cube `trans-core`:
-- [ ] trn-aircraftdispatch — Aircraft Dispatcher (Part 121) (flight planning, weather, fuel, weight/balance, operational control shared with captain, FARs) — check vs `tl-dispatch`
+- [x] trn-aircraftdispatch — Aircraft Dispatcher (Part 121) — 2026-12-17 (built, 50 q — placed in `trans-core`, distinct from `tl-dispatch` trucking — see Done)
 - [ ] trn-drone — Commercial Drone / UAS Pilot (Part 107, airspace, weather, mission planning, payload/sensors, maintenance, data capture)
 - [ ] trn-marinesurvey — Marine Surveyor (hull/machinery survey, condition and valuation, damage/claims, standards, report writing)
 
 Government & Public Sector (field `gov`) — cube `gov-core`:
-- [ ] gv-911 — 911 Dispatcher / Emergency Telecommunicator (call triage, protocols/EMD, multitasking under stress, CAD, radio, de-escalation) — check vs `gv-emergency`
+- [x] gv-911 — 911 Dispatcher / Emergency Telecommunicator — 2026-12-17 (built, 51 q — placed in `gov-core`, distinct from `gv-emergency` emergency management — see Done)
 - [ ] gv-parkranger — Park Ranger / Conservation Officer (visitor safety and education, resource protection, enforcement, search and rescue, interpretation)
 - [ ] gv-librarian — Public Librarian (reference and readers' advisory, collection development, programming, information literacy, intellectual freedom, community)
 
 Hospitality, Retail & Real Estate (field `hosp`) — cube `hosp-core`:
-- [ ] hs-sommelier — Sommelier / Beverage Manager (wine knowledge and service, pairing, list curation, inventory/cost, staff training) — check vs `hs-fnb`
+- [x] hs-sommelier — Sommelier / Beverage Manager — 2026-12-17 (built, 51 q — placed in `hosp-core`, distinct from `hs-fnb` multi-outlet P&L — see Done)
 - [ ] hs-cruisedirector — Cruise Director / Shipboard Entertainment Manager (guest experience, programming, staff, announcements, safety, logistics)
 
 Engineering & Construction (field `eng`) — cube `en-spec` / `engcore`:
-- [ ] en-lighting — Lighting Designer / Illumination Engineer (photometrics, lighting calcs, fixture selection, energy codes/Title 24, controls, daylighting)
+- [x] en-lighting — Lighting Designer / Illumination Engineer — 2026-12-17 (built, 51 q — placed in `en-spec` — see Done)
 - [ ] en-elevatordesign — Vertical Transportation (Elevator) Consultant (traffic analysis, code A17.1/ASME, modernization, specs, due diligence) — check vs `tr-elevator`
 
 ### Fresh batch (added 2026-11-29) — in-demand real titles, good salaries across varied verticals; run the catalog/src novelty check and skip any semantic duplicate before building
@@ -641,6 +680,12 @@ New cubes to create as you go (put the cube's field in parentheses):
 
 ## Done
 (Finished roles get moved here by the daily task.)
+- [x] hc-telemetry — Telemetry / Cardiac Monitor Technician — 2026-12-17 (placed in `health-clin` cube; continuous cardiac rhythm monitoring — ECG waveform/intervals, rate calculation, 5-lead placement and lead selection, rhythm recognition (sinus/brady/tachy, a-fib/flutter, SVT, PACs/PVCs/bigeminy, junctional, V-tach/V-fib, asystole, idioventricular, AV blocks 1st/Mobitz I/II/3rd, paced), QT and ST awareness, 12-lead vs telemetry, electrolyte ECG signs, artifact vs true arrhythmia and lead troubleshooting, alarm fatigue management, PEA limitation, escalation and clear communication, documentation, HIPAA, handoff/admit-transfer)
+- [x] tr-locksmith — Locksmith / Access Hardware Technician — 2026-12-17 (placed in `trades-core` cube; pin tumbler mechanics and the shear line, rekeying and master keying (wafers, hierarchy, cross-keys), key origination/impressioning/decoding, non-destructive entry and picking, security pins/bumping/high-security cylinders and sidebars, wafer/disc-detainer locks, ANSI/BHMA grades and lock types (cylindrical/mortise/deadbolt/rim/cam), deadlatch and strike reinforcement, exit/panic hardware and fire-door egress, ADA operability, electronic access control (fail-safe vs fail-secure, electric strike vs maglock, REX, delayed egress), safes, automotive transponders, interchangeable cores, authorization ethics, key control, codes/AHJ)
+- [x] trn-aircraftdispatch — Aircraft Dispatcher (Part 121) — 2026-12-17 (placed in `trans-core` cube; distinct from `tl-dispatch` trucking — joint operational control with the captain, flight planning, fuel (taxi/trip/contingency/alternate/reserve, redispatch, tankering), alternates and takeoff alternates, METAR/TAF/SIGMET/winds-aloft, NOTAMs/TFRs/SUA, weight and balance, runway performance/braking/density altitude, MEL, approach minimums and PBN/RNP, ETOPS and oceanic tracks, flight following and diversions, ATC flow/EDCT, Part 121/65 and OpSpecs, irregular ops, and abnormal-ops support)
+- [x] gv-911 — 911 Dispatcher / Emergency Telecommunicator — 2026-12-17 (placed in `gov-core` cube; distinct from `gv-emergency` emergency management — location/callback first, ANI/ALI and cell vs confirmed location, call prioritization, calming callers, Emergency Medical Dispatch and pre-arrival CPR/choking/childbirth/overdose instructions, multitasking across call-taking/CAD/radio, officer-safety and radio discipline, de-escalation, domestic-violence/active-threat/mass-casualty calls, welfare checks, MVC/hazmat/missing-person/AMBER, staging EMS, Text-to-911/TTY/NG911, confidentiality, resilience, QA)
+- [x] hs-sommelier — Sommelier / Beverage Manager — 2026-12-17 (placed in `hosp-core` cube; distinct from `hs-fnb` multi-outlet P&L — grape varieties, Old/New World, residual sugar/tannin/acidity, vintage/terroir/appellations, systematic and blind tasting, wine faults, food and cheese pairing, service (present/decant/temperature/glassware), by-the-glass/flights/list design, fortified/rosé/sparkling/organic, beverage cost % and wine pricing, inventory/storage/preservation tech/supplier allocations, upselling and staff training, responsible alcohol service and dram-shop, spirits/beer/no-alcohol, events, metrics, humility/etiquette)
+- [x] en-lighting — Lighting Designer / Illumination Engineer — 2026-12-17 (placed in `en-spec` cube; lumens/lux/footcandles/candela, IES illuminance targets, CCT and CRI/TM-30, photometric calcs and IES files and light-loss factor, glare/UGR and uniformity, daylighting and controls (occupancy/daylight/DALI, dimming compatibility), energy codes (ASHRAE 90.1/Title 24, LPD methods), layers of light, beam/field angle, wall wash vs graze, LED technology/flicker/L70, emergency egress lighting, roadway/distribution types/light-trespass/dark-sky, retail/healthcare/museum/sports/office/facade, mounting height and voltage drop, commissioning, mockups, specs/submittals, group relamping, measurement/verification, accessibility)
 - [x] hc-orthotist — Orthotist / Prosthetist (O&P) — 2026-12-16 (placed in `health-clin` cube; custom braces and artificial limbs — orthosis vs prosthesis, patient assessment with attention to skin/sensation, plaster casting vs 3D optical scanning and the real skill of model modification over tolerant vs sensitive areas, device/component selection by function and K-levels, fit troubleshooting and acceptable vs concerning red marks, gait analysis reading deviations back to alignment, materials (thermoplastics/carbon/silicone), the limb-maturation socket changes driving follow-up, team/scope, documentation of medical necessity, and abandonment as a problem to solve)
 - [x] hc-dosimetrist — Medical Dosimetrist — 2026-12-16 (placed in `health-clin` cube; distinct from `hc-radther` delivery role — radiation treatment planning from CT sim to first treatment, GTV/CTV/PTV and organs at risk, 3D conformal vs IMRT vs VMAT and SBRT/SRS gradients, inverse-planning optimization with objectives and tuning structures, DVH and slice-by-slice plan evaluation, QUANTEC-style dose constraints and escalating unavoidable trade-offs, MRI/PET-to-CT image fusion, 4D/ITV/gating motion management, plan QA with the physicist including patient-specific QA, speaking up on odd contours/prescriptions, and TPS fluency)
 - [x] hc-childlife — Child Life Specialist — 2026-12-16 (placed in `health-clin` cube; helping children cope with illness and hospitalization — developmental stage as the foundation (magical thinking, separation fear, teen autonomy), honest developmentally appropriate procedural preparation and why you don't say it won't hurt, therapeutic/medical/normative play as a clinical tool, real-time coping support with comfort positioning and chosen distraction, family-centered care coaching parents and including siblings, assessment and triage by stress/risk, scope within the team, grief and memory-making with boundaries and self-care, and child-advocacy ethics (assent vs consent))
